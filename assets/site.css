@@ -288,8 +288,9 @@ main{display:block}
 .nav a:hover{border-bottom-color:var(--gold)}
 .nav a[aria-current]{border-bottom-color:var(--red);color:#fff}
 .nav a:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.stamp{font-size:13px;color:var(--muted);margin:8px 0 0;padding:5px 10px;background:var(--paper2);border-left:4px solid var(--gold)}
-.stamp span{font-style:italic}
+.stamp{font-size:14px;color:var(--ink);font-style:italic;margin:8px 0 0;padding:5px 10px;background:var(--paper2);border-left:4px solid var(--gold)}
+.stamp b{color:var(--red);font-family:'Franklin',var(--serif);font-weight:800;letter-spacing:.04em}
+.stamp .ed{display:block;font-size:12px;margin-top:2px}
 .hlink{text-decoration:none}.hlink:hover .headline{text-decoration:underline;text-decoration-thickness:2px}
 .leiamais{margin:4px 0 12px;font-family:'Franklin',var(--serif);font-weight:700;font-size:14px}
 .leiamais a{color:var(--red);text-decoration:none}.leiamais a:hover{text-decoration:underline}
