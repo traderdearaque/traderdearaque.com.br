@@ -1170,7 +1170,10 @@ def gerar(edicoes_dir, out, dados_dir=None, ranking_info=None):
     rank = ranking(dados)
     anterior = []
     if ranking_info:
-        if ranking_info.get('edicao') == ed.code:
+        # "Mudança" compara com a última vez em que o ranking mudou de verdade (rodada do Banco de dados),
+        # não com a geração anterior: o site é refeito pelo jornal (6h) e pelo Banco de dados (seg/qua/sex).
+        chave = lambda rr: [(r.get('t'), r.get('placar')) for r in (rr or [])]
+        if chave(ranking_info.get('ranking')) == chave(rank):
             anterior = ranking_info.get('anterior', [])
         else:
             anterior = ranking_info.get('ranking', [])
