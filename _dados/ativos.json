@@ -1,0 +1,4534 @@
+{
+ "atualizado": "16/12/2026",
+ "precos": "fechamento de 15/12/2026 (Fundamentus)",
+ "fonte": "Banco de dados 4T26 do Trader de Araque",
+ "ativos": [
+  {
+   "t": "ITSA4",
+   "n": "Itaúsa",
+   "setor": "Holding (Itaú)",
+   "p": 12.43,
+   "d": -1.58,
+   "dt": "15/12 (fech.)",
+   "mes": -13.86,
+   "a12": 9.92,
+   "d30": -8.81,
+   "lo": 11.06,
+   "hi": 16.52,
+   "resumo": "Holding barata, quase sem dívida, que carrega o lucro do Itaú.",
+   "lp": "sim",
+   "pos": [
+    "Lucro 3T26 R$ 5,06 bi (+25%), ROE 21,1%",
+    "Recompra de 5 mi de ações concluída; programa até 13/11/2027"
+   ],
+   "neg": [
+    "Lei sancionada sem vetos em 16/12: CSLL dos bancos de 20% para 25% a partir de abril/2027 (pesa no Itaú)",
+    "CSLL dos bancos sobe para 25% (pacote fiscal, enviado à sanção)",
+    "Dívida da holding subiu (Money Times)"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 139,4 bi"
+     ],
+     [
+      "P/L",
+      "7,37"
+     ],
+     [
+      "P/VP",
+      "1,42"
+     ],
+     [
+      "LPA / VPA",
+      "1,69 / 8,74"
+     ],
+     [
+      "Dividend yield",
+      "2,8%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "19,3%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida bruta",
+      "R$ 10,6 bi"
+     ],
+     [
+      "Dívida líquida",
+      "R$ 3,6 bi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 98,0 bi"
+     ],
+     [
+      "Dív. líq./PL",
+      "0,04"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 18,9 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 5,0 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 408 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "09/11",
+     "Balanço 3T26: lucro de R$ 5,06 bi (+25%), ROE 21,1%"
+    ],
+    [
+     "13/11",
+     "Recompra de 5 mi de ações concluída (programa vai até 13/11/2027)"
+    ],
+    [
+     "27/11",
+     "JCP trimestral de R$ 0,024242 por ação: data-com 30/11, ex em 01/12, pagamento em 04/01/2027 (Dados de Mercado)."
+    ],
+    [
+     "08/12",
+     "Pacote fiscal: CSLL dos bancos de 20% para 25% (PL aprovado na Câmara e no Senado, enviado à sanção em 11/12) pesa sobre o Itaú, principal ativo da holding."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 12,63 (−12,5% desde 30/11)."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 12,43 (−1,58%); −13,9% desde 30/11."
+    ],
+    [
+     "16/12",
+     "Lei do pacote fiscal sancionada sem vetos (Alckmin no exercício da Presidência): CSLL dos bancos de 20% para 25%, a partir de abril/2027. Pesa sobre o Itaú, principal ativo da holding (InfoMoney, SpaceMoney)."
+    ]
+   ],
+   "bal": {
+    "placar": 4,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      1,
+      "Lucro acompanha o Itaú (3T26: R$ 5,06 bi, +25%)"
+     ],
+     [
+      0,
+      "Selic alta ajuda o spread; inadimplência de PF é o risco"
+     ],
+     [
+      1,
+      "Dívida líquida R$ 901 mi"
+     ],
+     [
+      1,
+      "Desconto de 17,9% sobre o NAV"
+     ]
+    ],
+    "olhar": [
+     "Efeito da CSLL de 25% (sancionada em 16/12; vale a partir de abril/2027) nos créditos tributários do Itaú",
+     "Balanço do Itaú, que sai antes",
+     "Desconto da holding",
+     "Proventos extraordinários"
+    ],
+    "reacao": "não levantada",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "ITUB4",
+   "n": "Itaú Unibanco",
+   "setor": "Banco",
+   "p": 37.61,
+   "d": -1.9,
+   "dt": "15/12 (fech.)",
+   "mes": -14.18,
+   "a12": -1.17,
+   "d30": -11.02,
+   "lo": 37.3,
+   "hi": 50.47,
+   "resumo": "Banco mais líquido da lista, ROE 23%, resultado crescendo e guidance mantido.",
+   "lp": "sim",
+   "pos": [
+    "Lucro recorrente R$ 12,6 bi (+6,2%), ROE 23,6%",
+    "Carteira R$ 1,54 tri (+10,2%); inadimplência 90d em 2,0%",
+    "Guidance mantido; alíquota efetiva menor",
+    "A mesma lei permite converter perdas com crédito inadimplido em crédito compensável (cálculo a confirmar)"
+   ],
+   "neg": [
+    "Lei sancionada sem vetos em 16/12: CSLL dos bancos de 20% para 25% a partir de abril/2027",
+    "CSLL de 25%; regras de créditos tributários menos favoráveis ao Itaú (JPMorgan)",
+    "Sem dividendo extraordinário anunciado até 15/12",
+    "Guidance de crédito moderado",
+    "Selic alta e dólar forte pesam no crédito",
+    "Crescimento de lucro de um dígito",
+    "Ação a 0,8% da mínima de 52 semanas (15/12)"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 414,7 bi"
+     ],
+     [
+      "P/L",
+      "8,87"
+     ],
+     [
+      "P/VP",
+      "1,89"
+     ],
+     [
+      "LPA / VPA",
+      "4,24 / 19,85"
+     ],
+     [
+      "Dividend yield",
+      "2,5%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "21,4%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Patrimônio líquido",
+      "R$ 218,9 bi"
+     ],
+     [
+      "Inadimplência >90d",
+      "2,0% (divulgado)"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 46,8 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 11,9 bi"
+     ],
+     [
+      "Rec. de serviços 12m",
+      "R$ 14,3 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 1.334 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "03/11",
+     "Balanço 3T26: lucro recorrente de R$ 12,6 bi (+6,2%), ROE 23,6%; guidance de alíquota cortado para 28–29%"
+    ],
+    [
+     "04/11",
+     "+3,2% no pregão seguinte"
+    ],
+    [
+     "19/11",
+     "Mínima de R$ 39,70 no pregão, abaixo do suporte de R$ 39,96; sem fato próprio da empresa"
+    ],
+    [
+     "25/11",
+     "JCP mensal de R$ 0,01765 bruto: data-com 30/11, ex em 01/12, pagamento em 04/01/2027. Sem anúncio de dividendo extraordinário até 27/11 (em 2025 saiu em 27–28/11) (Suno)."
+    ],
+    [
+     "26/11",
+     "Alta de 6,37% (R$ 42,56) com o rali dos bancos após Trabuco aceitar a Fazenda; 27/11 abriu a R$ 44,15 e devolveu (máxima R$ 44,80)."
+    ],
+    [
+     "30/11",
+     "Aviso aos acionistas: JCP mensal de R$ 0,015 líquido por ação mantido em 2027."
+    ],
+    [
+     "08/12",
+     "Ação cai com a CSLL de 25%. Para o JPMorgan (10/12), as novas regras de créditos tributários são menos favoráveis a Itaú, BTG e Nubank que a Bradesco, BB e Santander."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 38,34, a 2,8% da mínima de 52 semanas (R$ 37,30). Dividendo extraordinário: nenhum anúncio encontrado até 15/12 (em 2025 saiu em 27/11)."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 37,61 (−1,90%), a 0,8% da mínima de 52 semanas (R$ 37,30); ação mais negociada do dia (46 mil negócios). −14,2% desde 30/11 (InfoMoney)."
+    ],
+    [
+     "16/12",
+     "CSLL dos bancos de 25% sancionada sem vetos (vigora a partir de abril/2027). 2ª prévia do Ibovespa de jan–abr/2027: entra ITUB3 (ON), com peso de 0,824% (B3, via InfoMoney)."
+    ]
+   ],
+   "bal": {
+    "placar": 3,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      1,
+      "Lucro estável a crescente; o 4T costuma trazer o guidance do ano seguinte"
+     ],
+     [
+      0,
+      "Selic alta ajuda margem; inadimplência de PF subindo"
+     ],
+     [
+      0,
+      "Banco: capital (CET1 12,7%) no lugar de dívida"
+     ],
+     [
+      1,
+      "P/L ≈10, abaixo do histórico"
+     ]
+    ],
+    "olhar": [
+     "Efeito da CSLL de 25% (sancionada em 16/12; vale a partir de abril/2027) e regra do crédito compensável",
+     "Efeito da CSLL de 25% no guidance de 2027",
+     "Guidance de 2027 (crédito, margem, custo do risco)",
+     "Inadimplência de PF",
+     "Teste do prêmio: o gap típico é ≈3%"
+    ],
+    "reacao": "+3,2% no pregão de 04/11 (balanço em 03/11 à noite)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "BBDC4",
+   "n": "Bradesco",
+   "setor": "Banco",
+   "p": 13.49,
+   "d": -0.88,
+   "dt": "15/12 (fech.)",
+   "mes": -15.96,
+   "a12": -22.28,
+   "d30": -7.0,
+   "lo": 13.49,
+   "hi": 22.44,
+   "resumo": "Banco abaixo do valor patrimonial, DY ~10,7% e lucro crescendo há 11 trimestres.",
+   "lp": "parcial",
+   "pos": [
+    "CSLL maior reavalia para cima os créditos fiscais diferidos; regras do pacote podem elevar o CET1 (JPMorgan: +1,6 a 2,1 p.p.)",
+    "Lucro recorrente R$ 7,1 bi (+14,6%), 11º trimestre de alta",
+    "ROAE 16,1%; guidance mantido; recompra aberta",
+    "A mesma lei permite converter perdas com crédito inadimplido em crédito compensável (cálculo a confirmar)"
+   ],
+   "neg": [
+    "Lei sancionada sem vetos em 16/12: CSLL dos bancos de 20% para 25% a partir de abril/2027",
+    "CSLL de 25% sobre o lucro a partir de 2027",
+    "Inadimplência 90d de 4,6% e PDD R$ 10,6 bi (+24,3%)",
+    "Queda de 21% em 12 meses",
+    "Banco alerta para 2027 mais difícil",
+    "Nova mínima de 52 semanas em 15/12 (R$ 13,49)"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 151,0 bi"
+     ],
+     [
+      "P/L",
+      "5,89"
+     ],
+     [
+      "P/VP",
+      "0,80"
+     ],
+     [
+      "LPA / VPA",
+      "2,29 / 16,83"
+     ],
+     [
+      "Dividend yield",
+      "11,3%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "13,6%"
+     ],
+     [
+      "ROAE (divulgado)",
+      "16,1%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Patrimônio líquido",
+      "R$ 188,5 bi"
+     ],
+     [
+      "Inadimplência >90d",
+      "4,6% (divulgado)"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 25,7 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 7,1 bi"
+     ],
+     [
+      "Result. de intermediação 12m",
+      "R$ 37,6 bi"
+     ],
+     [
+      "Rec. de serviços 12m",
+      "R$ 22,9 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 1.039 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "22/10",
+     "Balanço 3T26: lucro recorrente de R$ 7,1 bi (+14,6%), recompra aprovada"
+    ],
+    [
+     "23/10",
+     "Queda de ≈2% no pregão seguinte"
+    ],
+    [
+     "23/11",
+     "Presidente do banco alertou para dificuldade no crédito e para um 2027 desafiador"
+    ],
+    [
+     "26/11",
+     "Fato relevante: Luiz Carlos Trabuco, presidente do conselho, aceitou ser ministro da Fazenda a partir de 2027; o banco não informou quando ele deixa o conselho nem o sucessor (Suno, 27/11). Ação +11,56% em 26/11 (R$ 15,83), depois de +3,7% em 25/11."
+    ],
+    [
+     "27/11",
+     "Novo fato relevante registrado na CVM em 27/11; conteúdo não confirmado. JCP mensal de R$ 0,01897 (PN): data-com 01/12, pagamento 04/01/2027."
+    ],
+    [
+     "01/12",
+     "Trabuco tira férias em dezembro para a transição; o estatuto indica Alexandre Glüher como sucessor na presidência do conselho."
+    ],
+    [
+     "08/12",
+     "CSLL de 25%: créditos fiscais diferidos somam 57,6% do capital regulatório no 3T26 (Genial). A alíquota maior reavalia esses créditos para cima."
+    ],
+    [
+     "10/12",
+     "JPMorgan: as regras de créditos tributários do pacote podem elevar o CET1 de Bradesco, BB e Santander em 1,6 a 2,1 p.p. (até 3,2 p.p. no Bradesco se o regulador reduzir os pesos de risco)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 13,61, perto da mínima de 52 semanas (R$ 13,55)."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 13,49 (−0,88%), nova mínima de 52 semanas. −16,0% desde 30/11."
+    ],
+    [
+     "16/12",
+     "CSLL dos bancos de 25% sancionada sem vetos (vigora a partir de abril/2027). A lei também permite converter perdas com créditos inadimplidos em crédito compensável (texto do PL 6.155/2026; regra de cálculo a confirmar)."
+    ]
+   ],
+   "bal": {
+    "placar": 1,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "Lucro cresce, mas provisões e inadimplência sobem"
+     ],
+     [
+      0,
+      "Selic alta, crédito mais caro"
+     ],
+     [
+      0,
+      "Banco"
+     ],
+     [
+      1,
+      "P/VP ≈0,85"
+     ]
+    ],
+    "olhar": [
+     "Efeito da CSLL de 25% (sancionada em 16/12; vale a partir de abril/2027) e regra do crédito compensável",
+     "Reavaliação dos créditos tributários com a CSLL de 25%",
+     "Sucessão de Trabuco no conselho",
+     "Custo do crédito",
+     "Guidance de 2027",
+     "Efeito do aumento de capital no JCP por ação"
+    ],
+    "reacao": "≈ −2% no pregão de 23/10 (balanço em 22/10)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "BBAS3",
+   "n": "Banco do Brasil",
+   "setor": "Banco (estatal)",
+   "p": 14.93,
+   "d": -0.93,
+   "dt": "15/12 (fech.)",
+   "mes": -10.49,
+   "a12": -29.79,
+   "d30": -1.13,
+   "lo": 14.12,
+   "hi": 27.21,
+   "resumo": "",
+   "lp": "nao",
+   "pos": [
+    "Possível troca no comando (notícia, não oficial); conversão de créditos tributários de provisões do agro",
+    "A mesma lei permite converter perdas com crédito inadimplido em crédito compensável (cálculo a confirmar)"
+   ],
+   "neg": [
+    "Lei sancionada sem vetos em 16/12: CSLL dos bancos de 20% para 25% a partir de abril/2027",
+    "Lucro de 2026 de R$ 9–11 bi; benefício tributário limitado a perdas do agro"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "6,76"
+     ],
+     [
+      "P/VP",
+      "0,47"
+     ],
+     [
+      "Dividend yield",
+      "3,8%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "7,0%"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 12,7 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 1,2 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 85,6 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 999 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "26/10",
+     "−29,3% no dia seguinte à eleição, maior queda em pelo menos 32 anos"
+    ],
+    [
+     "10/11",
+     "Conselho corta o payout de 2026 de 30% para 25% e fixa 25% para 2027"
+    ],
+    [
+     "11/11",
+     "Balanço 3T26 (lucro de 3 meses R$ 1,21 bi, Fundamentus)"
+    ],
+    [
+     "12/11",
+     "−8,35%, mínima de 52 semanas (R$ 15,48)"
+    ],
+    [
+     "13/11",
+     "Nova mínima de 52 semanas: R$ 15,10 (−2,45% no dia; −38,7% em 30 dias)"
+    ],
+    [
+     "18/11",
+     "−3,42% (R$ 14,12), maior queda do Ibovespa e nova mínima de 52 semanas de fechamento"
+    ],
+    [
+     "19/11",
+     "+1,27% (R$ 14,30), 4ª maior alta do Ibovespa e ação mais negociada do dia (51.380 negócios)"
+    ],
+    [
+     "24/11",
+     "Informou à CVM que não há decisão sobre IPOs de empresas do conglomerado e que a venda de fatia na BB Seguridade não está em discussão. Fechou a R$ 14,18 (−0,14%), a 6 centavos da mínima de 52 semanas"
+    ],
+    [
+     "24/11",
+     "Resposta à CVM (Ofício 309): não há decisão de vender a fatia na BB Seguridade nem de IPO de controladas; a menção na teleconferência foi “meramente retórica” (BP Money, 25/11)."
+    ],
+    [
+     "26/11",
+     "Resposta à CVM (Ofício 328) sobre a regra de provisão do crédito rural: há discussões técnicas com governo e reguladores, nenhuma provisão foi reduzida ou revertida e não há decisão (Suno, 27/11). Ação +12,59% em 26/11 (R$ 16,54)."
+    ],
+    [
+     "01/12",
+     "+2,8% com rumores de troca na presidência (Caffarelli e Abreu citados)."
+    ],
+    [
+     "08/12",
+     "+7,45% (R$ 16,16, na máxima) após o colunista Lauro Jardim informar que Lula escolheu Rossano Maranhão para substituir Tarciana Medeiros; sem confirmação oficial até 15/12."
+    ],
+    [
+     "09/12",
+     "CFO: lucro de 2026 na faixa de R$ 9 bi a R$ 11 bi (cortada em novembro), despesas administrativas com crescimento zero em 2027 e estabilização dos resultados em 2027."
+    ],
+    [
+     "11/12",
+     "Pacote: conversão de créditos de provisões em créditos tributários; o BB projetava ≈R$ 14 bi em créditos presumidos para 2027 (Legisweb). O governo passou a limitar o benefício a perdas do agro (SBT News)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 15,07 (−1,50%)."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 14,93 (−0,93%). −10,5% desde 30/11."
+    ],
+    [
+     "16/12",
+     "CSLL dos bancos de 25% sancionada sem vetos (vigora a partir de abril/2027); conversão de perdas com crédito inadimplido em crédito compensável prevista na mesma lei (cálculo a confirmar)."
+    ]
+   ],
+   "bal": {
+    "placar": -2,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      -1,
+      "Provisões do agro seguem altas"
+     ],
+     [
+      -1,
+      "Estatal sob fiscal pressionado"
+     ],
+     [
+      0,
+      "Banco"
+     ],
+     [
+      0,
+      "P/VP 0,49 ≈ o que o ROE justifica"
+     ]
+    ],
+    "olhar": [
+     "Efeito da CSLL de 25% (sancionada em 16/12; vale a partir de abril/2027) e regra do crédito compensável",
+     "Confirmação do novo presidente",
+     "Regra final dos créditos tributários do agro",
+     "Provisões do agro",
+     "Meta de lucro de 2027",
+     "Payout"
+    ],
+    "reacao": "−8,35% no fechamento de 12/11 (balanço em 11/11)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "BBSE3",
+   "n": "BB Seguridade",
+   "setor": "Seguros",
+   "p": 34.56,
+   "d": -1.31,
+   "dt": "15/12 (fech.)",
+   "mes": -9.44,
+   "a12": 9.49,
+   "d30": -7.42,
+   "lo": 30.71,
+   "hi": 43.68,
+   "resumo": "Sem dívida, ROE de 68% e DY ~12%, mas caiu junto com o Banco do Brasil.",
+   "lp": "observar",
+   "pos": [
+    "Lucro R$ 2,43 bi acima do consenso de R$ 2,2 bi",
+    "Intercalares de R$ 3,85 bi pagos em setembro",
+    "Sem dívida"
+   ],
+   "neg": [
+    "Lucro −5,1% a/a; guidance de prêmios cortado",
+    "Ligada ao Banco do Brasil (BBAS3 −8,35% em 12/11)",
+    "P/VP de 5,4"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 67,1 bi"
+     ],
+     [
+      "P/L",
+      "7,30"
+     ],
+     [
+      "P/VP",
+      "4,98"
+     ],
+     [
+      "LPA / VPA",
+      "4,73 / 6,94"
+     ],
+     [
+      "Dividend yield",
+      "13,5%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "68,2%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 0 mi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 13,5 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 9,2 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 2,3 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 287 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "03/11",
+     "Balanço 3T26: lucro de R$ 2,43 bi (−5,1%), acima do consenso; guidance de prêmios cortado"
+    ],
+    [
+     "04/11",
+     "−4,5% no pregão seguinte"
+    ],
+    [
+     "24/11",
+     "Banco do Brasil informou à CVM que a venda de fatia na BB Seguridade não está em discussão"
+    ],
+    [
+     "25/11",
+     "O Banco do Brasil informou à CVM que não há decisão de vender sua fatia na BB Seguridade (BP Money)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 35,02. Sem fato relevante encontrado de 02 a 15/12."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 34,56 (−1,31%). −9,4% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": -1,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      -1,
+      "Prêmios caem; o resultado financeiro segura o lucro"
+     ],
+     [
+      0,
+      "Juro alto ajuda a receita financeira"
+     ],
+     [
+      1,
+      "Sem dívida"
+     ],
+     [
+      0,
+      "P/L ≈8, mas P/VP 5,4"
+     ]
+    ],
+    "olhar": [
+     "Guidance de 2027",
+     "Prêmios do rural e prestamista",
+     "Dividendos do 2º semestre"
+    ],
+    "reacao": "−4,5% às 12h25 de 04/11 (balanço em 03/11)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "B3SA3",
+   "n": "B3",
+   "setor": "Bolsa",
+   "p": 14.66,
+   "d": -0.2,
+   "dt": "15/12 (fech.)",
+   "mes": -15.01,
+   "a12": 7.48,
+   "d30": -1.54,
+   "lo": 12.6,
+   "hi": 23.71,
+   "resumo": "Monopólio com ROE de 30%, caixa líquido e volume recorde, longe da máxima.",
+   "lp": "sim",
+   "pos": [
+    "Recompra de até 195 mi de ações e retorno de 90–110% do lucro em 2027",
+    "Lucro recorrente R$ 1,4 bi (+10%); receita +11%",
+    "Volume médio diário R$ 28,6 bi (+26%); BDRs +64%",
+    "Retorno ao acionista R$ 1,5 bi + R$ 383 mi em recompra",
+    "Volume diário de opções +79% no ano"
+   ],
+   "neg": [
+    "Despesas ajustadas sobem para R$ 2,55–2,76 bi em 2027 (até +6% no teto)",
+    "Resultado em linha, sem surpresa",
+    "Despesas +17,4%; margem EBITDA caiu para 68%"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 74,0 bi"
+     ],
+     [
+      "Valor da firma",
+      "R$ 71,7 bi"
+     ],
+     [
+      "P/L",
+      "12,96"
+     ],
+     [
+      "P/VP",
+      "3,92"
+     ],
+     [
+      "EV/EBITDA",
+      "9,39"
+     ],
+     [
+      "LPA / VPA",
+      "1,13 / 3,74"
+     ],
+     [
+      "Dividend yield",
+      "6,3%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "Margem EBIT",
+      "58,9%"
+     ],
+     [
+      "Margem líquida",
+      "46,4%"
+     ],
+     [
+      "ROIC",
+      "22,5%"
+     ],
+     [
+      "ROE",
+      "30,2%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida bruta",
+      "R$ 15,0 bi"
+     ],
+     [
+      "Dívida líquida",
+      "R$ −2,8 bi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 18,9 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Receita 12 meses",
+      "R$ 12,3 bi"
+     ],
+     [
+      "Lucro 12 meses",
+      "R$ 5,7 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 1,6 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 920 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "12/11",
+     "Balanço 3T26: lucro recorrente ≈R$ 1,4 bi (+10%); guidance 2026: despesas R$ 2,4–2,6 bi, payout 90–110%, recompra de até 230 mi ações"
+    ],
+    [
+     "13/11",
+     "+0,9%"
+    ],
+    [
+     "18/11",
+     "−2,39% (R$ 14,30); estrangeiros tiraram R$ 5,3 bi da B3 de 03 a 16/11"
+    ],
+    [
+     "26/11",
+     "Alta de 10,84% (R$ 16,16) no rali de Trabuco; 27/11 abriu a R$ 17,50 (máxima R$ 18,37). Notícia de stablecoin “Open BRL” com bancos (27/11) vista só pela manchete: a confirmar."
+    ],
+    [
+     "11/12",
+     "Fato relevante: projeções de 2027 — despesas ajustadas de R$ 2,55–2,76 bi (2026: R$ 2,40–2,60 bi), capex de R$ 340–460 mi, desembolsos totais de R$ 3,52–4,03 bi; retorno ao acionista de 90% a 110% do lucro. Recompra de até 195 mi de ações de 01/03/2027 a 29/02/2028."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 14,69 (−14,8% desde 30/11)."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 14,66 (−0,20%). −15,0% desde 30/11."
+    ],
+    [
+     "16/12",
+     "Senado aprovou o PL 2.926/2023, marco das infraestruturas do mercado financeiro; texto vai à sanção (InfoMoney, 15/12 à noite)."
+    ]
+   ],
+   "bal": {
+    "placar": 3,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      1,
+      "Giro alto em outubro/novembro com o estresse da eleição (números mensais ainda a confirmar)"
+     ],
+     [
+      0,
+      "Volatilidade ajuda o volume; saída de estrangeiros pesa"
+     ],
+     [
+      1,
+      "Caixa líquido"
+     ],
+     [
+      0,
+      "P/L ≈13 com ROE ≈28%"
+     ]
+    ],
+    "olhar": [
+     "Volume médio diário de dezembro",
+     "Volume médio diário de outubro a dezembro",
+     "Guidance de despesas de 2027",
+     "Recompra",
+     "Sanção do PL 2.926/2023 (infraestruturas do mercado financeiro)"
+    ],
+    "reacao": "+0,9% no fechamento de 13/11 (balanço em 12/11)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "CURY3",
+   "n": "Cury",
+   "setor": "Construção (econômico)",
+   "p": 25.0,
+   "d": 0.97,
+   "dt": "15/12 (fech.)",
+   "mes": -13.38,
+   "a12": -21.74,
+   "d30": -11.18,
+   "lo": 24.24,
+   "hi": 39.25,
+   "resumo": "Construtora de alta rentabilidade, caixa líquido e lucro recorde, longe da máxima.",
+   "lp": "sim",
+   "pos": [
+    "Lucro recorde: R$ 369,6 mi (+30,5%) e receita +29,7%",
+    "Vendas líquidas R$ 2,04 bi (+11,4%); landbank R$ 26,1 bi",
+    "30º trimestre seguido de caixa positivo; ROE acima de 70% (divulgado)",
+    "Proventos de R$ 200 mi aprovados"
+   ],
+   "neg": [
+    "Juros longos voltaram a 14,1–14,3% com o pacote fiscal",
+    "Vendas cresceram bem menos que a receita",
+    "P/VP alto (4,9): o preço já paga a qualidade",
+    "Ação caiu 12,7% em 12 meses"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 7,7 bi"
+     ],
+     [
+      "Valor da firma",
+      "R$ 8,41 bi"
+     ],
+     [
+      "P/L",
+      "6,65"
+     ],
+     [
+      "P/VP",
+      "4,33"
+     ],
+     [
+      "EV/EBITDA",
+      "4,72"
+     ],
+     [
+      "LPA / VPA",
+      "3,76 / 5,77"
+     ],
+     [
+      "Dividend yield",
+      "16,0%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "Margem bruta",
+      "39,6%"
+     ],
+     [
+      "Margem EBIT",
+      "26,6%"
+     ],
+     [
+      "Margem líquida",
+      "20,3%"
+     ],
+     [
+      "ROIC",
+      "40,2%"
+     ],
+     [
+      "ROE",
+      "65,1%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida bruta",
+      "R$ 1,8 bi"
+     ],
+     [
+      "Disponibilidades",
+      "R$ 2,09 bi"
+     ],
+     [
+      "Dívida líquida",
+      "R$ −313 mi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 1,8 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Receita 12 meses",
+      "R$ 6,6 bi"
+     ],
+     [
+      "Lucro 12 meses",
+      "R$ 1,2 bi"
+     ],
+     [
+      "Lucro 3 meses (Fundamentus)",
+      "R$ 314 mi"
+     ],
+     [
+      "Cresc. receita 5 anos",
+      "33,0% a.a."
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 135 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "08/10",
+     "Prévia 3T26: vendas de R$ 2,04 bi (+11,4%)"
+    ],
+    [
+     "10/11",
+     "Balanço 3T26: receita de R$ 1,84 bi (+29,7%), lucro de R$ 313,9 mi (+23%); dividendos de R$ 200 mi"
+    ],
+    [
+     "11/11",
+     "+6,5% pela manhã"
+    ],
+    [
+     "18/11",
+     "−3,84% (R$ 25,30) com as construtoras (MRVE3 −4,79%, TEND3 −4,74%) e o DI jan/31 a 15,21%"
+    ],
+    [
+     "26/11",
+     "Alta de 7,69% (R$ 28,42) com a queda dos juros longos. Dividendo de R$ 0,64925 por ação pago em 30/11 (data-com 13/11)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 24,76, nova mínima de 52 semanas no período (R$ 24,24). DI jan/31 voltou a 14,1–14,3% com o pacote fiscal. Sem fato relevante encontrado."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 25,00 (+0,97%). −13,4% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": 3,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      1,
+      "4T costuma ser o trimestre mais forte de lançamentos; repasses normalizando depois da greve da Caixa"
+     ],
+     [
+      -1,
+      "Juros longos altos"
+     ],
+     [
+      1,
+      "Caixa líquido de R$ 290,6 mi"
+     ],
+     [
+      1,
+      "P/L baixo para ROE de 73%"
+     ]
+    ],
+    "olhar": [
+     "Prévia operacional de janeiro",
+     "Repasses",
+     "Margem bruta"
+    ],
+    "reacao": "+6,5% às 11h de 11/11 (balanço em 10/11)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "MDNE3",
+   "n": "Moura Dubeux",
+   "setor": "Construção (Nordeste)",
+   "p": 17.04,
+   "d": -2.13,
+   "dt": "15/12 (fech.)",
+   "mes": -16.19,
+   "a12": -24.32,
+   "d30": -6.32,
+   "lo": 15.53,
+   "hi": 34.28,
+   "resumo": "P/L 3 e P/VP 0,78, ação caiu 23% no ano; liquidez de opções é o ponto crítico.",
+   "lp": "parcial",
+   "pos": [
+    "Lucro R$ 150,2 mi (+27,7%), margem líquida 21,3%",
+    "VGV líquido lançado R$ 1,55 bi no 3T26",
+    "Cai 22,7% em 2026: preço longe da máxima"
+   ],
+   "neg": [
+    "Lucro −13,7% contra o 2T26; VSO de 12 meses de 44,7% (53,2% um ano antes)",
+    "Dívida líquida/EBITDA de 3,46x (Trademap) contra 1,22x no trimestre anterior",
+    "Liquidez baixa"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 1,8 bi"
+     ],
+     [
+      "Valor da firma",
+      "R$ 2,37 bi"
+     ],
+     [
+      "P/L",
+      "3,00"
+     ],
+     [
+      "P/VP",
+      "0,73"
+     ],
+     [
+      "EV/EBITDA",
+      "3,61"
+     ],
+     [
+      "LPA / VPA",
+      "5,68 / 23,40"
+     ],
+     [
+      "Dividend yield",
+      "19,9%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "Margem bruta",
+      "36,7%"
+     ],
+     [
+      "Margem EBIT",
+      "23,0%"
+     ],
+     [
+      "Margem líquida",
+      "21,3%"
+     ],
+     [
+      "ROIC",
+      "11,0%"
+     ],
+     [
+      "ROE",
+      "24,3%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida bruta",
+      "R$ 976 mi"
+     ],
+     [
+      "Dívida líquida",
+      "R$ 340 mi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 2,4 bi"
+     ],
+     [
+      "Dív. líq./PL",
+      "0,14"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Receita 12 meses",
+      "R$ 2,8 bi"
+     ],
+     [
+      "Lucro 12 meses",
+      "R$ 592 mi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 150 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 40,6 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "08/10",
+     "Prévia 3T26: lançamentos de R$ 1,55 bi (+15,5%); vendas perdem ritmo"
+    ],
+    [
+     "18/11",
+     "−3,77% (R$ 16,83), junto com as construtoras e a alta do DI"
+    ],
+    [
+     "26/11",
+     "Alta de 9,41% (R$ 19,07) com a queda dos juros longos; sem comunicado novo da empresa (último em 11/11)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 17,41 (−14,4% desde 30/11). Sem fato relevante encontrado."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 17,04 (−2,13%). −16,2% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": 0,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "Lançamentos +15,5%, vendas mais lentas"
+     ],
+     [
+      -1,
+      "Juros longos"
+     ],
+     [
+      0,
+      "Dívida diverge entre fontes"
+     ],
+     [
+      1,
+      "Barata"
+     ]
+    ],
+    "olhar": [
+     "Prévia operacional de janeiro"
+    ],
+    "reacao": "não levantada",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "JHSF3",
+   "n": "JHSF",
+   "setor": "Imobiliário de alta renda",
+   "p": 9.41,
+   "d": -2.18,
+   "dt": "15/12 (fech.)",
+   "mes": -13.35,
+   "a12": 29.06,
+   "d30": -3.16,
+   "lo": 6.97,
+   "hi": 14.39,
+   "resumo": "P/VP 0,86 com receita e EBITDA em alta forte; o P/L baixo é distorcido por venda única.",
+   "lp": "observar",
+   "pos": [
+    "Lucro R$ 391,5 mi (+28,6%); receita +65,5%",
+    "EBITDA ajustado R$ 469,6 mi (+78,7%), margem 54,9%",
+    "Alta de 48% em 12 meses e 33% no ano"
+   ],
+   "neg": [
+    "P/L baixo vem de evento único; lucro recorrente do 2T26 caiu 27,7%",
+    "Dívida bruta de R$ 6,5 bi",
+    "Liquidez de opções baixa"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 6,4 bi"
+     ],
+     [
+      "Valor da firma",
+      "R$ 9,26 bi"
+     ],
+     [
+      "P/L",
+      "3,04"
+     ],
+     [
+      "P/VP",
+      "0,82"
+     ],
+     [
+      "EV/EBITDA",
+      "4,19"
+     ],
+     [
+      "LPA / VPA",
+      "3,10 / 11,41"
+     ],
+     [
+      "Dividend yield",
+      "8,8%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "Margem bruta",
+      "63,5%"
+     ],
+     [
+      "Margem EBIT",
+      "48,8%"
+     ],
+     [
+      "Margem líquida",
+      "49,8%"
+     ],
+     [
+      "ROIC",
+      "13,6%"
+     ],
+     [
+      "ROE",
+      "27,2%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida bruta",
+      "R$ 6,5 bi"
+     ],
+     [
+      "Disponibilidades",
+      "R$ 3,91 bi"
+     ],
+     [
+      "Dívida líquida",
+      "R$ 2,6 bi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 7,8 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Receita 12 meses",
+      "R$ 4,4 bi"
+     ],
+     [
+      "Lucro 12 meses",
+      "R$ 2,1 bi"
+     ],
+     [
+      "Lucro 3 meses (Fundamentus)",
+      "R$ 287 mi"
+     ],
+     [
+      "Cresc. receita 5 anos",
+      "20,4% a.a."
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 51,8 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "3T26",
+     "Venda de estoque de R$ 5,2 bi distorce o lucro do trimestre"
+    ],
+    [
+     "27/11",
+     "Dividendo mensal de R$ 0,069156 por ação: data-com 30/11, ex em 01/12, pagamento em 09/12 (Dados de Mercado)."
+    ],
+    [
+     "09/12",
+     "Pagamento do dividendo mensal de R$ 0,069156 (ex em 01/12)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 9,62. Sem fato novo encontrado."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 9,41 (−2,18%). −13,3% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": -2,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      -1,
+      "Base de comparação inflada pela venda única"
+     ],
+     [
+      -1,
+      "Juros"
+     ],
+     [
+      0,
+      "Dívida a conferir"
+     ],
+     [
+      1,
+      "Barata no lucro recorrente?"
+     ]
+    ],
+    "olhar": [
+     "Lucro recorrente"
+    ],
+    "reacao": "não levantada",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "VBBR3",
+   "n": "Vibra",
+   "setor": "Distribuição de combustíveis",
+   "p": 31.4,
+   "d": 0.0,
+   "dt": "15/12 (fech.; dia 0,00% no Fundamentus: conferir)",
+   "mes": -8.48,
+   "a12": 26.91,
+   "d30": 2.72,
+   "lo": 23.85,
+   "hi": 39.97,
+   "resumo": "Distribuidora com P/L 5, ROIC de 21% e balanço do 3T26 muito acima do esperado.",
+   "lp": "parcial",
+   "pos": [
+    "Investor Day: −R$ 1 bi em despesas financeiras em 2027 e R$ 3,1 bi de remuneração já anunciada",
+    "Lucro R$ 2,46 bi e EBITDA ajustado de R$ 4,29 bi, acima das projeções",
+    "Alavancagem em 1,0x; JCP de R$ 499 mi",
+    "Recorde de adições de postos Petrobras",
+    "Comerc: EBITDA +17% no 3T26"
+   ],
+   "neg": [
+    "Margem turbinada pela volatilidade do petróleo",
+    "Subvenção e imposto de exportação (MPs do diesel) geram incerteza regulatória",
+    "Importação de diesel caiu em set/out (defasagem de preços)"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 37,6 bi"
+     ],
+     [
+      "Valor da firma",
+      "R$ 50,6 bi"
+     ],
+     [
+      "P/L",
+      "5,30"
+     ],
+     [
+      "P/VP",
+      "1,48"
+     ],
+     [
+      "EV/EBITDA",
+      "4,19"
+     ],
+     [
+      "LPA / VPA",
+      "5,93 / 21,17"
+     ],
+     [
+      "Dividend yield",
+      "3,9%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "Margem bruta",
+      "7,4%"
+     ],
+     [
+      "Margem EBIT",
+      "5,1%"
+     ],
+     [
+      "Margem líquida",
+      "3,3%"
+     ],
+     [
+      "ROIC",
+      "20,7%"
+     ],
+     [
+      "ROE",
+      "28,0%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida bruta",
+      "R$ 20,0 bi"
+     ],
+     [
+      "Dívida líquida",
+      "R$ 14,7 bi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 25,4 bi"
+     ],
+     [
+      "Dív. líq./PL",
+      "0,58"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Receita 12 meses",
+      "R$ 212,3 bi"
+     ],
+     [
+      "Lucro 12 meses",
+      "R$ 7,1 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 2,5 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 387 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "04/11",
+     "Balanço 3T26: lucro de R$ 2,46 bi; EBITDA ajustado de R$ 4,29 bi (+137%); recuperação tributária de R$ 379 mi"
+    ],
+    [
+     "26/11",
+     "Alta de 8,41% (R$ 35,20); em 27/11 abriu a R$ 36,25 e virou para queda (≈−5% na parcial). Sem comunicado novo (último em 11/11)."
+    ],
+    [
+     "08/12",
+     "Investor Day: corte de R$ 1 bi em despesas financeiras previsto para 2027 com menor dívida; R$ 3,1 bi de remuneração já anunciada para 2027; estuda recompra recorrente; meta de 9 mil postos até 2030 (≈7,7 mil hoje)."
+    ],
+    [
+     "09/12",
+     "Ação sobe ≈4,4–6% após o Investor Day; semana de 7 a 11/12: +2,43%."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 31,40 (−3,09%)."
+    ],
+    [
+     "15/12",
+     "Fundamentus mostra R$ 31,40 em 15/12, sem variação no dia (conferir)."
+    ],
+    [
+     "16/12",
+     "Pagamento de JCP de R$ 0,76 por ação (B3 Bora Investir)."
+    ]
+   ],
+   "bal": {
+    "placar": 2,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "Margem alta, mas tende a normalizar"
+     ],
+     [
+      0,
+      "Petróleo em queda gera efeito estoque"
+     ],
+     [
+      1,
+      "Alavancagem 1,0x"
+     ],
+     [
+      1,
+      "P/L baixo"
+     ]
+    ],
+    "olhar": [
+     "Margem por m³",
+     "Proventos"
+    ],
+    "reacao": "não levantada",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "UGPA3",
+   "n": "Ultrapar",
+   "setor": "Combustíveis, gás e logística",
+   "p": 30.54,
+   "d": 0.13,
+   "dt": "15/12 (fech.)",
+   "mes": -6.55,
+   "a12": 51.06,
+   "d30": -3.75,
+   "lo": 19.13,
+   "hi": 38.76,
+   "resumo": "EV/EBITDA 4, lucro disparou e há notícias de venda de fatia da Ipiranga; mas já subiu muito.",
+   "lp": "parcial",
+   "pos": [
+    "Lucro R$ 2,7 bi (+249%); dividendos de R$ 1,1 bi",
+    "Imprensa: interesse de Couche-Tard e Chevron na Ipiranga (não confirmado)",
+    "Alta de 48,5% em 12 meses"
+   ],
+   "neg": [
+    "Venda de fatia da Ipiranga esfriou sem oferta firme",
+    "Negociações da Ipiranga podem não evoluir",
+    "66% acima da mínima: parte da notícia já está no preço",
+    "Dívida diverge entre fontes",
+    "Importação de diesel caiu em set/out (defasagem de preços)"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 34,1 bi"
+     ],
+     [
+      "Valor da firma",
+      "R$ 49,0 bi"
+     ],
+     [
+      "P/L",
+      "6,35"
+     ],
+     [
+      "P/VP",
+      "1,76"
+     ],
+     [
+      "EV/EBITDA",
+      "3,99"
+     ],
+     [
+      "LPA / VPA",
+      "4,81 / 17,34"
+     ],
+     [
+      "Dividend yield",
+      "6,5%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "Margem bruta",
+      "10,0%"
+     ],
+     [
+      "Margem EBIT",
+      "6,6%"
+     ],
+     [
+      "Margem líquida",
+      "3,5%"
+     ],
+     [
+      "ROIC",
+      "24,9%"
+     ],
+     [
+      "ROE",
+      "27,7%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida bruta",
+      "R$ 20,0 bi"
+     ],
+     [
+      "Dívida líquida",
+      "R$ 13,6 bi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 19,4 bi"
+     ],
+     [
+      "Dív. líq./PL",
+      "0,70"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Receita 12 meses",
+      "R$ 160,7 bi"
+     ],
+     [
+      "Lucro 12 meses",
+      "R$ 5,4 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 2,6 bi"
+     ],
+     [
+      "Cresc. receita 5 anos",
+      "4,7% a.a."
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 351 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "11/11",
+     "Balanço 3T26: lucro de R$ 2,7 bi (+249%); dividendos de R$ 1,1 bi (R$ 1/ação, pagamento em 3/12)"
+    ],
+    [
+     "19/11",
+     "Dividendos confirmados: R$ 1.085 mi (≈R$ 1,00/ação), data-com 23/11, ex em 24/11, pagamento em 03/12"
+    ],
+    [
+     "23/11",
+     "Data-com do dividendo de ≈R$ 1,00 por ação; ex em 24/11"
+    ],
+    [
+     "24/11",
+     "Ex-dividendo de R$ 1,00 por ação (pagamento em 03/12); fechou a R$ 30,22 (−1,14%). Topos e fundos de 16/11 ajustados pelo provento (×0,968)"
+    ],
+    [
+     "25/11",
+     "Maior alta do Ibovespa em 2026 (+56,9% no ano até 25/11). Dividendo de R$ 1,00 (ex em 24/11) pago em 03/12 (Trademap; Seu Dinheiro)."
+    ],
+    [
+     "03/12",
+     "Pagamento do dividendo de R$ 1,00 por ação."
+    ],
+    [
+     "dez",
+     "Conversas para vender fatia da Ipiranga à Couche-Tard esfriaram sem oferta firme (Estadão); Ipiranga gera mais de 70% do Ebitda. O grupo vendeu 8 postos no RS ao Grupo Zaka."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 30,50; semana de 7 a 11/12: +0,72%."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 30,54 (+0,13%). −6,5% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": 1,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "Distribuição perde força t/t"
+     ],
+     [
+      0,
+      "Neutro"
+     ],
+     [
+      1,
+      "Alavancagem ≈1,0x"
+     ],
+     [
+      0,
+      "Preço justo"
+     ]
+    ],
+    "olhar": [
+     "Margem da Ipiranga",
+     "Capex de 2027"
+    ],
+    "reacao": "não levantada (balanço em 11/11)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "VALE3",
+   "n": "Vale",
+   "setor": "Mineração",
+   "p": 55.2,
+   "d": -0.5,
+   "dt": "15/12 (fech.)",
+   "mes": -4.18,
+   "a12": -17.61,
+   "d30": -13.07,
+   "lo": 55.19,
+   "hi": 87.97,
+   "resumo": "Perto da mínima, DY de 8,8%, mas lucro caiu 53% e minério está fraco.",
+   "lp": "observar",
+   "pos": [
+    "Guidance mantido; capex menor a partir de 2027",
+    "Hedge de frete economiza ~US$ 3 bi",
+    "Vale Day em 1/12"
+   ],
+   "neg": [
+    "Minério perto da mínima de ≈5 anos: Dalian a 622,5 iuanes (15/12, contrato de maio); spot US$ 86,90/t, menor desde nov/2022; Simandou acelerando",
+    "Perda de ≈7 Mt em 2026 por problemas em três minas",
+    "Lucro −53% e EBITDA −20%",
+    "Sem dividendo extraordinário em 2026",
+    "Dívida subiu",
+    "Ação encostada na mínima de 52 semanas (R$ 55,19) em 15/12"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/VP",
+      "1,26"
+     ],
+     [
+      "Dividend yield",
+      "3,5%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dív. líq. expandida",
+      "US$ 16,4 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 1.559 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "27/10",
+     "Minério em Singapura a US$ 89,65/t, menor desde set/2024"
+    ],
+    [
+     "29/10",
+     "Balanço 3T26: lucro de US$ 1,255 bi (−53%), EBITDA −24%; prioriza recompra"
+    ],
+    [
+     "30/10",
+     "Ação sobe mesmo assim"
+    ],
+    [
+     "18/11",
+     "−2,22% (R$ 59,00), 7º pregão seguido de queda; minério em Dalian a 649 iuanes; futuros chineses na mínima de 4 anos em 16/11. Vale Day: data de 2026 não confirmada"
+    ],
+    [
+     "19/11",
+     "−0,88% (R$ 58,48), 8ª queda seguida e nova mínima de 52 semanas; máxima do dia de R$ 59,70. Minério em Dalian a 654 iuanes em 23/11"
+    ],
+    [
+     "24/11",
+     "−5,51% (R$ 55,19), 10ª queda seguida e nova mínima de 52 semanas; a empresa não pretende pagar dividendo extraordinário neste ano (InfoMoney). Vale Day em 01/12, em Nova York. Minério em Dalian a 657 iuanes em 25/11"
+    ],
+    [
+     "24/11",
+     "10ª queda seguida, a maior sequência em mais de 15 anos; sem fato relevante. Motivos citados: minério abaixo de US$ 100/t, siderurgia chinesa fraca e frete mais caro (Trademap; A Crítica)."
+    ],
+    [
+     "25/11",
+     "Comunicado: Vale Day 2026 em 01/12, em Nova York, às 12h de Brasília (Suno). O CFO já disse (30/10) que não deve haver dividendo extraordinário em 2026."
+    ],
+    [
+     "01/12",
+     "Vale Day: plano de elevar a produção de cobre em 160% até 2040 e guia de minério de 325–340 Mt em 2027 (≈335 Mt em 2026). Ação −0,89% no dia (InfoMoney / Exame)."
+    ],
+    [
+     "01/12",
+     "A Vale deixou de produzir ≈7 Mt de minério em 2026 por problemas em três minas (MG e PA); produção estimada em ≈335 Mt no ano (Valor)."
+    ],
+    [
+     "08/12",
+     "Minério em Dalian a 643 iuanes (−1,15%): o Politburo prometeu política fiscal proativa, sem medida concreta."
+    ],
+    [
+     "10/12",
+     "−1,55% (R$ 57,33) com minério fraco na China e saída de estrangeiros."
+    ],
+    [
+     "14/12",
+     "−4,33% (R$ 55,48), maior queda do Ibovespa no dia junto com Hapvida; a 0,5% da mínima de 52 semanas (R$ 55,19). 30 dias: −12,6%."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 55,20 (−0,50%), encostada na mínima de 52 semanas (R$ 55,19). Minério na mínima de ≈4 a 5 anos: Dalian (contrato de maio/27) a 622,5 iuanes; produção industrial da China +4,6% em novembro, abaixo dos 5% esperados; spot a US$ 86,90/t (Platts), menor desde nov/2022, com Simandou acelerando (AFR, Trading Economics, MMI)."
+    ]
+   ],
+   "bal": {
+    "placar": -1,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      -1,
+      "Minério mais fraco no 4T"
+     ],
+     [
+      0,
+      "Dólar alto ajuda, mas o minério fez mínima de 16 meses: efeito líquido neutro"
+     ],
+     [
+      0,
+      "Dívida líquida subiu"
+     ],
+     [
+      1,
+      "Múltiplos baixos"
+     ]
+    ],
+    "olhar": [
+     "Minério perto da mínima de ≈5 anos e ritmo de Simandou",
+     "Produção do 4T (relatório de fim de janeiro) depois das perdas em três minas",
+     "Relatório de produção (fim de jan)",
+     "Preço realizado do minério",
+     "Recompra"
+    ],
+    "reacao": "subiu em 30/10 mesmo com balanço fraco (magnitude não levantada)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "ABEV3",
+   "n": "Ambev",
+   "setor": "Bebidas",
+   "p": 15.57,
+   "d": 0.19,
+   "dt": "15/12 (fech.)",
+   "mes": -2.81,
+   "a12": 17.36,
+   "d30": -1.39,
+   "lo": 13.04,
+   "hi": 16.9,
+   "resumo": "",
+   "lp": "observar",
+   "pos": [
+    "R$ 8,2 bi em proventos pagos em 30/12",
+    "Lucro ajustado R$ 4,39 bi (+14,3%)",
+    "Nova recompra de até 190 mi de ações (~R$ 2,9 bi)"
+   ],
+   "neg": [
+    "Lucro líquido −10,2%; volume só +0,8%",
+    "Perto da máxima de 52 semanas"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "15,31"
+     ],
+     [
+      "P/VP",
+      "2,65"
+     ],
+     [
+      "Dividend yield",
+      "5,5%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Caixa líquido",
+      "R$ 19,2 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 612 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "29/10",
+     "Balanço 3T26: lucro de R$ 4,37 bi (acima do esperado), mas a cerveja no Brasil cresceu só 0,5%; ação −4,4%"
+    ],
+    [
+     "27/11",
+     "Sem comunicado novo na semana; JCP de R$ 0,0449 e R$ 0,0713 por ação a pagar até 31/12, data ainda não definida."
+    ],
+    [
+     "10/12",
+     "Conselho aprova R$ 6,4 bi em proventos: JCP de R$ 0,2270 e dividendos de R$ 0,1881 por ação (R$ 0,4151 no total); data-com 17/12, ex em 18/12, pagamento em 30/12, junto com JCP já aprovados (R$ 0,0449 e R$ 0,0713). Total de ≈R$ 8,2 bi em 30/12."
+    ],
+    [
+     "11/12",
+     "Ação abriu em queda: o valor anual distribuído ficou abaixo do que parte do mercado esperava."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 15,57 (+0,19%). Data-com dos proventos de R$ 0,4151 por ação em 17/12 (ex em 18/12)."
+    ]
+   ],
+   "bal": {
+    "placar": 0,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "4T é verão, mas o volume está fraco"
+     ],
+     [
+      0,
+      "Dólar alto encarece insumos"
+     ],
+     [
+      1,
+      "Caixa líquido"
+     ],
+     [
+      -1,
+      "Perto da máxima"
+     ]
+    ],
+    "olhar": [
+     "Volume de cerveja Brasil",
+     "Margem bruta"
+    ],
+    "reacao": "−4,4% no fechamento de 29/10 (balanço antes da abertura)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "MDIA3",
+   "n": "M. Dias Branco",
+   "setor": "Alimentos",
+   "p": 15.52,
+   "d": 0.71,
+   "dt": "15/12 (fech.)",
+   "mes": -4.31,
+   "a12": -33.55,
+   "d30": -8.65,
+   "lo": 14.89,
+   "hi": 25.78,
+   "resumo": "Barata e com caixa líquido, mas lucro caindo: tese de recuperação de margem.",
+   "lp": "observar",
+   "pos": [
+    "Volume vendido +2,1% (5º trimestre seguido de alta); margem bruta 32,9%",
+    "Geração operacional de caixa R$ 589 mi (+11,1%)",
+    "Capex dobrou em automação",
+    "Caixa líquido equivale a ~17% do valor de mercado",
+    "Trigo em Chicago perto da mínima de quatro meses (custo menor)"
+   ],
+   "neg": [
+    "Lucro R$ 157,7 mi (−27%); EBITDA −19,6%, margem 9,3%",
+    "Preço médio −3,6% (mix e promoções); receita −1,7%; lucro de 9 meses −13,7%",
+    "Queda de 33% em 12 meses; liquidez baixa"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 5,3 bi"
+     ],
+     [
+      "Valor da firma",
+      "R$ 4,76 bi"
+     ],
+     [
+      "P/L",
+      "8,90"
+     ],
+     [
+      "P/VP",
+      "0,61"
+     ],
+     [
+      "EV/EBITDA",
+      "4,20"
+     ],
+     [
+      "LPA / VPA",
+      "1,74 / 25,42"
+     ],
+     [
+      "Dividend yield",
+      "6,2%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "Margem bruta",
+      "32,8%"
+     ],
+     [
+      "Margem EBIT",
+      "6,9%"
+     ],
+     [
+      "Margem líquida",
+      "5,7%"
+     ],
+     [
+      "ROIC",
+      "7,7%"
+     ],
+     [
+      "ROE",
+      "6,9%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida bruta",
+      "R$ 1,5 bi"
+     ],
+     [
+      "Dívida líquida",
+      "R$ −1,0 bi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 8,6 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Receita 12 meses",
+      "R$ 10,4 bi"
+     ],
+     [
+      "Lucro 12 meses",
+      "R$ 591 mi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 158 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 20,7 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "13/11",
+     "Balanço 3T26: vendas sobem, lucro −27%, EBITDA −19,6%; ação −1,96%"
+    ],
+    [
+     "24/11",
+     "−9,34% (R$ 15,05), nova mínima de 52 semanas; motivo não confirmado em fonte"
+    ],
+    [
+     "24/11",
+     "Queda de 9,34% depois de um rebaixamento de recomendação do JPMorgan; não houve fato relevante da empresa (InfoMoney). A recomendação não entra neste estudo; registro só o fato de mercado."
+    ],
+    [
+     "27/11",
+     "Dividendo mensal de R$ 0,03 pago em 30/11; próximo com data-com em 18/12 e pagamento em 30/12."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 15,41; nova mínima de 52 semanas no período (R$ 14,89). Próximo dividendo mensal com data-com em 18/12 e pagamento em 30/12."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 15,52 (+0,71%). −4,3% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": 2,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "Trigo mais barato pode ajudar a margem, mas o EBITDA caiu 19,6% no 3T26"
+     ],
+     [
+      0,
+      "Neutro"
+     ],
+     [
+      1,
+      "Caixa líquido"
+     ],
+     [
+      1,
+      "P/VP 0,67"
+     ]
+    ],
+    "olhar": [
+     "Preço do trigo",
+     "Volume"
+    ],
+    "reacao": "−1,96% no fechamento de 13/11 (confirmar a data do balanço)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "RAPT4",
+   "n": "Randoncorp",
+   "setor": "Implementos e autopeças",
+   "p": 3.8,
+   "d": -1.04,
+   "dt": "15/12 (fech.)",
+   "mes": -16.3,
+   "a12": -36.03,
+   "d30": -5.0,
+   "lo": 3.41,
+   "hi": 8.17,
+   "resumo": "P/VP 0,46, mas prejuízo em 12 meses, dívida alta e sem dividendo: especulativa.",
+   "lp": "nao",
+   "pos": [
+    "Voltou ao lucro (R$ 19,2 mi) após prejuízo de R$ 90,5 mi no 2T26",
+    "Receita R$ 3,5 bi (+3,5%), margem bruta 27,6% (+1,1 p.p.)",
+    "Alavancagem em queda (2,54x pelo covenant; limite 3,5x); +17% no mês"
+   ],
+   "neg": [
+    "Lucro −16,9% a/a; EBITDA ajustado R$ 450 mi (−6,9%), margem 12,7%",
+    "Perdas na Addiante (R$ 32 mi); prejuízo de R$ 118,8 mi em 9 meses; sem dividendo",
+    "Alta de vendas ajudada pelo Move Brasil, que acaba no 4T"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "Valor de mercado",
+      "R$ 1,3 bi"
+     ],
+     [
+      "Valor da firma",
+      "R$ 6,30 bi"
+     ],
+     [
+      "P/L",
+      "−3,80"
+     ],
+     [
+      "P/VP",
+      "0,44"
+     ],
+     [
+      "EV/EBITDA",
+      "3,50"
+     ],
+     [
+      "LPA / VPA",
+      "−1,00 / 8,68"
+     ],
+     [
+      "Dividend yield",
+      "0,0%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "Margem bruta",
+      "26,5%"
+     ],
+     [
+      "Margem EBIT",
+      "9,7%"
+     ],
+     [
+      "Margem líquida",
+      "−1,0%"
+     ],
+     [
+      "ROIC",
+      "9,8%"
+     ],
+     [
+      "ROE",
+      "−11,5%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida bruta",
+      "R$ 9,0 bi"
+     ],
+     [
+      "Disponibilidades",
+      "R$ 4,06 bi"
+     ],
+     [
+      "Dívida líquida",
+      "R$ 4,9 bi"
+     ],
+     [
+      "Patrimônio líquido",
+      "R$ 3,0 bi"
+     ],
+     [
+      "Dív. líq./PL",
+      "1,61"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Receita 12 meses",
+      "R$ 13,2 bi"
+     ],
+     [
+      "Lucro 12 meses",
+      "R$ −350 mi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 19 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 22,0 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "28/10",
+     "Goldman Sachs com posição em derivativos equivalente a 5,1% da RAPT4"
+    ],
+    [
+     "12/11",
+     "Balanço 3T26: volta ao lucro (R$ 19,2 mi)"
+    ],
+    [
+     "13/11",
+     "+2,83%"
+    ],
+    [
+     "16/11",
+     "Leilão da OPA sobre RAPT3"
+    ],
+    [
+     "23/11",
+     "Receita líquida consolidada de outubro de R$ 1,19 bi (−2,7% a/a); acumulado do ano de R$ 11,11 bi (+0,3%) (InfoMoney)."
+    ],
+    [
+     "11/12",
+     "Fechou a R$ 3,83 (+2,96%). Receita de novembro, a última divulgação mensal, prevista para 21/12."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 3,80 (−1,04%); 14/12: R$ 3,84. −16,3% desde 30/11."
+    ]
+   ],
+   "bal": {
+    "placar": -2,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "4T pode antecipar demanda antes do fim do Move Brasil"
+     ],
+     [
+      -1,
+      "Juros altos"
+     ],
+     [
+      -1,
+      "Alavancagem 3,0x"
+     ],
+     [
+      0,
+      "P/VP 0,46"
+     ]
+    ],
+    "olhar": [
+     "Fim do Move Brasil",
+     "Receita mensal (última em novembro)"
+    ],
+    "reacao": "+2,83% no fechamento de 13/11 (balanço em 12/11)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "CEAB3",
+   "n": "C&A",
+   "setor": "Varejo de moda",
+   "p": 7.71,
+   "d": 3.07,
+   "dt": "15/12 (fech.)",
+   "mes": -15.92,
+   "a12": -41.07,
+   "d30": -5.28,
+   "lo": 6.55,
+   "hi": 14.27,
+   "resumo": "Barata (P/VP 0,64), mas a recuperação das vendas ainda não apareceu.",
+   "lp": "nao",
+   "pos": [
+    "Lucro ajustado R$ 56,5 mi acima do esperado; ação subiu até 10% no dia",
+    "Vendas digitais +27,6%",
+    "Black Friday e Natal"
+   ],
+   "neg": [
+    "Lucro reportado inflado por crédito tributário; ajustado −23,3%",
+    "Vendas em mesmas lojas só +1%"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "3,58"
+     ],
+     [
+      "P/VP",
+      "0,60"
+     ],
+     [
+      "Dividend yield",
+      "6,8%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 197 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Volume médio",
+      "R$ 117 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "26/10",
+     "−47,47% no pregão seguinte à eleição (R$ 7,27)"
+    ],
+    [
+     "04/11",
+     "Balanço 3T26: lucro de R$ 170,3 mi (+145%), ajustado −23,3%"
+    ],
+    [
+     "05/11",
+     "+8,2%"
+    ],
+    [
+     "19/11",
+     "−4,82% (R$ 7,50), 4ª maior queda do Ibovespa, com o varejo de vestuário (LREN3 −3,91%)"
+    ],
+    [
+     "26/11",
+     "Alta de 11,74% (R$ 8,47) com a queda dos juros; Black Friday: índice Cielo de 25/11 com varejo +5,0% e lojas físicas +0,1% (Central do Varejo)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 7,48 (−18,4% desde 30/11). Sem fato relevante encontrado; vendas de Natal ainda sem dado."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 7,71 (+3,07%), entre as maiores altas do Ibovespa no dia (varejo subiu com MGLU3 +3,89% e ASAI3 +3,63%). −15,9% desde 30/11 (InfoMoney)."
+    ]
+   ],
+   "bal": {
+    "placar": 2,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      1,
+      "4T sazonal forte; C&A Pay crescendo"
+     ],
+     [
+      -1,
+      "Consumo e juros"
+     ],
+     [
+      0,
+      "Dívida baixa"
+     ],
+     [
+      1,
+      "Barata depois do tombo"
+     ]
+    ],
+    "olhar": [
+     "Vendas da Black Friday",
+     "Margem bruta",
+     "Inadimplência do C&A Pay"
+    ],
+    "reacao": "+8,2% às 13h de 05/11 (máxima acima de 10%)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "PRIO3",
+   "n": "PRIO",
+   "setor": "Petróleo",
+   "p": 54.33,
+   "d": -2.46,
+   "dt": "15/12 (fech.)",
+   "mes": -13.83,
+   "a12": 37.86,
+   "d30": -14.17,
+   "lo": 38.21,
+   "hi": 73.8,
+   "resumo": "",
+   "lp": "observar",
+   "pos": [
+    "Eficiência de 95,1% em 2026; 9 poços no plano de 2027",
+    "Novos ataques a petroleiros em Ormuz e no Iraque (16/12) e estoque americano em queda"
+   ],
+   "neg": [
+    "Produção de novembro abaixo de outubro; Brent abaixo de US$ 85",
+    "Brent a US$ 83,17 em 15/12, menor em quatro meses (voltou a ≈US$ 86 em 16/12)"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "7,70"
+     ],
+     [
+      "P/VP",
+      "1,54"
+     ],
+     [
+      "EV/EBITDA",
+      "4,41"
+     ],
+     [
+      "Dividend yield",
+      "0,0%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "20,0%"
+     ],
+     [
+      "Margem líquida",
+      "23,5%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 18,5 bi"
+     ],
+     [
+      "Dív. líq./EBITDA",
+      "1,1x"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 6,2 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 2,6 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 47,4 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 602 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "03/11",
+     "Produção de outubro: 196,4 mil boe/dia (recorde)"
+    ],
+    [
+     "04/11",
+     "Balanço 3T26: lucro de US$ 521 mi (+468%), produção de 191,6 mil b/d; dívida líquida de US$ 3,46 bi"
+    ],
+    [
+     "05/11",
+     "Ação sobe com perspectiva de dividendos"
+    ],
+    [
+     "18/11",
+     "−3,27% (R$ 61,87) com o petróleo em queda; imposto de exportação de 12% vale até 31/12"
+    ],
+    [
+     "19/11",
+     "−2,70% (R$ 60,20) com o Brent perto de US$ 92; mínima de R$ 59,59"
+    ],
+    [
+     "23/11",
+     "Wahoo produz ≈40 mil bpd com quatro poços; a compra dos 20% restantes de Peregrino está na ANP, com aprovação prevista entre dez/2026 e jan/2027 (Informe Capixaba)."
+    ],
+    [
+     "03/12",
+     "Produção de novembro: 192.991 boepd (outubro: 196.375); vendas de óleo de 6.287.575 barris (outubro: 5.149.340). Poço MDP 3, em Frade, começou em 22/11 com 6,2 mil b/d."
+    ],
+    [
+     "08/12",
+     "PRIO Day: eficiência de produção de 95,1% em 2026 (88,9% em 2025); plano de 2027 com 9 poços (2 em Frade, 5 em Peregrino, 2 injetores em Wahoo). Compra dos 20% restantes de Peregrino segue na ANP (dez/26–jan/27)."
+    ],
+    [
+     "11/12",
+     "−3,35% (R$ 56,93) com o Brent abaixo de US$ 85."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 54,33 (−2,46%), com o Brent a US$ 83,17 (−1,90%), menor em quatro meses. −13,8% desde 30/11."
+    ],
+    [
+     "16/12",
+     "Brent sobe ≈3,7% (US$ 86,23 às 12h55 de NY) com estoque americano em queda (−2,1 mi barris) e quatro petroleiros em chamas em Ormuz (Reuters via Korea Times)."
+    ]
+   ],
+   "bal": {
+    "placar": 3,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      1,
+      "Produção maior e dólar alto; Brent médio do 4T depende de novembro e dezembro"
+     ],
+     [
+      -1,
+      "Brent em queda pesa mais que o dólar em alta"
+     ],
+     [
+      1,
+      "Dívida líquida/EBITDA 1,1x, caindo"
+     ],
+     [
+      1,
+      "EV/EBITDA 4,4"
+     ]
+    ],
+    "olhar": [
+     "Closing de Peregrino na ANP",
+     "Produção de novembro e dezembro",
+     "Brent médio do trimestre",
+     "Política de dividendos"
+    ],
+    "reacao": "alta em 05/11 (magnitude não levantada); em 04/11 caiu ≈8% com o Brent",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "PETR4",
+   "n": "Petrobras",
+   "setor": "Petróleo (estatal)",
+   "p": 39.04,
+   "d": -1.29,
+   "dt": "15/12 (fech.)",
+   "mes": -6.67,
+   "a12": 37.84,
+   "d30": -11.27,
+   "lo": 27.32,
+   "hi": 57.96,
+   "resumo": "",
+   "lp": "nao",
+   "pos": [
+    "R$ 9,7 bi de subvenções recebidos em 14/12 (≈R$ 28 bi acumulados)",
+    "Búzios acima de 1,3 mi b/d em 14/12, recorde",
+    "Novos ataques a petroleiros em Ormuz e no Iraque (16/12) e estoque americano em queda"
+   ],
+   "neg": [
+    "Brent de US$ 95 para US$ 85 em duas semanas",
+    "Brent a US$ 83,17 em 15/12, menor em quatro meses (voltou a ≈US$ 86 em 16/12)"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "3,58"
+     ],
+     [
+      "EV/EBITDA",
+      "2,50"
+     ],
+     [
+      "Dividend yield",
+      "12,4%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "27,8%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 299,9 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 140,4 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 39,8 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 503,2 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 2.504 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "05/11",
+     "Governo prorroga até 31/12 o imposto de 12% sobre exportação de petróleo"
+    ],
+    [
+     "10/11",
+     "Balanço 3T26: lucro de R$ 39,8 bi; dividendos de R$ 15,3 bi (abaixo do esperado)"
+    ],
+    [
+     "18/11",
+     "−1,84% (R$ 43,17) com o Brent a US$ 91,95 e o WTI no menor fechamento desde 26/08; Abicom (19/11): diesel 80% abaixo da paridade internacional, gasolina −2%. Data da apresentação do Plano 2027–31 não confirmada em fonte"
+    ],
+    [
+     "23/11",
+     "Plano Estratégico 2027–31"
+    ],
+    [
+     "23/11",
+     "Plano Estratégico 2027–2031 divulgado depois do fechamento: investimento de US$ 122 bi (+12%; US$ 86 bi em exploração e produção); dividendos ordinários de US$ 55 bi a US$ 60 bi em cinco anos; Brent de US$ 74 em 2027 e US$ 70 depois. Dividendo extraordinário de R$ 15,6 bi (R$ 1,21 por ação): data-com 07/12, ex em 08/12, pagamento em 23/12. Compra de 42% da Neomille por R$ 2,8 bi"
+    ],
+    [
+     "23/11",
+     "Confirmado: dividendo extraordinário de R$ 1,21035949 por ação (R$ 15,6 bi), data-com 07/12, ex em 08/12, pagamento em 23/12. 1ª parcela do JCP de agosto (R$ 0,674) paga em 23/11; a 2ª sai em 21/12."
+    ],
+    [
+     "24/11",
+     "−1,82% (R$ 40,55); o comando da empresa disse que novos dividendos extraordinários são possíveis, mas sem compromisso"
+    ],
+    [
+     "27/11",
+     "Resposta à CVM: o Conselho discutiu a estratégia comercial, mas não decidiu reajuste de diesel nem de gasolina. A Fazenda deve prorrogar por 30 dias a subvenção do diesel (R$ 2,12/L)."
+    ],
+    [
+     "07/12",
+     "Data-com do dividendo extraordinário de R$ 1,21 por ação; ex em 08/12 (preços e strikes ajustados)."
+    ],
+    [
+     "11/12",
+     "−2,70% (R$ 40,30) com o Brent −6%."
+    ],
+    [
+     "14/12",
+     "Recebe R$ 9,725 bi em subvenções (gasolina R$ 1,078 bi; diesel R$ 8,647 bi); acumulado nos programas ≈R$ 28 bi. Fechou a R$ 39,55 (−5,4% desde 30/11; somando o dividendo de R$ 1,21 descontado em 08/12, −2,6%)."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 39,04 (−1,29%). Búzios passou de 1,3 mi b/d em 14/12, recorde (InfoMoney). Gasolina sem reajuste há 98 dias e diesel há 199 dias (InfoMoney, 16/12)."
+    ],
+    [
+     "16/12",
+     "Brent sobe ≈3,7% (US$ 86,23 às 12h55 de NY); PETR4 subia ≈1,2% na abertura (IstoÉ)."
+    ]
+   ],
+   "bal": {
+    "placar": 0,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "Produção recorde contra Brent menor"
+     ],
+     [
+      -1,
+      "Estatal; plano pode cortar dividendo"
+     ],
+     [
+      0,
+      "Dívida alta em valor, baixa no múltiplo"
+     ],
+     [
+      1,
+      "P/L 4,1"
+     ]
+    ],
+    "olhar": [
+     "Brent médio do 4T abaixo de outubro/novembro",
+     "Plano 2027–31 (23/11)",
+     "Política de preços do diesel"
+    ],
+    "reacao": "queda em 11/11 após dividendo abaixo do esperado (magnitude não levantada)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "SUZB3",
+   "n": "Suzano",
+   "setor": "Celulose (exportadora)",
+   "p": 48.47,
+   "d": -2.57,
+   "dt": "15/12 (fech.)",
+   "mes": -8.65,
+   "a12": 2.43,
+   "d30": -10.2,
+   "lo": 39.1,
+   "hi": 58.12,
+   "resumo": "",
+   "lp": "parcial",
+   "pos": [
+    "Celulose reajustada para dezembro (+US$ 20 a 50/t) e dólar de volta a ≈R$ 5,77"
+   ],
+   "neg": [],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "7,37"
+     ],
+     [
+      "P/VP",
+      "1,19"
+     ],
+     [
+      "EV/EBITDA",
+      "7,35"
+     ],
+     [
+      "Dividend yield",
+      "1,9%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "16,1%"
+     ],
+     [
+      "Margem líquida",
+      "15,9%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 76,7 bi"
+     ],
+     [
+      "Dív. líq./EBITDA (US$)",
+      "3,7x"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 8,3 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 2,1 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 61,3 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 464 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "26/10",
+     "+10% no dia do tombo do Ibovespa, puxada pelo dólar"
+    ],
+    [
+     "05/11",
+     "Balanço 3T26: lucro de R$ 2,08 bi (+6%), EBITDA ajustado de R$ 5,7 bi; dívida de US$ 14,7 bi (3,7x)"
+    ],
+    [
+     "19/11",
+     "Dólar acima de R$ 5,90 (máxima de R$ 5,93): favorece a receita em dólar, mas a ação recuou de R$ 56,46 para R$ 54,92"
+    ],
+    [
+     "26/11",
+     "Gecex eleva de 14,4% para 25%, por 12 meses, a tarifa de importação do papel cutsize (Reuters/Investing)."
+    ],
+    [
+     "27/11",
+     "Placar do 4T26 +3 → +2 (macro +1 → 0): Dólar caiu de R$ 5,91 (24/11) para ≈R$ 5,54 (27/11) com Trabuco na Fazenda; preço da celulose de dezembro ainda sem anúncio. Viés: NEUTRO ↑."
+    ],
+    [
+     "27/11",
+     "Queda de ≈4,6% (mínima de R$ 51,94) com o dólar a R$ 5,5. Preço da celulose para dezembro/janeiro: sem anúncio encontrado."
+    ],
+    [
+     "01/12",
+     "Reajuste da celulose para dezembro: +US$ 20/t na China, +US$ 30/t no resto da Ásia e +US$ 50/t nas Américas e Europa (preço final não divulgado)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 49,75 com o dólar a R$ 5,77 (era R$ 5,57 em 30/11)."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 48,47 (−2,57%), entre as maiores quedas do Ibovespa; em 16/12 de manhã era a maior baixa do índice (InfoMoney). Motivo não encontrado. −8,7% desde 30/11."
+    ]
+   ],
+   "bal": {
+    "placar": 2,
+    "revisado": "27/11/2026",
+    "criterios": [
+     [
+      2,
+      "Empresa espera caixa muito forte no 4T"
+     ],
+     [
+      0,
+      "Dólar caiu de R$ 5,91 (24/11) para ≈R$ 5,54 (27/11) com Trabuco na Fazenda; preço da celulose de dezembro ainda sem anúncio"
+     ],
+     [
+      -1,
+      "Dívida líquida/EBITDA 3,7x"
+     ],
+     [
+      0,
+      "EV/EBITDA 7,35"
+     ]
+    ],
+    "olhar": [
+     "Preço da celulose",
+     "Dólar médio do trimestre",
+     "Dívida em dólar"
+    ],
+    "reacao": "não levantada (balanço em 05/11)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "EMBJ3",
+   "n": "Embraer",
+   "setor": "Aeronaves (exportadora)",
+   "p": 111.6,
+   "d": -0.53,
+   "dt": "15/12 (fech.)",
+   "mes": 4.28,
+   "a12": 28.81,
+   "d30": -0.41,
+   "lo": 68.32,
+   "hi": 116.29,
+   "resumo": "",
+   "lp": "sim",
+   "pos": [],
+   "neg": [
+    "Tarifa de 10% dos EUA em consulta até 30/12; audiência em 14/01"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "39,86"
+     ],
+     [
+      "P/VP",
+      "4,57"
+     ],
+     [
+      "EV/EBITDA",
+      "12,2"
+     ],
+     [
+      "Dividend yield",
+      "0,5%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "11,5%"
+     ],
+     [
+      "Margem líquida",
+      "4,6%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ −1,4 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 2,1 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 367 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 82,6 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 716 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "02/10",
+     "66 entregas no 3T, recorde para um 3º trimestre"
+    ],
+    [
+     "23/10",
+     "Backlog recorde de US$ 35,7 bi"
+    ],
+    [
+     "10/11",
+     "Balanço 3T26: receita US$ 2,35 bi (+17%); guidance elevado; ação +9,3% (R$ 116,29)"
+    ],
+    [
+     "25/11",
+     "Os EUA propuseram tarifa extra de 10% sobre aviões brasileiros; a ação caiu 4,0% (mínima de R$ 97,15, fechamento de R$ 103,20) (OReporter; Trading Economics)."
+    ],
+    [
+     "27/11",
+     "Placar do 4T26 +2 → +1 (macro +1 → 0): Dólar caiu ≈6% na semana e os EUA propuseram tarifa extra de 10% sobre aviões brasileiros (25/11). Viés: NEUTRO ↑."
+    ],
+    [
+     "dez",
+     "Consulta pública do USTR sobre a tarifa de 10% em aviões brasileiros vai até 30/12; audiência em 14/01/2027. A América do Norte gerou 58,6% da receita de jan–set/2026."
+    ],
+    [
+     "11/12",
+     "Fechou a R$ 113,01 (+1,63%), a 2,8% da máxima de 52 semanas; semana de 7 a 11/12: +1,35%."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 111,60 (−0,53%). 4,3% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": 1,
+    "revisado": "27/11/2026",
+    "criterios": [
+     [
+      1,
+      "4T é o trimestre mais forte de entregas, mas o nivelamento reduz o pico"
+     ],
+     [
+      0,
+      "Dólar caiu ≈6% na semana e os EUA propuseram tarifa extra de 10% sobre aviões brasileiros (25/11)"
+     ],
+     [
+      1,
+      "Caixa líquido"
+     ],
+     [
+      -1,
+      "P/L 40"
+     ]
+    ],
+    "olhar": [
+     "Decisão do USTR após 14/01/2027",
+     "Entregas do 4T (início de jan)",
+     "Guidance de 2027"
+    ],
+    "reacao": "+9,3% no fechamento de 10/11",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "CSNA3",
+   "n": "CSN",
+   "setor": "Siderurgia e mineração",
+   "p": 2.54,
+   "d": -5.93,
+   "dt": "15/12 (fech.)",
+   "mes": -36.66,
+   "a12": -73.81,
+   "d30": -31.72,
+   "lo": 2.54,
+   "hi": 10.89,
+   "resumo": "",
+   "lp": "nao",
+   "pos": [
+    "Antidumping definitivo no laminado a quente chinês publicado (02/12)"
+   ],
+   "neg": [
+    "11 quedas seguidas até 15/12; venda da CSN Cimentos cobre só ≈28% da dívida líquida de R$ 44,9 bi",
+    "Alavancagem de 4,23x; ação −33% em dezembro, mínima de 52 semanas"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "−0,93"
+     ],
+     [
+      "P/VP",
+      "0,31"
+     ],
+     [
+      "EV/EBITDA",
+      "4,99"
+     ],
+     [
+      "Dividend yield",
+      "0,0%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "−33,5%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 41,7 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ −3,6 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ −1,1 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 3,4 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 101 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "30/10",
+     "Exclusividade com a chinesa Huaxin para vender a CSN Cimentos (EV R$ 12,7 bi)"
+    ],
+    [
+     "09/11",
+     "Contrato assinado para vender a CSN Cimentos à chinesa Huaxin (valor da empresa de R$ 12,7 bi)"
+    ],
+    [
+     "12/11",
+     "Balanço 3T26: prejuízo de R$ 1,12 bi (3 meses)"
+    ],
+    [
+     "13/11",
+     "−12,06%, mínima de 52 semanas"
+    ],
+    [
+     "13/11",
+     "−12,06% no dia, nova mínima de 52 semanas (R$ 3,72); motivo do dia não confirmado"
+    ],
+    [
+     "18/11",
+     "Fechou a R$ 3,65 (−3,2%), nova mínima de 52 semanas; em 19/11 a mínima foi R$ 3,48"
+    ],
+    [
+     "19/11",
+     "Conselho elegeu Alexandre Silva D’Ambrosio diretor executivo (mandato até 09/12/2027). Nenhuma emissão de ações, conversão ou capitalização anunciada (ver o Radar Subscrição). Dívida líquida de R$ 44,9 bi e alavancagem de 4,23x no 3T26"
+    ],
+    [
+     "19/11",
+     "−6,03% (R$ 3,43), 3ª maior queda do Ibovespa e nova mínima de 52 semanas; sem fato novo da empresa encontrado"
+    ],
+    [
+     "24/11",
+     "−6,90% (R$ 3,24), maior queda do Ibovespa e nova mínima de 52 semanas; sem fato novo da empresa encontrado"
+    ],
+    [
+     "26/11",
+     "Fato relevante: Mario Augusto da Silva (ex-presidente da Cosan) eleito diretor de Finanças e de RI a partir de 01/12. Gecex aprova antidumping definitivo sobre folha metálica da Alemanha, Holanda e Japão (a CSN é a única produtora nacional). Ação +8,41% (R$ 3,74). Radar Subscrição: nenhuma emissão de ações; alavancagem de 4,23x no 3T26 e venda da CSN Cimentos ainda sem aprovações."
+    ],
+    [
+     "02/12",
+     "−7,87%: dívida líquida de R$ 44,9 bi (4,23x o Ebitda, ante 3,49x no 2T26); sem fato novo no dia. Resolução Gecex 988 publicada: antidumping definitivo no laminado a quente chinês, com a CSN incluída na indústria doméstica."
+    ],
+    [
+     "10/12",
+     "Comunicado: a CSN nega haver negociação com credores para reestruturar dívidas."
+    ],
+    [
+     "14/12",
+     "−4,59% (R$ 2,70), nova mínima de 52 semanas; semana de 7 a 11/12: −15,43%; −33% desde 30/11."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 2,54 (−5,93%), 11ª queda seguida e nova mínima de 52 semanas; −36,7% desde 30/11. Dívida líquida de R$ 44,9 bi (set/26); a venda da CSN Cimentos à Huaxin (R$ 12,7 bi) cobre ≈28% dela e ainda não gerou caixa (InfoMoney, Times Brasil)."
+    ]
+   ],
+   "bal": {
+    "placar": -3,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      -1,
+      "Prejuízo deve continuar"
+     ],
+     [
+      -1,
+      "Dívida em dólar com dólar alto"
+     ],
+     [
+      -1,
+      "Dívida líquida de R$ 41,7 bi"
+     ],
+     [
+      0,
+      "Sem lucro"
+     ]
+    ],
+    "olhar": [
+     "Venda da CSN Cimentos (Huaxin)",
+     "Custo da dívida"
+    ],
+    "reacao": "−12,06% no fechamento de 13/11",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "CMIN3",
+   "n": "CSN Mineração",
+   "setor": "Minério de ferro",
+   "p": 4.84,
+   "d": -1.22,
+   "dt": "15/12 (fech.)",
+   "mes": -8.5,
+   "a12": -12.0,
+   "d30": 4.31,
+   "lo": 4.08,
+   "hi": 6.99,
+   "resumo": "",
+   "lp": "nao",
+   "pos": [],
+   "neg": [
+    "Minério perto da mínima de ≈5 anos (Dalian 622,5 iuanes em 15/12)"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "20,54"
+     ],
+     [
+      "EV/EBITDA",
+      "6,01"
+     ],
+     [
+      "Dividend yield",
+      "19,0%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "19,2%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 2,5 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 1,3 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ −356 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 26,3 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 35,7 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "3T26",
+     "Prejuízo de R$ 356 mi (3 meses)"
+    ],
+    [
+     "29/09",
+     "Corte da meta de produção de 2026 para 39–41 Mt"
+    ],
+    [
+     "13/11",
+     "−3,73%"
+    ],
+    [
+     "16/11",
+     "Placar do 4T26 0 → −1 (minério na mínima de 16 meses); segue “evitar” por liquidez"
+    ],
+    [
+     "18/11",
+     "+6,74% (R$ 5,07), maior alta do Ibovespa; motivo não encontrado em fonte"
+    ],
+    [
+     "26/11",
+     "Alta de 4,54% (R$ 5,07); sem fato da empresa encontrado."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 4,90 (+1,45%). Sem fato relevante encontrado."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 4,84 (−1,22%). Minério em Dalian a 622,5 iuanes (contrato de maio/27), perto da mínima de ≈5 anos."
+    ]
+   ],
+   "bal": {
+    "placar": -1,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      -1,
+      "Minério fraco e volume menor"
+     ],
+     [
+      0,
+      "Minério na mínima de 16 meses anula o ganho com o dólar"
+     ],
+     [
+      1,
+      "Dívida baixa"
+     ],
+     [
+      0,
+      "DY de 19,9% distorcido"
+     ]
+    ],
+    "olhar": [
+     "Minério",
+     "Notícias da CSN"
+    ],
+    "reacao": "−3,73% no fechamento de 13/11 (data do balanço a confirmar)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "MBRF3",
+   "n": "MBRF (Marfrig + BRF)",
+   "setor": "Proteínas",
+   "p": 18.82,
+   "d": 1.57,
+   "dt": "15/12 (fech.)",
+   "mes": -1.21,
+   "a12": -5.24,
+   "d30": 3.12,
+   "lo": 14.52,
+   "hi": 22.33,
+   "resumo": "",
+   "lp": "observar",
+   "pos": [],
+   "neg": [
+    "Revisão antitruste do USDA/DOJ na National Beef"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "54,01"
+     ],
+     [
+      "P/VP",
+      "2,28"
+     ],
+     [
+      "EV/EBITDA",
+      "6,15"
+     ],
+     [
+      "Dividend yield",
+      "0,0%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "4,2%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 51,4 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 481 mi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 210 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 26,0 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 110 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "3T26",
+     "Lucro de R$ 210 mi (3 meses)"
+    ],
+    [
+     "nov",
+     "+16,9% no mês até 13/11"
+    ],
+    [
+     "22/10",
+     "China suspende compra de carne da planta de Promissão (SP)"
+    ],
+    [
+     "18/11",
+     "Concluiu a renegociação do financiamento PPE de até US$ 535 mi (R$ 3,1 bi), com US$ 410 mi em cartas de compromisso; adesão até 31/12/2026. Ação +4,06% (R$ 18,69)"
+    ],
+    [
+     "25/11",
+     "Depois de ofício da CVM, a MBRF negou ter dobrado a meta de sinergias para R$ 2 bi (só a manchete foi lida; data exata a confirmar)."
+    ],
+    [
+     "09/12",
+     "USDA e DOJ abrem revisão de conformidade da National Beef (controlada) e da JBS pela lei de 1921; sem conclusão nem sanção."
+    ],
+    [
+     "10/12",
+     "MBRF diz cumprir as leis de concorrência; ação +4,23% (R$ 17,76), maior alta do Ibovespa."
+    ],
+    [
+     "14/12",
+     "+3,64% (R$ 18,53); semana de 7 a 11/12: +3,17%."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 18,82 (+1,57%). −1,2% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": -1,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "EBITDA estável"
+     ],
+     [
+      1,
+      "Exportadora com dólar alto"
+     ],
+     [
+      -1,
+      "Dívida líquida de R$ 51,4 bi"
+     ],
+     [
+      -1,
+      "P/L 52"
+     ]
+    ],
+    "olhar": [
+     "Andamento da revisão do USDA/DOJ",
+     "Cota da China",
+     "Margem da National Beef"
+    ],
+    "reacao": "+0,66% no fechamento de 13/11",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "TAEE11",
+   "n": "Taesa",
+   "setor": "Transmissão de energia",
+   "p": 38.34,
+   "d": -0.73,
+   "dt": "15/12 (fech.)",
+   "mes": -7.68,
+   "a12": -1.3,
+   "d30": -6.56,
+   "lo": 35.98,
+   "hi": 45.28,
+   "resumo": "",
+   "lp": "parcial",
+   "pos": [],
+   "neg": [],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "8,03"
+     ],
+     [
+      "P/VP",
+      "1,61"
+     ],
+     [
+      "EV/EBITDA",
+      "10,6"
+     ],
+     [
+      "Dividend yield",
+      "8,1%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "20,0%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 13,3 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 1,6 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 361 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 13,2 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 103 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "3T26",
+     "Lucro de R$ 361 mi (3 meses)"
+    ],
+    [
+     "11/11",
+     "3T26: lucro regulatório de R$ 363,8 mi (+12,5%), receita de R$ 798,4 mi, EBITDA de R$ 687,2 mi; alavancagem de 4,2x para 4,7x"
+    ],
+    [
+     "17/11",
+     "O Fundamentus reduziu a mínima e a máxima de 52 semanas em cerca de 2,5% (R$ 36,91 → R$ 35,98; R$ 46,45 → R$ 45,28) e o preço passou de R$ 41,89 (16/11, 13h30) para R$ 40,77. Indica ajuste por provento; não confirmei a data ex nem o valor."
+    ],
+    [
+     "26/11",
+     "Pagamento de R$ 0,60/unit"
+    ],
+    [
+     "26/11",
+     "Pagos dividendos de R$ 0,2408 e JCP de R$ 0,3595 por unit (data-com 14/08). Próximo: R$ 1,0561 por unit em 27/01/2027. Ação +4,28% em 26/11 (R$ 41,46)."
+    ],
+    [
+     "11/12",
+     "Fechou a R$ 38,35. Sem fato novo encontrado; próximo provento (R$ 1,0561/unit) em 27/01/2027."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 38,34 (−0,73%); −7,7% desde 30/11."
+    ]
+   ],
+   "bal": {
+    "placar": -1,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "Receita regulada estável"
+     ],
+     [
+      -1,
+      "DI longo ≈15%"
+     ],
+     [
+      0,
+      "Dívida/EBITDA ≈4x (aceitável no setor)"
+     ],
+     [
+      0,
+      "Preço justo"
+     ]
+    ],
+    "olhar": [
+     "Proventos"
+    ],
+    "reacao": "não levantada",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "GGBR4",
+   "n": "Gerdau",
+   "setor": "Siderurgia (Brasil e EUA)",
+   "p": 23.58,
+   "d": -0.08,
+   "dt": "15/12 (fech.)",
+   "mes": -10.32,
+   "a12": 22.7,
+   "d30": -4.65,
+   "lo": 16.86,
+   "hi": 26.5,
+   "resumo": "Siderúrgica com operação grande nos EUA: parte da receita é em dólar. Entrou em 16/11 como alternativa de proteção cambial com dívida baixa.",
+   "lp": "parcial",
+   "pos": [
+    "Antidumping definitivo publicado (02/12): até US$ 530/t, 5 anos"
+   ],
+   "neg": [],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "17,20"
+     ],
+     [
+      "P/VP",
+      "0,85"
+     ],
+     [
+      "EV/EBITDA",
+      "4,74"
+     ],
+     [
+      "Dividend yield",
+      "3,6%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "5,0%"
+     ],
+     [
+      "Margem líquida",
+      "3,9%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 7,7 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 2,7 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 1,6 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 46,6 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 308 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "19/11",
+     "Máxima intradiária de R$ 26,22, acima da máxima de 52 semanas de fechamento (R$ 26,17); motivo da alta de 3,65% em 18/11 não encontrado. Dividendos de ≈R$ 0,34 pagos em 15/12"
+    ],
+    [
+     "26/11",
+     "Gecex aprova antidumping definitivo por 5 anos sobre aço laminado a quente da China (alíquotas a publicar no Diário Oficial). Dividendo de R$ 0,34 por ação pago a partir de 15/12. A ação fechou a R$ 26,50, acima da máxima de 52 semanas anterior (R$ 26,17)."
+    ],
+    [
+     "02/12",
+     "Resolução Gecex 988 publicada: antidumping definitivo de até US$ 530/t no laminado a quente da China, por 5 anos (pedido de Gerdau, Usiminas e ArcelorMittal)."
+    ],
+    [
+     "14/12",
+     "−3,08% (R$ 23,60). Dividendo de R$ 0,34 pago a partir de 15/12."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 23,58 (−0,08%). Pagou dividendo de R$ 0,34 por ação (data-com 10/11) (InfoMoney)."
+    ]
+   ],
+   "bal": {
+    "placar": 2,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "Detalhes do 3T26 ainda não levantados (lucro de 3 meses: R$ 1,55 bi)"
+     ],
+     [
+      1,
+      "Dólar alto favorece a operação dos EUA"
+     ],
+     [
+      1,
+      "Dívida líquida de R$ 7,7 bi"
+     ],
+     [
+      1,
+      "P/VP 0,89 e EV/EBITDA 4,7"
+     ],
+     [
+      -1,
+      "+34,6% em 12 meses, perto da máxima"
+     ]
+    ],
+    "olhar": [
+     "Resultado da América do Norte",
+     "Preço do aço",
+     "Dólar médio do trimestre"
+    ],
+    "reacao": "não levantada",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "WEGE3",
+   "n": "WEG",
+   "setor": "Bens de capital (exportadora)",
+   "p": 46.54,
+   "d": -1.81,
+   "dt": "15/12 (fech.)",
+   "mes": -7.71,
+   "a12": -3.09,
+   "d30": -9.3,
+   "lo": 41.63,
+   "hi": 53.74,
+   "resumo": "Qualidade alta (ROE 31%, caixa líquido) e receita externa relevante. Cara: P/L de 34.",
+   "lp": "parcial",
+   "pos": [
+    "JCP de R$ 367,5 mi declarado em 16/12 (pagamento em 10/03/2027)"
+   ],
+   "neg": [],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "31,16"
+     ],
+     [
+      "P/VP",
+      "9,79"
+     ],
+     [
+      "EV/EBITDA",
+      "22,38"
+     ],
+     [
+      "Dividend yield",
+      "3,3%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "31,4%"
+     ],
+     [
+      "Margem líquida",
+      "16,4%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ −2,6 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 6,3 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 1,7 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 195,3 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 618 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "27/11",
+     "Queda de até 3,5% na abertura com o dólar mais baixo (mínima de R$ 49,31). Sem JCP ou fato relevante encontrado na semana."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 47,40. Sem fato relevante encontrado."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 46,54 (−1,81%). Fato relevante: grupo de controle redefinido. Antes: WPA (50,1%) + familiares dos fundadores (14,1%) = 64,2%. Agora: WPA e administradores da WPA e da WEG = 50,1%. Os familiares seguem acionistas, mas saem do bloco (art. 116 da Lei das S.A.; sem compra ou venda de ações)."
+    ],
+    [
+     "16/12",
+     "Declarou JCP de R$ 367,5 mi, com pagamento em 10/03/2027 (valor por ação e data-com a confirmar) (SpaceMoney)."
+    ]
+   ],
+   "bal": {
+    "placar": 0,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "Detalhes do 3T26 não levantados (lucro de 3 meses: R$ 1,67 bi)"
+     ],
+     [
+      1,
+      "Dólar médio do 4T acima do 3T"
+     ],
+     [
+      1,
+      "Caixa líquido"
+     ],
+     [
+      -1,
+      "P/L 34"
+     ],
+     [
+      -1,
+      "Perto da máxima de 52 semanas"
+     ]
+    ],
+    "olhar": [
+     "Receita externa em reais",
+     "Margem EBITDA",
+     "JCP de R$ 367,5 mi (pagamento em 10/03/2027) e nova composição do grupo de controle (50,1%)"
+    ],
+    "reacao": "não levantada",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "RENT3",
+   "n": "Localiza",
+   "setor": "Locação de veículos",
+   "p": 28.29,
+   "d": 0.75,
+   "dt": "15/12 (fech.)",
+   "mes": -18.87,
+   "a12": -35.49,
+   "d30": -5.92,
+   "lo": 27.16,
+   "hi": 54.51,
+   "resumo": "Lucro cresceu 29% no 3T26 e a ação caiu 45% em 30 dias. É o papel mais sensível a juros da lista: sobe forte se a curva ceder.",
+   "lp": "observar",
+   "pos": [],
+   "neg": [
+    "Ação perto da mínima de 52 semanas"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "7,41"
+     ],
+     [
+      "P/VP",
+      "1,15"
+     ],
+     [
+      "EV/EBITDA",
+      "4,41"
+     ],
+     [
+      "Dividend yield",
+      "7,5%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "15,6%"
+     ],
+     [
+      "Margem líquida",
+      "9,0%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 33,9 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 4,3 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 1,1 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 31,8 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 521 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "3T26",
+     "Balanço 3T26: lucro de R$ 1,125 bi (+29,1% ajustado), receita de R$ 12,3 bi, EBITDA de R$ 4,03 bi"
+    ],
+    [
+     "23/11",
+     "Norges Bank reduziu a participação de 5,03% para 4,98% (Suno)."
+    ],
+    [
+     "26/11",
+     "Alta de 15,18% (R$ 33,77) com a queda dos juros; em 27/11 abriu a R$ 37,75, foi a R$ 39,60 e devolveu tudo (parcial de R$ 33,98)."
+    ],
+    [
+     "27/11",
+     "Placar do 4T26 +2 → +1 (já no preço +1 → 0): Ação subiu de R$ 28,51 (24/11) para R$ 33,77 (26/11, +15,2% no dia) e abriu 27/11 a R$ 37,75; o desconto que justificava +1 diminuiu. Viés: NEUTRO ↑."
+    ],
+    [
+     "01/12",
+     "Ação −9,38% (maior queda do Ibovespa): tabela Fipe mostra depreciação de 20,4% no 1º ano do carro novo em dezembro (19,5% no mês anterior; média 2002–2019 de 15,1%), o que pesa no seminovo (InfoMoney / Exame)."
+    ],
+    [
+     "09/12",
+     "Dynamo passa a administrar 30,03% das ações preferenciais (RENT4)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 28,08; mínima de 52 semanas no período (R$ 27,16); −19,5% desde 30/11."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 28,29 (+0,75%). −18,9% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": 1,
+    "revisado": "27/11/2026",
+    "criterios": [
+     [
+      1,
+      "Lucro +29,1% no 3T26, em linha; diárias +10,6%"
+     ],
+     [
+      -1,
+      "Juros longos acima de 15% e Selic de 2027 revista para cima"
+     ],
+     [
+      -1,
+      "Dívida líquida ≈ valor de mercado"
+     ],
+     [
+      1,
+      "P/L 7,9"
+     ],
+     [
+      0,
+      "Ação subiu de R$ 28,51 (24/11) para R$ 33,77 (26/11, +15,2% no dia) e abriu 27/11 a R$ 37,75; o desconto que justificava +1 diminuiu"
+     ]
+    ],
+    "olhar": [
+     "Curva de juros",
+     "Depreciação por carro",
+     "Volume de seminovos"
+    ],
+    "reacao": "não levantada",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "SBSP3",
+   "n": "Sabesp",
+   "setor": "Saneamento",
+   "p": 27.5,
+   "d": -0.87,
+   "dt": "15/12 (fech.)",
+   "mes": -8.88,
+   "a12": 8.22,
+   "d30": 1.03,
+   "lo": 22.78,
+   "hi": 34.41,
+   "resumo": "Defensiva (tarifa regulada), com operação melhorando e lucro pressionado pela dívida do plano de investimentos.",
+   "lp": "parcial",
+   "pos": [
+    "Reajuste de 6,2% ao consumidor em 2027 e alta de 21,6% na tarifa de equilíbrio",
+    "Recompra de até 17,8 mi de ações (≈0,5% do free float) em 18 meses, desde 14/12"
+   ],
+   "neg": [],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "13,38"
+     ],
+     [
+      "P/VP",
+      "2,08"
+     ],
+     [
+      "EV/EBITDA",
+      "8,47"
+     ],
+     [
+      "Dividend yield",
+      "5,2%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "15,6%"
+     ],
+     [
+      "Margem líquida",
+      "17,5%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ 37,3 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 7,3 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 1,4 bi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 97,2 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 700 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "05/11",
+     "Balanço 3T26: lucro de R$ 1,388 bi (−35,7%); ajustado R$ 1,107 bi (−13,8%); EBITDA ajustado R$ 3,648 bi (+13,8%); JCP de R$ 2,64 bi (R$ 0,752/ação)"
+    ],
+    [
+     "16/11",
+     "Entrou no estudo (v7): longo prazo parcial"
+    ],
+    [
+     "26/11",
+     "Alta de 6,57% (R$ 30,35); sem fato da empresa confirmado na semana."
+    ],
+    [
+     "01/12",
+     "Arsesp autoriza reajuste médio de 6,2% nas tarifas a partir de 01/01/2027; a Sabesp calcula alta de 21,6% na tarifa de equilíbrio, com a diferença coberta pelo fundo estadual FAUSP (≈R$ 3,7 bi em 2027, segundo a Arsesp)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 27,74 (−8,1% desde 30/11)."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 27,50 (−0,87%). Conselho aprovou (11/12) recompra de até 17,8 mi de ações (≈0,5% das ações em circulação) em 18 meses, a partir de 14/12, para planos de incentivo (Safra)."
+    ]
+   ],
+   "bal": {
+    "placar": -1,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      0,
+      "EBITDA +13,8%, lucro ajustado −13,8%: forças opostas"
+     ],
+     [
+      0,
+      "Tarifa regulada: pouco efeito de dólar; juros pesam na dívida"
+     ],
+     [
+      -1,
+      "Dívida líquida de R$ 37,3 bi e crescendo"
+     ],
+     [
+      0,
+      "P/L 13"
+     ]
+    ],
+    "olhar": [
+     "Efeito do reajuste de 2027 no guidance",
+     "Resultado financeiro",
+     "Custos de energia e inadimplência",
+     "Execução da recompra de até 17,8 mi de ações"
+    ],
+    "reacao": "não levantada (balanço em 05/11)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "LREN3",
+   "n": "Lojas Renner",
+   "setor": "Varejo de moda",
+   "p": 8.8,
+   "d": 0.57,
+   "dt": "15/12 (fech.)",
+   "mes": -14.4,
+   "a12": -35.36,
+   "d30": -9.47,
+   "lo": 8.67,
+   "hi": 15.43,
+   "resumo": "Barata e sem dívida (caixa líquido de R$ 1,2 bi, P/L 6,7, DY 9,5%), mas o resultado está piorando e a empresa retirou as projeções.",
+   "lp": "observar",
+   "pos": [],
+   "neg": [
+    "Ação perto da mínima de 52 semanas"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "6,06"
+     ],
+     [
+      "P/VP",
+      "0,87"
+     ],
+     [
+      "EV/EBITDA",
+      "1,74"
+     ],
+     [
+      "Dividend yield",
+      "7,9%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "14,3%"
+     ],
+     [
+      "Margem líquida",
+      "9,2%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ −1,2 bi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 1,5 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 246 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 8,9 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 280 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "05/11",
+     "Balanço 3T26: lucro de R$ 246,4 mi (−11,8%); receita de varejo R$ 3,03 bi (−1,6%); vendas em mesmas lojas −2,5%; retirou as projeções de 2026 e 2027–2030"
+    ],
+    [
+     "19/11",
+     "−3,91% (R$ 9,10) com o varejo de vestuário; mínima de R$ 9,09"
+    ],
+    [
+     "26/11",
+     "Alta de 8,21% (R$ 10,02); Black Friday: índice Cielo de 25/11 com varejo +5,0% e e-commerce +16,9% (Central do Varejo)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 8,75, perto da mínima de 52 semanas (R$ 8,67). Sem fato relevante encontrado."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 8,80 (+0,57%). −14,4% desde 30/11. Sem fato relevante encontrado."
+    ]
+   ],
+   "bal": {
+    "placar": 0,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      -1,
+      "3T26 fraco (lucro −11,8%; sem itens extraordinários, −24,5%) e projeções retiradas"
+     ],
+     [
+      -1,
+      "Juros altos e consumo seletivo"
+     ],
+     [
+      1,
+      "Caixa líquido"
+     ],
+     [
+      1,
+      "P/L 6,7 e DY 9,5%"
+     ]
+    ],
+    "olhar": [
+     "Vendas de Black Friday e Natal",
+     "Perdas de crédito",
+     "Margem bruta"
+    ],
+    "reacao": "não levantada (balanço em 05/11)",
+    "data_confirmada": null
+   }
+  },
+  {
+   "t": "USIM5",
+   "n": "Usiminas",
+   "setor": "Siderurgia e mineração",
+   "p": 4.4,
+   "d": -1.35,
+   "dt": "15/12 (fech.)",
+   "mes": -15.55,
+   "a12": -25.93,
+   "d30": -7.95,
+   "lo": 4.4,
+   "hi": 12.04,
+   "resumo": "",
+   "lp": "nao",
+   "pos": [
+    "Antidumping definitivo publicado (02/12): até US$ 530/t, 5 anos",
+    "Kopernik Global Investors chegou a 5,12% das PN (comunicado de 15/12)"
+   ],
+   "neg": [
+    "Ação na mínima de 52 semanas",
+    "Nova mínima de 52 semanas em 15/12 (R$ 4,40)"
+   ],
+   "fund": {
+    "Valuation": [
+     [
+      "P/L",
+      "3,81"
+     ],
+     [
+      "P/VP",
+      "0,26"
+     ],
+     [
+      "EV/EBITDA",
+      "2,20"
+     ],
+     [
+      "Dividend yield",
+      "0,0%"
+     ]
+    ],
+    "Rentabilidade": [
+     [
+      "ROE",
+      "6,9%"
+     ],
+     [
+      "Margem líquida",
+      "7,0%"
+     ]
+    ],
+    "Endividamento": [
+     [
+      "Dívida líquida",
+      "R$ −566 mi"
+     ]
+    ],
+    "Resultado": [
+     [
+      "Lucro 12 meses",
+      "R$ 1,4 bi"
+     ],
+     [
+      "Lucro 3 meses",
+      "R$ 229 mi"
+     ]
+    ],
+    "Negociação": [
+     [
+      "Valor de mercado",
+      "R$ 5,5 bi"
+     ],
+     [
+      "Volume médio",
+      "R$ 82,7 mi/dia"
+     ]
+    ]
+   },
+   "fund_dt": "15/12/2026",
+   "ev": [
+    [
+     "30/10",
+     "Balanço 3T26: lucro de R$ 243 mi (−43% sobre o 2T26); EBITDA da siderurgia de R$ 538 mi (margem 9,6%); ação abriu em queda de mais de 7%"
+    ],
+    [
+     "19/11",
+     "+2,59% (R$ 5,14), maior alta do Ibovespa; motivo não encontrado em fonte"
+    ],
+    [
+     "25/11",
+     "Resgate antecipado total da 2ª série da 8ª emissão de debêntures (R$ 400 mi)."
+    ],
+    [
+     "26/11",
+     "Gecex aprova antidumping definitivo por 5 anos sobre aço laminado a quente da China; alíquotas a publicar (Reuters/Investing)."
+    ],
+    [
+     "02/12",
+     "Resolução Gecex 988 publicada: antidumping definitivo no laminado a quente chinês (Usiminas entre as peticionárias)."
+    ],
+    [
+     "14/12",
+     "Fechou a R$ 4,46, nova mínima de 52 semanas."
+    ],
+    [
+     "15/12",
+     "Fechou a R$ 4,40 (−1,35%), nova mínima de 52 semanas. Comunicado: fundos da Kopernik Global Investors chegaram a 5,12% das ações preferenciais (Acionista)."
+    ]
+   ],
+   "bal": {
+    "placar": 0,
+    "revisado": "19/11/2026",
+    "criterios": [
+     [
+      -1,
+      "3T26 abaixo do esperado; empresa vê pressão nos próximos meses"
+     ],
+     [
+      -1,
+      "Minério na mínima de 16 meses"
+     ],
+     [
+      1,
+      "Caixa líquido"
+     ],
+     [
+      1,
+      "P/VP 0,28"
+     ]
+    ],
+    "olhar": [
+     "Preço do aço e do minério",
+     "Volume da mineração",
+     "Fala da administração",
+     "Participação da Kopernik (5,12% das PN)"
+    ],
+    "reacao": "abriu em queda de mais de 7% em 30/10",
+    "data_confirmada": null
+   }
+  }
+ ]
+}
