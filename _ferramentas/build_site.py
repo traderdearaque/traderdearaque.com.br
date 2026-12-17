@@ -265,7 +265,7 @@ def pagina(ed, root, ativo, titulo, corpo, capa=False):
 <footer class="footer sitefoot">
 <p class="disclaimer">{DISCLAIMER}</p>
 <p class="sign">Trader de Araque · traderdearaque.com.br · Editores: Felipe Matos e Luiz Otávio</p>
-<p class="contato">Fale com o Araque: <a href="mailto:contato@traderdearaque.com.br">contato@traderdearaque.com.br</a></p>
+<p class="contato">Fale com o Araque: <a href="mailto:traderdearaque@outlook.com">traderdearaque@outlook.com</a></p>
 </footer>
 </div>
 <script>{{const a=document.querySelector('.nav [aria-current]');if(a){{const n=a.parentElement;n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2}}}}</script>
@@ -516,7 +516,7 @@ def pagina_quem(root=''):
 <li><b>Uma edição por dia.</b> Nada aqui é ao vivo; cada página mostra a data e a hora da edição.</li>
 </ul>
 <h3 class="art">Fale com a gente</h3>
-<p>Sugestão, crítica, errata ou só para dizer que o palpite de ontem foi um desastre: <a href="mailto:contato@traderdearaque.com.br">contato@traderdearaque.com.br</a>. A gente lê tudo, e as melhores reclamações viram tirada.</p>
+<p>Sugestão, crítica, errata ou só para dizer que o palpite de ontem foi um desastre: <a href="mailto:traderdearaque@outlook.com">traderdearaque@outlook.com</a>. A gente lê tudo, e as melhores reclamações viram tirada.</p>
 </div></section>'''
 
 
