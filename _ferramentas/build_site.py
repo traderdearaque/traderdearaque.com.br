@@ -393,19 +393,19 @@ def manchete_mat(ed):
 
 def pagina_edicao(eds):
     hoje = eds[0]
-    pdf = (f'<a class="btn alt" href="edicoes/pdf/{hoje.code}.pdf">Baixar PDF</a>' if hoje.pdf else '')
+    pdf = (f'<a class="btn alt" href="edicoes/pdf/{hoje.code}.pdf" target="_blank" rel="noopener">Baixar PDF</a>' if hoje.pdf else '')
     linhas = ''.join(
         f'<tr><td>{e.date.strftime("%d/%m/%Y")}<br><span class="small">{DIAS[e.date.weekday()]}</span></td>'
-        f'<td>{esc(e.manchete)}</td><td class="n"><a href="edicoes/{e.code}.html">Ler</a>'
-        + (f' · <a href="edicoes/pdf/{e.code}.pdf">PDF</a>' if e.pdf else '') + '</td></tr>'
+        f'<td>{esc(e.manchete)}</td><td class="n"><a href="edicoes/{e.code}.html" target="_blank" rel="noopener">Ler</a>'
+        + (f' · <a href="edicoes/pdf/{e.code}.pdf" target="_blank" rel="noopener">PDF</a>' if e.pdf else '') + '</td></tr>'
         for e in eds)
     return f'''<section class="hero">
 <div><p class="kicker">Edição completa de hoje</p>
 <h1 class="arth1">{esc(hoje.manchete)}</h1>
 <p>A edição inteira numa página só, do jeito que sai no papel: sem menu, sem cliques, rolando de cima a baixo. Boa para ler com o café ou mandar imprimir.</p>
-<p class="btns"><a class="btn" href="edicoes/{hoje.code}.html">Ler como jornal</a>{pdf}</p>
+<p class="btns"><a class="btn" href="edicoes/{hoje.code}.html" target="_blank" rel="noopener">Ler como jornal</a>{pdf}</p>
 <p class="small">{hoje.code} · {data_longa(hoje.date)}</p></div>
-<a class="thumb" href="edicoes/{hoje.code}.html" aria-label="Abrir a edição completa">{seal("")}</a>
+<a class="thumb" href="edicoes/{hoje.code}.html" target="_blank" rel="noopener" aria-label="Abrir a edição completa">{seal("")}</a>
 </section>
 <section class="section"><div class="sec-head"><h2>Edições anteriores</h2><span class="sub">Últimos 30 dias, da mais nova para a mais antiga</span></div>
 <table class="tbl"><tr><th>Data</th><th>Manchete</th><th class="n">Abrir</th></tr>{linhas}</table>
@@ -2131,7 +2131,7 @@ def gerar(edicoes_dir, out, dados_dir=None, ranking_info=None):
     w('quem-somos.html', P(ed, '', 'quem-somos.html', 'Quem somos · Trader de Araque', pagina_quem()))
     w('como-confere.html', P(ed, '', '', 'Como o Araque confere · Trader de Araque', pagina_como()))
     for e in eds:
-        shutil.copy(e.path, os.path.join(out, 'edicoes', e.code + '.html'))
+        open(os.path.join(out, 'edicoes', e.code + '.html'), 'w', encoding='utf-8').write(com_paginacao(e))
         if e.pdf:
             shutil.copy(e.pdf, os.path.join(out, 'edicoes', 'pdf', e.code + '.pdf'))
     w('CNAME', 'traderdearaque.com.br\n')
@@ -2144,6 +2144,30 @@ def gerar(edicoes_dir, out, dados_dir=None, ranking_info=None):
 
 
 DIAS_ARQUIVO = 30
+
+FOLIO_CSS = ('<style id="folio-css">.folio{font-family:\'Franklin\',Arial,sans-serif;font-size:11px;letter-spacing:.08em;'
+             'text-transform:uppercase;color:#6b6252;text-align:center;border-top:1px solid #cfc6b0;margin:10px 0 0;padding:5px 0 0}'
+             '@media print{.folio{display:none}}'
+             '@page{@bottom-center{content:"Trader de Araque · %s · página " counter(page) " de " counter(pages);'
+             'font-family:Arial,sans-serif;font-size:7pt;letter-spacing:.06em;color:#6b6252}}</style>')
+
+
+def com_paginacao(ed):
+    """Cópia da edição para o site com o número da página no pé de cada página (tela e impressão).
+    Se a edição já vier com a paginação do jornal, fica como está."""
+    h = ed.raw
+    if 'class="folio"' in h:
+        return h
+    s = BeautifulSoup(h, 'lxml')
+    pages = s.select('div.page')
+    if not pages:
+        return h
+    for i, pg in enumerate(pages, 1):
+        f = s.new_tag('div', attrs={'class': 'folio'})
+        f.string = f'Página {i} de {len(pages)}'
+        pg.append(f)
+    s.head.append(BeautifulSoup(FOLIO_CSS % ed.code, 'html.parser'))
+    return str(s)
 
 
 def poda_edicoes(ed_dir):
@@ -2183,6 +2207,13 @@ def gerar_no_repo(repo):
     os.makedirs(os.path.join(src, 'pdf'))
     ed_dir = os.path.join(repo, 'edicoes')
     poda_edicoes(ed_dir)
+    for f in os.listdir(ed_dir):            # número de página nas edições servidas pelo site
+        if re.match(r'Ed_\d\d_\d\d_\d\d_TA\.html$', f):
+            caminho = os.path.join(ed_dir, f)
+            e = Edicao(caminho, os.path.join(ed_dir, 'pdf'))
+            novo = com_paginacao(e)
+            if novo != e.raw:
+                open(caminho, 'w', encoding='utf-8').write(novo)
     for f in os.listdir(ed_dir):
         if f.endswith('.html'):
             shutil.copy(os.path.join(ed_dir, f), os.path.join(src, 'html', f))
