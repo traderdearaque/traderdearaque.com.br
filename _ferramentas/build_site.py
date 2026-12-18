@@ -1474,42 +1474,50 @@ def pagina_ligado(curto, li, ed, mats):
 
 # ---------------------------------------------------------------- busca
 def indice_busca(eds, mats, dados, direcao):
-    ed = eds[0]
-    d = ed.date.strftime('%d/%m/%Y')
+    """Índice da busca. Cada item: t título, u link, k tipo, d data, x resumo, h texto do título (normalizado),
+    n texto completo (normalizado), o ordem (data AAAAMMDD, para mostrar os mais novos primeiro)."""
     L = []
-    def add(t, u, k, dd, x, n):
-        L.append({'t': t, 'u': u, 'k': k, 'd': dd, 'x': x, 'n': norm(n)})
-    man = manchete_mat(ed)
-    lf = dados_ed(ed).get('linha_fina') or ''
-    add(ed.manchete, 'noticias/manchete.html', 'Notícia', d, lf,
-        ed.manchete + ' ' + ' '.join(text(n) for n in man['nodes']) if man else ed.manchete)
-    for m in mats:
-        add(m['titulo'], f'noticias/{m["slug"]}.html', 'Notícia', d, m.get('resumo') or '',
-            m['titulo'] + ' ' + ' '.join(text(n) for n in m['nodes']))
-    for c, li in ligados(ed):
-        add(c, f'noticias/{slug_ligado(c)}.html', 'Fique ligado', d, '', c + '  ' + text(li))
+    def add(t, u, k, dd, x, titulo, corpo, ordem):
+        L.append({'t': t, 'u': u, 'k': k, 'd': dd, 'x': x, 'h': norm(titulo), 'n': norm(titulo + ' ' + corpo), 'o': ordem})
+    for i, e in enumerate(eds):
+        d = e.date.strftime('%d/%m/%Y')
+        o = int(e.date.strftime('%Y%m%d'))
+        hoje = i == 0
+        ms = mats if hoje else le_materias(e)
+        lf = dados_ed(e).get('linha_fina') or ''
+        # manchete: só o título e a linha fina (a página da manchete repete a capa inteira)
+        add(e.manchete, 'noticias/manchete.html' if hoje else f'edicoes/{e.code}.html', 'Notícia', d, lf,
+            e.manchete, lf, o)
+        for m in ms:
+            corpo = ' '.join(text(n) for n in m['nodes'])
+            add(m['titulo'], f'noticias/{m["slug"]}.html' if hoje else f'edicoes/{e.code}.html', 'Notícia', d,
+                m.get('resumo') or '', m['titulo'], corpo, o)
+        for c, li in ligados(e):
+            add(c, f'noticias/{slug_ligado(c)}.html' if hoje else f'edicoes/{e.code}.html', 'Fique ligado', d, '',
+                c, text(li), o)
+        add(f'Edição de {d}: {e.manchete}', f'edicoes/{e.code}.html', 'Edição', d, '', e.manchete + ' ' + d, '', o - 1)
     for a in dados.get('ativos', []):
         x = f'{a.get("resumo", "")} {a.get("setor", "")}'.strip()
-        add(f'{a["t"]} · {a["n"]}', f'acoes/{a["t"]}.html', 'Ação', '', x, f'{a["t"]}  {a["n"]} {x} ')
+        add(f'{a["t"]} · {a["n"]}', f'acoes/{a["t"]}.html', 'Ação', '', x, f'{a["t"]} {a["n"]}', x, 0)
     if direcao:
-        dd = direcao.get('data') or d
         for a in direcao.get('ativos', []):
             mot = a.get('motivo') or a.get('resumo') or ''
-            add(f'Resultado 4T26 · {a["ticker"]}', f'resultados/{a["ticker"]}.html', 'Resultado', dd, mot,
-                f'Resultado 4T26  {a["ticker"]} {a.get("nome", "")} {mot}')
-    for e in eds:
-        tits = [m['titulo'] for m in le_materias(e)]
-        add(e.manchete, f'edicoes/{e.code}.html', 'Edição', e.date.strftime('%d/%m/%Y'), ' '.join(tits),
-            e.manchete + ' ' + ' '.join(tits) + ' ')
+            add(f'Resultado 4T26 · {a["ticker"]} · {a.get("empresa", "")}', f'resultados/{a["ticker"]}.html', 'Resultado', '',
+                mot, f'{a["ticker"]} {a.get("empresa", "")}', mot, 0)
     return 'window.BUSCA=' + json.dumps(L, ensure_ascii=False, separators=(',', ':')) + ';'
 
 
 BUSCA_JS = ('<script>(function(){function n(s){return s.normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase()}'
+            'function esc(s){return s.replace(/[.*+?^${}()|[\\]\\\\]/g,"\\\\$&")}'
             'var q=document.getElementById("q"),r=document.getElementById("res"),inf=document.getElementById("rinfo");'
+            'var PESO={"Notícia":0,"Fique ligado":0,"Ação":1,"Resultado":2,"Edição":3};'
             'function e(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}function go(){var t=n(q.value.trim());'
-            'r.innerHTML="";if(!t){inf.textContent="";return}var ps=t.split(/\\s+/);var a=(window.BUSCA||[]).filter(function(i){'
-            'return ps.every(function(p){return i.n.indexOf(p)>=0})});inf.textContent=a.length?(a.length+" resultado"+(a.length>1?"s":""))'
-            ':"Nada encontrado. Tente outra palavra.";a.slice(0,60).forEach(function(i){var li=document.createElement("li");'
+            'r.innerHTML="";if(!t){inf.textContent="";return}var ps=t.split(/\\s+/).map(function(p){return new RegExp("(^|[^a-z0-9])"+esc(p))});'
+            'var a=(window.BUSCA||[]).filter(function(i){return ps.every(function(p){return p.test(i.n)})});'
+            'a.forEach(function(i){i.s=(ps.every(function(p){return p.test(i.h)})?0:1)});'
+            'a.sort(function(x,y){return (PESO[x.k]-PESO[y.k])||(x.s-y.s)||(y.o-x.o)});'
+            'inf.textContent=a.length?(a.length+" resultado"+(a.length>1?"s":"")):"Nada encontrado. Tente outra palavra.";'
+            'a.slice(0,60).forEach(function(i){var li=document.createElement("li");'
             'li.innerHTML="<span class=k>"+e(i.k)+(i.d?" · "+e(i.d):"")+"</span><a href=\\""+i.u+"\\">"+e(i.t)+"</a>"+(i.x?"<p>"'
             '+e(i.x.slice(0,160))+"</p>":"");r.appendChild(li)})}var p=new URLSearchParams(location.search).get("q");'
             'if(p){q.value=p;go()}q.addEventListener("input",go)})();</script>')
