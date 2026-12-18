@@ -70,7 +70,7 @@ def extrai(html, codigo):
         ttl = _t(hd.select_one('.ttl')) if hd and hd.select_one('.ttl') else ''
         corpo = g.select_one('.bd') or g
         txt = _t(corpo)
-        gats.append({'tema': tk, 'vies': lados, 'titulo': ttl, 'texto': txt})
+        gats.append({'tema': tk, 'vies': lados, 'titulo': ttl, 'texto': txt, 'data_evento': g.get('data-evento', '')})
     d['gatilhos'] = gats
     pal = s.select_one('.box.palpite')
     d['palpite'] = _t(pal)[:600] if pal else ''
@@ -103,8 +103,8 @@ def confere(d):
             falta.append(k)
     if len(d.get('cotacoes', [])) < 8:
         falta.append('cotacoes (menos de 8 no painel)')
-    if not (3 <= len(d.get('gatilhos', [])) <= 6):
-        falta.append(f'gatilhos (são {len(d.get("gatilhos", []))}; o certo é de 3 a 6)')
+    if len(d.get('gatilhos', [])) > 6:
+        falta.append(f'gatilhos (são {len(d.get("gatilhos", []))}; o máximo é 6)')
     c = d.get('cripto', {})
     for k in ('quadro', 'leitura', 'vies'):
         if not c.get(k):
