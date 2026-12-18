@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "mes": "2026-12",
- "acertos": 3,
- "erros": 1,
- "regras": "Palpite: a faixa e o viés são conferidos pelo fechamento do Ibovespa no dia da edição. Gatilho: viés de alta acerta se o ativo subir na janela definida; viés de baixa acerta se cair; neutro/fora não pontua. Placar zera no 1º dia útil de cada mês e guarda o histórico em 'historico'.",
+ "acertos": 4,
+ "erros": 2,
+ "regras": "Palpite: a faixa e o viés são conferidos pelo fechamento do Ibovespa no dia da edição. Gatilho e cripto: viés de alta acerta se o ativo subir na janela definida; viés de baixa acerta se cair; neutro/fora não pontua. Placar zera no 1º dia útil de cada mês e guarda o histórico em 'historico'.",
  "pendentes": [
   {
    "origem": "Ed_15_12_26_TA",
@@ -12,7 +12,9 @@
    "vies": "baixa",
    "regra": "PRIO3 fecha 18/12/2026 abaixo do fechamento de 15/12/2026",
    "conferir_em": "2026-12-18",
-   "observacao": "Em 17/12 o viés do cartão passou a neutro; o viés de baixa registrado em 15/12 segue valendo. PRIO3 fechou 16/12 em R$ 54,50."
+   "observacao": "Viés de baixa registrado em 15/12. PRIO3 fechou 17/12 em R$ 56,15 (+3,03%); régua: abaixo de R$ 54,33 (fechamento de 15/12).",
+   "categoria": "gatilho",
+   "pagina": 7
   },
   {
    "origem": "Ed_15_12_26_TA",
@@ -20,7 +22,9 @@
    "ativo": "Ibovespa (IPCA-15)",
    "vies": "baixa leve",
    "regra": "Ibovespa fecha 23/12/2026 abaixo do fechamento de 22/12/2026",
-   "conferir_em": "2026-12-23"
+   "conferir_em": "2026-12-23",
+   "categoria": "gatilho",
+   "pagina": 7
   },
   {
    "origem": "Ed_16_12_26_TA",
@@ -29,24 +33,52 @@
    "vies": "alta leve",
    "regra": "BBAS3 fecha 23/12/2026 acima de R$ 14,93 (fechamento de 15/12)",
    "conferir_em": "2026-12-23",
-   "observacao": "BBAS3 fechou 16/12 em R$ 15,31."
+   "observacao": "BBAS3 fechou 17/12 em R$ 15,17 (-0,91%).",
+   "categoria": "gatilho",
+   "pagina": 7
   },
   {
-   "origem": "Ed_17_12_26_TA",
+   "origem": "Ed_18_12_26_TA",
    "tipo": "palpite_faixa",
-   "regra": "Ibovespa fecha 17/12/2026 entre 162.300 e 165.000 pontos",
-   "conferir_em": "2026-12-17"
+   "categoria": "palpite",
+   "pagina": 2,
+   "regra": "Ibovespa fecha 18/12/2026 entre 163.300 e 166.300 pontos",
+   "conferir_em": "2026-12-18"
   },
   {
-   "origem": "Ed_17_12_26_TA",
+   "origem": "Ed_18_12_26_TA",
    "tipo": "palpite_vies",
-   "regra": "Viés de alta: Ibovespa fecha 17/12/2026 acima de 163.610,00 (fechamento de 16/12)",
-   "conferir_em": "2026-12-17"
+   "categoria": "palpite",
+   "pagina": 2,
+   "vies": "baixa leve",
+   "regra": "Viés de baixa: Ibovespa fecha 18/12/2026 abaixo de 165.026,19 (fechamento de 17/12)",
+   "conferir_em": "2026-12-18"
+  },
+  {
+   "origem": "Ed_18_12_26_TA",
+   "tipo": "gatilho",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "PETR4",
+   "vies": "alta leve",
+   "regra": "PETR4 fecha 21/12/2026 acima de R$ 40,09 (fechamento de 17/12)",
+   "conferir_em": "2026-12-21"
+  },
+  {
+   "origem": "Ed_18_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 44.823 na leitura de segunda-feira, 21/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-21"
   }
  ],
  "nao_pontuam": [
-  "Ibovespa/Orçamento e RPM 17/12: viés neutro (Ed_16 e Ed_17)",
-  "PETR4/PRIO3 em 17/12: viés do dia neutro (o viés de baixa de 15/12 continua pendente)"
+  "Ibovespa/vencimento de opções 18/12: viés neutro (Ed_18)",
+  "Inflação/IPCA-15: viés de hoje neutro (o viés de baixa de 15/12 continua pendente)",
+  "Ibovespa/Orçamento e RPM 17/12: viés neutro (Ed_16 e Ed_17)"
  ],
  "conferidos": [
   {
@@ -56,7 +88,9 @@
    "conferir_em": "2026-12-15",
    "numero_real": "Ibovespa fechou 15/12 em 162.465,66 (-0,66%)",
    "resultado": "erro",
-   "conferido_em": "2026-12-16"
+   "conferido_em": "2026-12-16",
+   "categoria": "palpite",
+   "pagina": 2
   },
   {
    "origem": "Ed_15_12_26_TA",
@@ -65,7 +99,9 @@
    "conferir_em": "2026-12-15",
    "numero_real": "Ibovespa fechou 15/12 em 162.465,66 (-0,66%)",
    "resultado": "acerto",
-   "conferido_em": "2026-12-16"
+   "conferido_em": "2026-12-16",
+   "categoria": "palpite",
+   "pagina": 2
   },
   {
    "origem": "Ed_16_12_26_TA",
@@ -74,7 +110,9 @@
    "conferir_em": "2026-12-16",
    "numero_real": "Ibovespa fechou 16/12 em 163.610,00 (+0,70%)",
    "resultado": "acerto",
-   "conferido_em": "2026-12-17"
+   "conferido_em": "2026-12-17",
+   "categoria": "palpite",
+   "pagina": 2
   },
   {
    "origem": "Ed_16_12_26_TA",
@@ -83,8 +121,35 @@
    "conferir_em": "2026-12-16",
    "numero_real": "Ibovespa fechou 16/12 em 163.610,00 (+0,70%)",
    "resultado": "acerto",
-   "conferido_em": "2026-12-17"
+   "conferido_em": "2026-12-17",
+   "categoria": "palpite",
+   "pagina": 2
+  },
+  {
+   "origem": "Ed_17_12_26_TA",
+   "tipo": "palpite_faixa",
+   "regra": "Ibovespa fecha 17/12/2026 entre 162.300 e 165.000 pontos",
+   "conferir_em": "2026-12-17",
+   "numero_real": "Ibovespa fechou 17/12 em 165.026,19 (+0,87%)",
+   "resultado": "erro",
+   "conferido_em": "2026-12-18",
+   "categoria": "palpite",
+   "pagina": 2
+  },
+  {
+   "origem": "Ed_17_12_26_TA",
+   "tipo": "palpite_vies",
+   "regra": "Viés de alta: Ibovespa fecha 17/12/2026 acima de 163.610,00 (fechamento de 16/12)",
+   "conferir_em": "2026-12-17",
+   "numero_real": "Ibovespa fechou 17/12 em 165.026,19 (+0,87%)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-18",
+   "categoria": "palpite",
+   "pagina": 2
   }
  ],
- "historico": []
+ "historico": [],
+ "aproveitamento_mes": "67%",
+ "ultimo_resultado": "Palpite de 17/12: viés acertou, faixa estourou por 26 pts",
+ "comentario": "Errei a faixa por 26 pontos. Na régua do jornal é erro; no boteco, é acerto com troco."
 }
