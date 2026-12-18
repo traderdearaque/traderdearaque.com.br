@@ -4,13 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trader de Araque · jornal diário do mercado financeiro</title>
+<meta name="robots" content="noindex,nofollow">
 <meta name="claude:search" content="Site do Trader de Araque, jornal diário do mercado financeiro com cara de jornal impresso: capa com manchetes que abrem as matérias, edição completa para ler ou imprimir, páginas por ação, gatilhos da semana e placar de acertos. Informação séria com humor de boteco, atualizada uma vez por dia.">
 <meta name="description" content="Trader de Araque — jornal diário do mercado financeiro. Nvidia e petróleo levam o Ibovespa a 165 mil e o dólar abaixo de R$ 5,70; hoje vencem as opções">
+<meta name="araque:gerado" content="2026-12-18T18:13-03:00">
 <link rel="icon" type="image/jpeg" href="assets/favicon.jpg">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="sheet">
+<div id="velho" class="velho" hidden></div>
 <div class="topbar">
 <span><b>Ano I · Nº 004</b></span>
 <span>Sexta-feira, 18 de dezembro de 2026</span>
@@ -23,105 +26,44 @@
 <div class="mkicker"><span>Jornal diário do mercado financeiro</span></div>
 <h1>Trader de Araque</h1>
 <div class="mrule"></div>
-<p class="tagline"><span class="alerta">Alerta do jornal:</span> As melhores coisas da vida são de graça</p>
-<p class="byline">Editores: <strong>Felipe Matos</strong> e <strong>Luiz Otávio</strong> · Rio de Janeiro</p>
+<p class="tagline"> As melhores coisas da vida são de graça</p>
+
 </div>
 <a aria-label="Placar do Araque" class="mico placar" href="placar.html">
 <span class="mk">Placar do Araque</span>
 <span class="mv">67%</span>
-<span class="mp">Palpite de 17/12: viés acertou, faixa estourou por 26 pts</span>
-<span class="mc">“Errei a faixa por 26 pontos. Na régua do jornal é erro; no boteco, é acerto com troco.”</span>
+
+
 <span class="me">Dezembro<br/><b>4 acertos · 2 erros</b></span>
 </a>
 </div>
 </header>
-<nav class="nav" aria-label="Menu do site"><a href="index.html" aria-current=page>Capa</a><a href="edicao.html">Edição completa</a><a href="fique-ligado.html" class=alerta>Fique ligado</a><a href="agenda.html">Agenda</a><a href="acoes.html">Ações</a><a href="resultados.html">Resultados</a><a href="cripto.html">Cripto</a><a href="gatilhos.html">Gatilhos</a><a href="placar.html">Placar</a><a href="quem-somos.html">Quem somos</a></nav>
-<p class="stamp"><b>Bom dia do Araque:</b> Sexta de vencimento: o jornal chegou às 6h, as opções somem às 17h. Escolha bem em quem confiar.<span class="ed">Edição de sexta-feira, 18 de dezembro de 2026 · 6h · Ed_18_12_26_TA · O Araque sai uma vez por dia, às 6h. Fora disso, é você e o mercado.</span></p>
+<nav class="nav" aria-label="Menu do site"><button class="menubtn" type="button" aria-expanded="false" aria-controls="menu">☰ Menu<span class="aqui">Capa</span></button><div class="menu" id="menu"><a href="index.html" aria-current=page>Capa</a><a href="acoes.html">Ações</a><a href="resultados.html">Resultados</a><a href="cripto.html">Cripto</a><a href="gatilhos.html">Gatilhos</a><a href="agenda.html">Agenda</a><a href="placar.html">Placar</a><a href="edicao.html">O jornal</a><a href="quem-somos.html">Quem somos</a></div><button class="lupa" type="button" aria-label="Buscar no site" aria-expanded="false" aria-controls="buscanav"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="15" y1="15" x2="21" y2="21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></nav>
+<form class="buscanav" id="buscanav" action="busca.html" method="get" role="search" hidden><input name="q" type="search" placeholder="Buscar ação, notícia ou edição… ex.: PETR4, Copom" aria-label="Buscar no site" autocomplete="off"><button type="submit">Buscar</button></form>
+<div class="cot" role="region" aria-label="Cotações"><ul><li><span class="ck">Ibovespa</span><b>165.026</b><i class="up">▲ 0,87%</i><small>fech. 17/12</small></li><li><span class="ck">Dólar</span><b>R$ 5,678</b><i class="dn">▼ 1,72%</i><small>fech. 17/12</small></li><li><span class="ck">S&amp;P 500</span><b>7.197</b><i class="up">▲ 3,19%</i><small>fech. 17/12</small></li><li><span class="ck">Brent</span><b>US$ 89,66</b><i class="up">▲ 4,04%</i><small>fech. 17/12</small></li><li><span class="ck">Bitcoin</span><b>US$ 45.297</b><i class="up">▲ 1,36%</i><small>17/12 22h55</small></li><li><span class="ck">Minério</span><b>624 iuanes</b><i class="dn">▼ 0,16%</i><small>Dalian 18/12 8h</small></li></ul></div>
+<p class="stamp"><b>Bom dia do Araque:</b> Sexta de vencimento: o jornal chegou às 6h, as opções somem às 17h. Escolha bem em quem confiar.<span class="ed">Edição de sexta-feira, 18 de dezembro de 2026 · 6h · Ed_18_12_26_TA</span></p>
 <main>
-<p class="datanote"> <strong>Nota do editor:</strong> números de fechamento de 17/12; Ásia, futuros, petróleo e ouro lidos na madrugada de hoje, Bitcoin às 4h05 (horário de Brasília). O pregão de hoje ainda não começou.</p>
-<div aria-label="Painel de cotações" class="ticker">
-<div class="tk"><div class="l">Ibovespa</div><div class="v">165.026</div><div class="d up">▲ 0,87% (fech. 17/12)</div><div class="s">Dezembro: −7,47%</div></div>
-<div class="tk"><div class="l">Dólar</div><div class="v">R$ 5,677</div><div class="d up">▼ 1,72% (fech. 17/12)</div><div class="s">Dezembro: +1,98%</div></div>
-<div class="tk"><div class="l">Selic</div><div class="v">13,75%</div><div class="d fl">mantida em 9/12</div><div class="s">Próx. Copom: 26–27/01</div></div>
-<div class="tk"><div class="l">DI jan/28</div><div class="v">13,560%</div><div class="d up">▼ 0,045 p.p. (17/12)</div><div class="s">jan/33: 13,950%</div></div>
-<div class="tk"><div class="l">IPCA 12 meses</div><div class="v">4,82%</div><div class="d dn">acima do teto de 4,5%</div><div class="s">novembro (IBGE)</div></div>
-<div class="tk"><div class="l">Fed funds</div><div class="v">4,00–4,25%</div><div class="d dn">▲ +0,25 p.p. em 9/12</div><div class="s">Próx. FOMC: 27/01</div></div>
-<div class="tk"><div class="l">S&amp;P 500</div><div class="v">7.197</div><div class="d up">▲ 3,19% (fech. 17/12)</div><div class="s">futuro madrugada: −0,45%</div></div>
-<div class="tk"><div class="l">Nasdaq</div><div class="v">24.420</div><div class="d up">▲ 4,14% (fech. 17/12)</div><div class="s">futuro madrugada: −0,69%</div></div>
-<div class="tk"><div class="l">Dow Jones</div><div class="v">48.974</div><div class="d up">▲ 2,21% (fech. 17/12)</div><div class="s">futuro madrugada: −0,26%</div></div>
-<div class="tk"><div class="l">T-Note 10 anos</div><div class="v">4,971%</div><div class="d dn">▲ 0,064 p.p. (17/12)</div><div class="s">30 anos: 5,36%</div></div>
-<div class="tk"><div class="l">Petróleo Brent</div><div class="v">US$ 89,66</div><div class="d up">▲ 4,04% (fech. 17/12)</div><div class="s">madrugada: US$ 89,38</div></div>
-<div class="tk"><div class="l">Bitcoin</div><div class="v">US$ 44.823</div><div class="d dn">▼ 0,50% (24h)</div><div class="s">leitura 4h05 de hoje</div></div>
-</div>
-<div class="tickernote">Fontes: InfoMoney, Diário do Sudoeste, AP, Investrade, Reuters, SquawkNews, NordFX, TokenPost. Fechamentos de 17/12; linha de baixo com leituras da madrugada.</div>
-<section class="front"><article class="lead">
-<p class="kicker">Mercado · Manchete do dia</p>
-<a class="hlink" href="noticias/manchete.html"><h2 class="headline">Nvidia e petróleo levam o Ibovespa a 165 mil e o dólar abaixo de R$ 5,70; hoje vencem as opções</h2></a>
-<div aria-label="Fique ligado" class="ligado" role="note">
-<span class="lh">⚠ Fique ligado</span>
-<ul>
-<li><b>Ormuz no pior dia da guerra para os navios:</b> o Irã atingiu ao menos oito petroleiros em 24 horas, o maior número desde fevereiro, segundo fontes de segurança marítima ouvidas pela Reuters. O Brent subiu 4,04%, a US$ 89,66. O que observar: a máxima de US$ 90,18 de 10/12.</li>
-<li><b>S&amp;P 500 +3,19% e dólar −1,72%:</b> segundo melhor dia do ano em Nova York e real forte aqui, a R$ 5,677. O que observar: os futuros americanos caem na madrugada e a Micron recua no after-market.</li>
-</ul>
-</div>
-<p class="lede">O Ibovespa fechou a quinta-feira (17) em alta de 0,87%, aos 165.026 pontos, a segunda alta seguida, com Petrobras (+3,03%) pegando carona no petróleo e construtoras disparando depois do Conselho do FGTS. Em Nova York, a Nvidia subiu 11,75% e o S&amp;P 500 teve o segundo melhor pregão de 2026. Na madrugada, o Banco do Japão subiu o juro para 1,5%, os futuros americanos recuam e o Brent estava em US$ 89,38. Hoje vencem as opções sobre ações na B3.</p><p class="leiamais"><a href="noticias/manchete.html">Leia a matéria completa →</a></p>
-<div class="joke"><span class="jh">Tirada do Araque</span><p>Duas altas seguidas e o dólar abaixo de R$ 5,70. Tem gente já comprando confete para o réveillon. Calma, campeão: hoje é sexta de vencimento, e vencimento adora estragar festa no último bloco.</p></div>
-</article><aside class="side">
-<h3 class="sidehead">Termômetro do mercado</h3>
-<div class="gauge">
-<p class="nm">Brasil</p>
-<svg aria-label="Termômetro 74 de 100" role="img" viewbox="0 0 200 122" xmlns="http://www.w3.org/2000/svg"><path d="M20.0,100.0 A80,80 0 0 1 35.3,53.0 L54.7,67.1 A56,56 0 0 0 44.0,100.0 Z" fill="#b3261e" stroke="#f6f1e5" stroke-width="2"></path><path d="M35.3,53.0 A80,80 0 0 1 75.3,23.9 L82.7,46.7 A56,56 0 0 0 54.7,67.1 Z" fill="#d9722b" stroke="#f6f1e5" stroke-width="2"></path><path d="M75.3,23.9 A80,80 0 0 1 124.7,23.9 L117.3,46.7 A56,56 0 0 0 82.7,46.7 Z" fill="#e0b52a" stroke="#f6f1e5" stroke-width="2"></path><path d="M124.7,23.9 A80,80 0 0 1 164.7,53.0 L145.3,67.1 A56,56 0 0 0 117.3,46.7 Z" fill="#8fb63e" stroke="#f6f1e5" stroke-width="2"></path><path d="M164.7,53.0 A80,80 0 0 1 180.0,100.0 L156.0,100.0 A56,56 0 0 0 145.3,67.1 Z" fill="#2e8b57" stroke="#f6f1e5" stroke-width="2"></path><line stroke="#17140f" stroke-linecap="round" stroke-width="4" x1="100" x2="146.5" y1="100" y2="50.4"></line><circle cx="100" cy="100" fill="#17140f" r="7"></circle><text fill="#5d5648" font-family="Lora,Georgia,serif" font-size="11" x="14" y="117">Pânico</text><text fill="#5d5648" font-family="Lora,Georgia,serif" font-size="11" text-anchor="end" x="186" y="117">Euforia</text></svg>
-<p class="lv">Otimismo · 74/100</p>
-<ul>
-<li>Segunda alta seguida (+0,87%)</li>
-<li>Dólar −1,72%, a R$ 5,677</li>
-<li>DI de 2028 cai a 13,560%</li>
-<li>Contra: BC corta PIB de 2027 a 0,7%</li>
-</ul>
-</div>
-<div class="gauge">
-<p class="nm">Mundo</p>
-<svg aria-label="Termômetro 80 de 100" role="img" viewbox="0 0 200 122" xmlns="http://www.w3.org/2000/svg"><path d="M20.0,100.0 A80,80 0 0 1 35.3,53.0 L54.7,67.1 A56,56 0 0 0 44.0,100.0 Z" fill="#b3261e" stroke="#f6f1e5" stroke-width="2"></path><path d="M35.3,53.0 A80,80 0 0 1 75.3,23.9 L82.7,46.7 A56,56 0 0 0 54.7,67.1 Z" fill="#d9722b" stroke="#f6f1e5" stroke-width="2"></path><path d="M75.3,23.9 A80,80 0 0 1 124.7,23.9 L117.3,46.7 A56,56 0 0 0 82.7,46.7 Z" fill="#e0b52a" stroke="#f6f1e5" stroke-width="2"></path><path d="M124.7,23.9 A80,80 0 0 1 164.7,53.0 L145.3,67.1 A56,56 0 0 0 117.3,46.7 Z" fill="#8fb63e" stroke="#f6f1e5" stroke-width="2"></path><path d="M164.7,53.0 A80,80 0 0 1 180.0,100.0 L156.0,100.0 A56,56 0 0 0 145.3,67.1 Z" fill="#2e8b57" stroke="#f6f1e5" stroke-width="2"></path><line stroke="#17140f" stroke-linecap="round" stroke-width="4" x1="100" x2="155.0" y1="100" y2="60.0"></line><circle cx="100" cy="100" fill="#17140f" r="7"></circle><text fill="#5d5648" font-family="Lora,Georgia,serif" font-size="11" x="14" y="117">Pânico</text><text fill="#5d5648" font-family="Lora,Georgia,serif" font-size="11" text-anchor="end" x="186" y="117">Euforia</text></svg>
-<p class="lv">Otimismo · 80/100</p>
-<ul>
-<li>S&amp;P 500 +3,19% e Nasdaq +4,14%</li>
-<li>Euro Stoxx 50 +1,72% e Nikkei +1,20%</li>
-<li>Contra: T-Note de 10 anos a 4,971%</li>
-<li>Contra: futuros de NY em queda hoje</li>
-</ul>
-<small>Régua fixa do jornal. Brasil = 50 + 10×(Ibovespa %) − 8×(dólar %) − 30×(variação do DI jan/28 em p.p.). Mundo = 50 + 6×(S&amp;P 500 %) + 4×(Euro Stoxx 50 %) + 3×(Nikkei %). Faixas: 0–20 pânico, 21–40 medo, 41–60 cautela, 61–80 otimismo, 81–100 euforia. Não é índice oficial.</small>
-</div>
-</aside></section>
-<div class="trio" id="TRIO">
-<div class="box palpite">
-<h3>Palpite do dia <span class="tag">opinião</span></h3>
-<p><b>Baixa leve, convicção baixa.</b></p>
-<dl class="kv">
-<dt>Ibovespa</dt><dd>faixa provável de 163.300 a 166.300 pontos</dd>
-<dt>Dólar</dt><dd>R$ 5,63 a R$ 5,73</dd>
-<dt>Gatilho de alta</dt><dd>passar 165.829 (máxima de ontem)</dd>
-<dt>Gatilho de queda</dt><dd>perder 163.644 (mínima de ontem) põe 162.382 na mira</dd>
-</dl>
-<p class="small">Níveis técnicos: máxima e mínima de 17/12 (InfoMoney). A faixa de dólar é projeção do jornal. Palpite não é recomendação.</p>
-</div>
-<div class="box melhora">
-<h3>Previsão de melhora <span class="tag">opinião</span></h3>
-<div class="sem"><span class="dot y"></span><span><b>Hoje:</b> depois de duas altas, futuros de NY no vermelho, Micron caindo e vencimento de opções pedem realização.</span></div>
-<div class="sem"><span class="dot y"></span><span><b>Até o Natal:</b> passar 165.829 com firmeza pede Ormuz sem novo salto do Brent e IPCA-15 (23/12) comportado.</span></div>
-<div class="sem"><span class="dot y"></span><span><b>Janeiro:</b> trégua EUA–China (10/01), CPI americano (13/01) e Copom e Fed (26–27/01), com 82% de chance de alta lá fora.</span></div>
-<p class="small">Placar de dezembro na Bolsa até 17/12: −7,47% (conta do jornal). No ano, +2,42%.</p>
-</div>
-<div class="box sec"><h3>Placar do Araque</h3><p>Todo palpite tem régua de conferência, e o resultado sai no dia seguinte, com acerto, erro e sem desculpa.</p><p class="leiamais"><a href="placar.html">Ver o placar →</a></p><p class="leiamais"><a href="gatilhos.html">Gatilhos da semana →</a></p></div></div>
-<section class="section"><div class="sec-head"><h2>Nesta edição</h2><span class="sub">Clique na manchete para ler a matéria</span></div><div class="cards"><article class="card"><p class="kicker">Agenda do dia</p><h3><a href="noticias/possibilidades-para-o-pregao.html">Possibilidades para o pregão</a></h3><p>Para ficar de olho hoje: contas externas (8h30), exercício das opções, Petrobras, construtoras, Micron no pré-mercado de NY e manchetes de Ormuz.</p></article><article class="card"><p class="kicker">Bolsa brasileira</p><h3><a href="noticias/petroleo-nova-york-e-fgts-levam-o-indice-de-volta-aos-165-mil.html">Petróleo, Nova York e FGTS levam o índice de volta aos 165 mil</a></h3><p>O Ibovespa fechou em 165.026,19 pontos (+0,87%), depois de oscilar entre 163.644,15 e 165.829,29. O giro foi de R$ 29,3 bilhões; 45 ações subiram e 28 caíram.</p></article><article class="card"><p class="kicker">Cenário macro: Brasil</p><h3><a href="noticias/bc-corta-o-pib-de-2027-pela-metade.html">BC corta o PIB de 2027 pela metade</a></h3><p>O Relatório de Política Monetária de dezembro reduziu a projeção de crescimento de 2026 de 1,8% para 1,7% e a de 2027 de 1,4% para 0,7%.</p></article><article class="card"><p class="kicker">Cenário macro: Brasil</p><h3><a href="noticias/orcamento-aprovado-com-emenda-recorde.html">Orçamento aprovado, com emenda recorde</a></h3><p>O Congresso aprovou na noite de quinta, em votação simbólica, a LDO e o Orçamento de 2027, com despesas de R$ 7,5 trilhões.</p></article><article class="card"><p class="kicker">Estados Unidos</p><h3><a href="noticias/emprego-forte-industria-fraca-e-juro-longo-subindo.html">Emprego forte, indústria fraca e juro longo subindo</a></h3><p>Os pedidos de seguro-desemprego caíram 14 mil, a 181 mil (esperado: 195 mil), empatando com o menor nível desde 1969, ainda que ataques cibernéticos a sistemas estaduais possam ter…</p></article><article class="card"><p class="kicker">Estados Unidos</p><h3><a href="noticias/chips-puxam-o-segundo-melhor-dia-do-ano.html">Chips puxam o segundo melhor dia do ano</a></h3><p>O S&amp;P 500 subiu 3,19% (7.196,60), o Nasdaq 4,14% (24.420,18) e o Dow 2,21% (48.973,79). O índice de semicondutores saltou 8,65%: Nvidia +11,75%, AMD +11,6%, Intel +9,2% e Micron +7,24%.</p></article><article class="card"><p class="kicker">Inflação</p><h3><a href="noticias/bc-ve-inflacao-acima-do-teto-tambem-em-2027.html">BC vê inflação acima do teto também em 2027</a></h3><p>O IPCA de novembro subiu 0,36% e chegou a 4,82% em 12 meses, acima do teto de 4,5%; no ano soma 4,47%.</p></article><article class="card"><p class="kicker">Inflação</p><h3><a href="noticias/japao-a-1-5-europa-a-2-75-londres-parada.html">Japão a 1,5%, Europa a 2,75%, Londres parada</a></h3><p>Nos EUA, o CPI de novembro caiu 0,1% e ficou em 3,7% em 12 meses, com núcleo de 2,9%. Os preços de importação subiram 0,8% em novembro, contra queda esperada de 0,4%.</p></article><article class="card"><p class="kicker">Política</p><h3><a href="noticias/recesso-com-a-conta-aprovada.html">Recesso com a conta aprovada</a></h3><p>Com LDO e Orçamento aprovados, o Congresso entra em recesso na semana que vem. A Câmara ainda pode votar na segunda o projeto que regulamenta a inteligência artificial.</p></article><article class="card"><p class="kicker">Política</p><h3><a href="noticias/lutnick-se-defende-e-o-mercado-aplaude-a-nvidia.html">Lutnick se defende e o mercado aplaude a Nvidia</a></h3><p>O secretário de Comércio, Howard Lutnick, passou mais de três horas na Comissão de Bancos do Senado e defendeu que a lista interna de vendas proibidas da Nvidia equivale à lista oficial de…</p></article><article class="card"><p class="kicker">Commodities e cripto</p><h3><a href="noticias/commodities-guerra-no-golfo-leva-o-brent-a-us-89-66.html">Commodities: guerra no Golfo leva o Brent a US$ 89,66</a></h3><p>Segundo fontes de segurança marítima ouvidas pela Reuters, o Irã atingiu ao menos oito petroleiros em 24 horas, o maior número em um dia desde o início da guerra, em fevereiro; os ataques…</p></article><article class="card"><p class="kicker">Commodities e cripto</p><h3><a href="noticias/bitcoin-sexto-dia-de-saida-nos-etfs.html">Bitcoin: sexto dia de saída nos ETFs</a></h3><p>Nem o rali da Nvidia segurou o BTC: depois de US$ 46.444 na quinta, voltou a US$ 44.823 às 4h05.</p></article></div></section>
-<section class="section"><div class="sec-head"><h2>Gatilhos do Araque</h2><span class="sub">O viés da semana, com dados e risco do contrário</span></div><div class="gatlist"><a class="gatlink" href="gatilhos.html"><span class="tk">Ibovespa</span><span class="lado mix">Viés: neutro</span><span class="ttl">Vencimento de opções hoje, sexta 18/12</span></a><a class="gatlink" href="gatilhos.html"><span class="tk">PETR4 · PRIO3</span><span class="lado call">Viés PETR4: alta leve</span><span class="lado put">Viés de baixa em PRIO3 registrado em 15/12</span><span class="ttl">Ormuz e data-com da Petrobras na segunda, 21/12</span></a><a class="gatlink" href="gatilhos.html"><span class="tk">Inflação</span><span class="lado mix">Viés hoje: neutro</span><span class="lado put">Viés de baixa registrado em 15/12</span><span class="ttl">IPCA-15 de dezembro, quarta 23/12, às 9h</span></a><a class="gatlink" href="gatilhos.html"><span class="tk">BBAS3</span><span class="lado call">Viés: alta leve</span><span class="ttl">Régua vence quarta, 23/12; troca no comando ainda sem data</span></a></div></section>
-<div class="joke" style="margin-top:0"><span class="jh">Cantinho do Araque</span><p>Fechamos a semana com petróleo pegando fogo, chip voando e opção vencendo. Se você chegou até a página 8 sem operar nada, parabéns: fazer nada também é investimento, e minha paz não tem preço.</p></div>
+<div class="alerta curto" role="note"><span class="ah">⚠ Fique ligado</span><ul><li><a href="noticias/fique-ligado-ormuz-no-pior-dia-da-guerra-para-os-navios.html">Ormuz no pior dia da guerra para os navios</a></li><li><a href="noticias/fique-ligado-s-p-500-3-19-e-dolar-1-72.html">S&amp;P 500 +3,19% e dólar −1,72%</a></li></ul></div><section class="capa3"><div class="cman"><article class="man"><p class="kicker">Manchete do dia</p><h1 class="manh"><a href="noticias/manchete.html">Nvidia e petróleo levam o Ibovespa a 165 mil e o dólar abaixo de R$ 5,70; hoje vencem as opções</a></h1><p class="mlf">O Ibovespa fechou a quinta-feira (17) em alta de 0,87%, aos 165.026 pontos, a segunda alta seguida, com Petrobras (+3,03%) pegando carona no petróleo e construtoras disparando depois do Conselho do FGTS.</p><p class="leiamais"><a href="noticias/manchete.html">Leia a matéria →</a></p></article></div><aside class="clado"><article class="dest"><p class="kicker">Brasil · Mercado · Mundo</p><h2><a href="noticias/petroleo-nova-york-e-fgts-levam-o-indice-de-volta-aos-165-mil.html">Petróleo, Nova York e FGTS levam o índice de volta aos 165 mil</a></h2><p>O Ibovespa fechou em 165.026,19 pontos (+0,87%), depois de oscilar entre 163.644,15 e 165.829,29. O giro foi de R$ 29,3…</p></article><article class="dest"><p class="kicker">Brasil</p><h2><a href="noticias/bc-corta-o-pib-de-2027-pela-metade.html">BC corta o PIB de 2027 pela metade</a></h2><p>O Relatório de Política Monetária de dezembro reduziu a projeção de crescimento de 2026 de 1,8% para 1,7% e a de 2027…</p></article><article class="dest"><p class="kicker">Brasil</p><h2><a href="noticias/orcamento-aprovado-com-emenda-recorde.html">Orçamento aprovado, com emenda recorde</a></h2><p>O Congresso aprovou na noite de quinta, em votação simbólica, a LDO e o Orçamento de 2027, com despesas de R$ 7,5…</p></article></aside></section><section class="section mais"><div class="sec-head"><h2>Mais notícias</h2></div><ul class="grade"><li><span class="etq">Mercado</span><a href="noticias/possibilidades-para-o-pregao.html">Possibilidades para o pregão</a></li><li><span class="etq">Mundo</span><a href="noticias/emprego-forte-industria-fraca-e-juro-longo-subindo.html">Emprego forte, indústria fraca e juro longo subindo</a></li><li><span class="etq">Mundo</span><a href="noticias/chips-puxam-o-segundo-melhor-dia-do-ano.html">Chips puxam o segundo melhor dia do ano</a></li><li><span class="etq">Brasil</span><a href="noticias/bc-ve-inflacao-acima-do-teto-tambem-em-2027.html">BC vê inflação acima do teto também em 2027</a></li><li><span class="etq">Mundo</span><a href="noticias/japao-a-1-5-europa-a-2-75-londres-parada.html">Japão a 1,5%, Europa a 2,75%, Londres parada</a></li><li><span class="etq">Brasil</span><a href="noticias/recesso-com-a-conta-aprovada.html">Recesso com a conta aprovada</a></li><li><span class="etq">Mundo</span><a href="noticias/lutnick-se-defende-e-o-mercado-aplaude-a-nvidia.html">Lutnick se defende e o mercado aplaude a Nvidia</a></li><li><span class="etq">Cripto · Mercado · Mundo</span><a href="noticias/commodities-guerra-no-golfo-leva-o-brent-a-us-89-66.html">Commodities: guerra no Golfo leva o Brent a US$ 89,66</a></li><li><span class="etq">Cripto · Mercado</span><a href="noticias/bitcoin-sexto-dia-de-saida-nos-etfs.html">Bitcoin: sexto dia de saída nos ETFs</a></li></ul><p class="leiamais"><a href="edicao.html">Ler o jornal inteiro →</a></p></section>
 </main>
 <footer class="footer sitefoot">
 <p class="disclaimer"><b>Aviso:</b> o Trader de Araque é um jornal de informação e entretenimento. Nada aqui é recomendação de compra, venda ou investimento; palpites, vieses, termômetros e tiradas são opinião dos editores. Investir em renda variável envolve risco de perda, e opções podem perder todo o valor investido.</p>
+<p class="contato"><a href="como-confere.html">Como o Araque confere</a> · Fale com o Araque: <a href="mailto:traderdearaque@outlook.com">traderdearaque@outlook.com</a></p>
 <p class="sign">Trader de Araque · traderdearaque.com.br · Editores: Felipe Matos e Luiz Otávio</p>
-<p class="contato">Fale com o Araque: <a href="mailto:traderdearaque@outlook.com">traderdearaque@outlook.com</a></p>
+<p class="small gerado">Página gerada em 18/12/2026 às 18h13 (horário de Brasília).</p>
 </footer>
 </div>
-<script>{const a=document.querySelector('.nav [aria-current]');if(a){const n=a.parentElement;n.scrollLeft=a.offsetLeft-(n.clientWidth-a.offsetWidth)/2}}</script>
+<script>
+(function(){
+var b=document.querySelector('.menubtn'),n=document.querySelector('.nav');
+if(b){b.addEventListener('click',function(){var o=n.classList.toggle('aberto');b.setAttribute('aria-expanded',o?'true':'false')})}
+var l=document.querySelector('.lupa'),f=document.getElementById('buscanav');
+if(l&&f){l.addEventListener('click',function(){f.hidden=!f.hidden;l.setAttribute('aria-expanded',f.hidden?'false':'true');if(!f.hidden)f.querySelector('input').focus()})}
+var a=document.querySelector('.menu [aria-current]');if(a&&window.innerWidth>760){var m=a.parentElement;m.scrollLeft=a.offsetLeft-(m.clientWidth-a.offsetWidth)/2}
+var g=document.querySelector('meta[name="araque:gerado"]');
+if(g){var t=new Date(g.content),h=(Date.now()-t.getTime())/36e5;
+if(h>26){var v=document.getElementById('velho');v.hidden=false;
+v.textContent='Atenção: este site não é atualizado desde '+t.toLocaleDateString('pt-BR')+' às '+t.getHours()+'h. Os números podem estar velhos.'}}
+})();
+</script>
 </body>
 </html>

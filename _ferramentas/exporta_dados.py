@@ -4,8 +4,9 @@
 Uso: python3 exporta_dados.py <caminho do dados.json> <repo>
 
 Só passa o que pode ir a público: preço, variações, faixa de 52 semanas, resumo, visão de longo prazo,
-fatos a favor e contra, fundamentos, fatos do trimestre e o placar de direção do balanço (−5 a +5).
-NUNCA passa preço de entrada, alvo, saída, stop, notas internas ou qualquer texto que fale em call/put.
+fatos a favor e contra, fundamentos, fatos do trimestre, o que olhar no balanço e a reação histórica.
+NUNCA passa preço de entrada, alvo, saída, stop, notas internas, o placar/critérios internos do balanço
+(bal.placar, bal.c, bal.tx, bal.atual, bal.placar/vies) ou qualquer texto que fale em call/put.
 A data confirmada do balanço entra só quando o campo bal.data_confirmada existir no dados.json.
 """
 import json, os, re, sys
@@ -20,9 +21,9 @@ def ok(t):
 def exporta(origem, repo):
     d = json.load(open(origem, encoding='utf-8'))
     meta = d.get('meta', {})
-    m = re.search(r'fechamento de [^,]*?(\d\d/\d\d/\d{4})', meta.get('precos', ''))
+    m = re.search(r'fechamento de .{0,40}?(\d\d/\d\d/\d{4})', meta.get('precos', ''))
     out = {'atualizado': meta.get('atualizado', ''),
-           'precos': f'fechamento de {m.group(1)} (Fundamentus)' if m else 'último fechamento (Fundamentus)',
+           'precos': f'fechamento de {m.group(1)}' if m else 'último fechamento',
            'fonte': 'Banco de dados 4T26 do Trader de Araque', 'ativos': []}
     for x in d['ativos']:
         b = x.get('bal', {})
@@ -36,9 +37,7 @@ def exporta(origem, repo):
             'neg': [t for t in (x.get('x_neg') or []) if ok(t)],
             'fund': x.get('x_f') or {}, 'fund_dt': x.get('x_fdt') or '',
             'ev': [[dt, t] for dt, t in x.get('ev', []) if ok(t)],
-            'bal': {'placar': b.get('placar'), 'revisado': b.get('atual'),
-                    'criterios': [[c, t] for c, t in zip(b.get('c', []), b.get('tx', [])) if ok(t)],
-                    'olhar': [t for t in b.get('olhar', []) if ok(t)],
+            'bal': {'olhar': [t for t in b.get('olhar', []) if ok(t)],
                     'reacao': b.get('reac') if ok(b.get('reac')) else '',
                     'data_confirmada': b.get('data_confirmada')},
         })

@@ -1,6 +1,6 @@
 {
  "atualizado": "18/12/2026",
- "precos": "último fechamento (Fundamentus)",
+ "precos": "fechamento de 17/12/2026",
  "fonte": "Banco de dados 4T26 do Trader de Araque",
  "ativos": [
   {
@@ -122,26 +122,6 @@
     ]
    ],
    "bal": {
-    "placar": 4,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      1,
-      "Lucro acompanha o Itaú (3T26: R$ 5,06 bi, +25%)"
-     ],
-     [
-      0,
-      "Selic alta ajuda o spread; inadimplência de PF é o risco"
-     ],
-     [
-      1,
-      "Dívida líquida R$ 901 mi"
-     ],
-     [
-      1,
-      "Desconto de 17,9% sobre o NAV"
-     ]
-    ],
     "olhar": [
      "Efeito da CSLL de 25% (sancionada em 16/12; vale a partir de abril/2027) nos créditos tributários do Itaú",
      "Balanço do Itaú, que sai antes",
@@ -285,26 +265,6 @@
     ]
    ],
    "bal": {
-    "placar": 3,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      1,
-      "Lucro estável a crescente; o 4T costuma trazer o guidance do ano seguinte"
-     ],
-     [
-      0,
-      "Selic alta ajuda margem; inadimplência de PF subindo"
-     ],
-     [
-      0,
-      "Banco: capital (CET1 12,7%) no lugar de dívida"
-     ],
-     [
-      1,
-      "P/L ≈10, abaixo do histórico"
-     ]
-    ],
     "olhar": [
      "Efeito da CSLL de 25% (sancionada em 16/12; vale a partir de abril/2027) e regra do crédito compensável",
      "Efeito da CSLL de 25% no guidance de 2027",
@@ -469,26 +429,6 @@
     ]
    ],
    "bal": {
-    "placar": 1,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "Lucro cresce, mas provisões e inadimplência sobem"
-     ],
-     [
-      0,
-      "Selic alta, crédito mais caro"
-     ],
-     [
-      0,
-      "Banco"
-     ],
-     [
-      1,
-      "P/VP ≈0,85"
-     ]
-    ],
     "olhar": [
      "JCP complementar de R$ 3,9 bi (ex em 29/12)",
      "Efeito da CSLL de 25% (sancionada em 16/12; vale a partir de abril/2027) e regra do crédito compensável",
@@ -642,26 +582,6 @@
     ]
    ],
    "bal": {
-    "placar": -2,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      -1,
-      "Provisões do agro seguem altas"
-     ],
-     [
-      -1,
-      "Estatal sob fiscal pressionado"
-     ],
-     [
-      0,
-      "Banco"
-     ],
-     [
-      0,
-      "P/VP 0,49 ≈ o que o ROE justifica"
-     ]
-    ],
     "olhar": [
      "Efeito da CSLL de 25% (sancionada em 16/12; vale a partir de abril/2027) e regra do crédito compensável",
      "Confirmação do novo presidente",
@@ -782,26 +702,6 @@
     ]
    ],
    "bal": {
-    "placar": -1,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      -1,
-      "Prêmios caem; o resultado financeiro segura o lucro"
-     ],
-     [
-      0,
-      "Juro alto ajuda a receita financeira"
-     ],
-     [
-      1,
-      "Sem dívida"
-     ],
-     [
-      0,
-      "P/L ≈8, mas P/VP 5,4"
-     ]
-    ],
     "olhar": [
      "Guidance de 2027",
      "Prêmios do rural e prestamista",
@@ -957,26 +857,6 @@
     ]
    ],
    "bal": {
-    "placar": 3,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      1,
-      "Giro alto em outubro/novembro com o estresse da eleição (números mensais ainda a confirmar)"
-     ],
-     [
-      0,
-      "Volatilidade ajuda o volume; saída de estrangeiros pesa"
-     ],
-     [
-      1,
-      "Caixa líquido"
-     ],
-     [
-      0,
-      "P/L ≈13 com ROE ≈28%"
-     ]
-    ],
     "olhar": [
      "Volume médio diário de dezembro",
      "Volume médio diário de outubro a dezembro",
@@ -1147,26 +1027,6 @@
     ]
    ],
    "bal": {
-    "placar": 3,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      1,
-      "4T costuma ser o trimestre mais forte de lançamentos; repasses normalizando depois da greve da Caixa"
-     ],
-     [
-      -1,
-      "Juros longos altos"
-     ],
-     [
-      1,
-      "Caixa líquido de R$ 290,6 mi"
-     ],
-     [
-      1,
-      "P/L baixo para ROE de 73%"
-     ]
-    ],
     "olhar": [
      "Prévia operacional de janeiro",
      "Repasses",
@@ -1320,26 +1180,6 @@
     ]
    ],
    "bal": {
-    "placar": 0,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "Lançamentos +15,5%, vendas mais lentas"
-     ],
-     [
-      -1,
-      "Juros longos"
-     ],
-     [
-      0,
-      "Dívida diverge entre fontes"
-     ],
-     [
-      1,
-      "Barata"
-     ]
-    ],
     "olhar": [
      "Prévia operacional de janeiro"
     ],
@@ -1496,26 +1336,6 @@
     ]
    ],
    "bal": {
-    "placar": -2,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      -1,
-      "Base de comparação inflada pela venda única"
-     ],
-     [
-      -1,
-      "Juros"
-     ],
-     [
-      0,
-      "Dívida a conferir"
-     ],
-     [
-      1,
-      "Barata no lucro recorrente?"
-     ]
-    ],
     "olhar": [
      "Efeito do caixa de R$ 1,744 bi da venda ao FII",
      "Lucro recorrente"
@@ -1674,26 +1494,6 @@
     ]
    ],
    "bal": {
-    "placar": 2,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "Margem alta, mas tende a normalizar"
-     ],
-     [
-      0,
-      "Petróleo em queda gera efeito estoque"
-     ],
-     [
-      1,
-      "Alavancagem 1,0x"
-     ],
-     [
-      1,
-      "P/L baixo"
-     ]
-    ],
     "olhar": [
      "Margem por m³",
      "Proventos"
@@ -1868,26 +1668,6 @@
     ]
    ],
    "bal": {
-    "placar": 1,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "Distribuição perde força t/t"
-     ],
-     [
-      0,
-      "Neutro"
-     ],
-     [
-      1,
-      "Alavancagem ≈1,0x"
-     ],
-     [
-      0,
-      "Preço justo"
-     ]
-    ],
     "olhar": [
      "Margem da Ipiranga",
      "Capex de 2027"
@@ -2012,26 +1792,6 @@
     ]
    ],
    "bal": {
-    "placar": -1,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      -1,
-      "Minério mais fraco no 4T"
-     ],
-     [
-      0,
-      "Dólar alto ajuda, mas o minério fez mínima de 16 meses: efeito líquido neutro"
-     ],
-     [
-      0,
-      "Dívida líquida subiu"
-     ],
-     [
-      1,
-      "Múltiplos baixos"
-     ]
-    ],
     "olhar": [
      "Balanço do 4T26 em 18/02/2027 (confirmado; webcast em 19/02)",
      "Minério perto da mínima de ≈5 anos e ritmo de Simandou",
@@ -2119,26 +1879,6 @@
     ]
    ],
    "bal": {
-    "placar": 0,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "4T é verão, mas o volume está fraco"
-     ],
-     [
-      0,
-      "Dólar alto encarece insumos"
-     ],
-     [
-      1,
-      "Caixa líquido"
-     ],
-     [
-      -1,
-      "Perto da máxima"
-     ]
-    ],
     "olhar": [
      "Volume de cerveja Brasil",
      "Margem bruta"
@@ -2293,26 +2033,6 @@
     ]
    ],
    "bal": {
-    "placar": 2,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "Trigo mais barato pode ajudar a margem, mas o EBITDA caiu 19,6% no 3T26"
-     ],
-     [
-      0,
-      "Neutro"
-     ],
-     [
-      1,
-      "Caixa líquido"
-     ],
-     [
-      1,
-      "P/VP 0,67"
-     ]
-    ],
     "olhar": [
      "Preço do trigo",
      "Volume"
@@ -2482,26 +2202,6 @@
     ]
    ],
    "bal": {
-    "placar": -2,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "4T pode antecipar demanda antes do fim do Move Brasil"
-     ],
-     [
-      -1,
-      "Juros altos"
-     ],
-     [
-      -1,
-      "Alavancagem 3,0x"
-     ],
-     [
-      0,
-      "P/VP 0,46"
-     ]
-    ],
     "olhar": [
      "Balanço do 4T26 em 25/02/2027 (confirmado; videoconferência em 26/02)",
      "Fim do Move Brasil",
@@ -2603,26 +2303,6 @@
     ]
    ],
    "bal": {
-    "placar": 2,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      1,
-      "4T sazonal forte; C&A Pay crescendo"
-     ],
-     [
-      -1,
-      "Consumo e juros"
-     ],
-     [
-      0,
-      "Dívida baixa"
-     ],
-     [
-      1,
-      "Barata depois do tombo"
-     ]
-    ],
     "olhar": [
      "Vendas da Black Friday",
      "Margem bruta",
@@ -2766,26 +2446,6 @@
     ]
    ],
    "bal": {
-    "placar": 3,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      1,
-      "Produção maior e dólar alto; Brent médio do 4T depende de novembro e dezembro"
-     ],
-     [
-      -1,
-      "Brent em queda pesa mais que o dólar em alta"
-     ],
-     [
-      1,
-      "Dívida líquida/EBITDA 1,1x, caindo"
-     ],
-     [
-      1,
-      "EV/EBITDA 4,4"
-     ]
-    ],
     "olhar": [
      "Closing de Peregrino na ANP",
      "Produção de novembro e dezembro",
@@ -2932,26 +2592,6 @@
     ]
    ],
    "bal": {
-    "placar": 0,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "Produção recorde contra Brent menor"
-     ],
-     [
-      -1,
-      "Estatal; plano pode cortar dividendo"
-     ],
-     [
-      0,
-      "Dívida alta em valor, baixa no múltiplo"
-     ],
-     [
-      1,
-      "P/L 4,1"
-     ]
-    ],
     "olhar": [
      "Brent médio do 4T abaixo de outubro/novembro",
      "Plano 2027–31 (23/11)",
@@ -3090,26 +2730,6 @@
     ]
    ],
    "bal": {
-    "placar": 2,
-    "revisado": "27/11/2026",
-    "criterios": [
-     [
-      2,
-      "Empresa espera caixa muito forte no 4T"
-     ],
-     [
-      0,
-      "Dólar caiu de R$ 5,91 (24/11) para ≈R$ 5,54 (27/11) com Trabuco na Fazenda; preço da celulose de dezembro ainda sem anúncio"
-     ],
-     [
-      -1,
-      "Dívida líquida/EBITDA 3,7x"
-     ],
-     [
-      0,
-      "EV/EBITDA 7,35"
-     ]
-    ],
     "olhar": [
      "Capex de 2027 (R$ 10 bi, com dólar de R$ 5,45 na premissa)",
      "Preço da celulose",
@@ -3230,26 +2850,6 @@
     ]
    ],
    "bal": {
-    "placar": 1,
-    "revisado": "27/11/2026",
-    "criterios": [
-     [
-      1,
-      "4T é o trimestre mais forte de entregas, mas o nivelamento reduz o pico"
-     ],
-     [
-      0,
-      "Dólar caiu ≈6% na semana e os EUA propuseram tarifa extra de 10% sobre aviões brasileiros (25/11)"
-     ],
-     [
-      1,
-      "Caixa líquido"
-     ],
-     [
-      -1,
-      "P/L 40"
-     ]
-    ],
     "olhar": [
      "Decisão do USTR após 14/01/2027",
      "Entregas do 4T (início de jan)",
@@ -3396,26 +2996,6 @@
     ]
    ],
    "bal": {
-    "placar": -3,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      -1,
-      "Prejuízo deve continuar"
-     ],
-     [
-      -1,
-      "Dívida em dólar com dólar alto"
-     ],
-     [
-      -1,
-      "Dívida líquida de R$ 41,7 bi"
-     ],
-     [
-      0,
-      "Sem lucro"
-     ]
-    ],
     "olhar": [
      "Venda da CSN Cimentos (Huaxin)",
      "Custo da dívida"
@@ -3526,26 +3106,6 @@
     ]
    ],
    "bal": {
-    "placar": -1,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      -1,
-      "Minério fraco e volume menor"
-     ],
-     [
-      0,
-      "Minério na mínima de 16 meses anula o ganho com o dólar"
-     ],
-     [
-      1,
-      "Dívida baixa"
-     ],
-     [
-      0,
-      "DY de 19,9% distorcido"
-     ]
-    ],
     "olhar": [
      "Minério",
      "Notícias da CSN"
@@ -3668,26 +3228,6 @@
     ]
    ],
    "bal": {
-    "placar": -1,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "EBITDA estável"
-     ],
-     [
-      1,
-      "Exportadora com dólar alto"
-     ],
-     [
-      -1,
-      "Dívida líquida de R$ 51,4 bi"
-     ],
-     [
-      -1,
-      "P/L 52"
-     ]
-    ],
     "olhar": [
      "Andamento da revisão do USDA/DOJ",
      "Cota da China",
@@ -3797,26 +3337,6 @@
     ]
    ],
    "bal": {
-    "placar": -1,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "Receita regulada estável"
-     ],
-     [
-      -1,
-      "DI longo ≈15%"
-     ],
-     [
-      0,
-      "Dívida/EBITDA ≈4x (aceitável no setor)"
-     ],
-     [
-      0,
-      "Preço justo"
-     ]
-    ],
     "olhar": [
      "Proventos"
     ],
@@ -3922,30 +3442,6 @@
     ]
    ],
    "bal": {
-    "placar": 2,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "Detalhes do 3T26 ainda não levantados (lucro de 3 meses: R$ 1,55 bi)"
-     ],
-     [
-      1,
-      "Dólar alto favorece a operação dos EUA"
-     ],
-     [
-      1,
-      "Dívida líquida de R$ 7,7 bi"
-     ],
-     [
-      1,
-      "P/VP 0,89 e EV/EBITDA 4,7"
-     ],
-     [
-      -1,
-      "+34,6% em 12 meses, perto da máxima"
-     ]
-    ],
     "olhar": [
      "Resultado da América do Norte",
      "Preço do aço",
@@ -4053,30 +3549,6 @@
     ]
    ],
    "bal": {
-    "placar": 0,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "Detalhes do 3T26 não levantados (lucro de 3 meses: R$ 1,67 bi)"
-     ],
-     [
-      1,
-      "Dólar médio do 4T acima do 3T"
-     ],
-     [
-      1,
-      "Caixa líquido"
-     ],
-     [
-      -1,
-      "P/L 34"
-     ],
-     [
-      -1,
-      "Perto da máxima de 52 semanas"
-     ]
-    ],
     "olhar": [
      "Receita externa em reais",
      "Margem EBITDA",
@@ -4196,30 +3668,6 @@
     ]
    ],
    "bal": {
-    "placar": 1,
-    "revisado": "27/11/2026",
-    "criterios": [
-     [
-      1,
-      "Lucro +29,1% no 3T26, em linha; diárias +10,6%"
-     ],
-     [
-      -1,
-      "Juros longos acima de 15% e Selic de 2027 revista para cima"
-     ],
-     [
-      -1,
-      "Dívida líquida ≈ valor de mercado"
-     ],
-     [
-      1,
-      "P/L 7,9"
-     ],
-     [
-      0,
-      "Ação subiu de R$ 28,51 (24/11) para R$ 33,77 (26/11, +15,2% no dia) e abriu 27/11 a R$ 37,75; o desconto que justificava +1 diminuiu"
-     ]
-    ],
     "olhar": [
      "Curva de juros",
      "Depreciação por carro",
@@ -4332,26 +3780,6 @@
     ]
    ],
    "bal": {
-    "placar": -1,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      0,
-      "EBITDA +13,8%, lucro ajustado −13,8%: forças opostas"
-     ],
-     [
-      0,
-      "Tarifa regulada: pouco efeito de dólar; juros pesam na dívida"
-     ],
-     [
-      -1,
-      "Dívida líquida de R$ 37,3 bi e crescendo"
-     ],
-     [
-      0,
-      "P/L 13"
-     ]
-    ],
     "olhar": [
      "Efeito do reajuste de 2027 no guidance",
      "Resultado financeiro",
@@ -4466,26 +3894,6 @@
     ]
    ],
    "bal": {
-    "placar": 0,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      -1,
-      "3T26 fraco (lucro −11,8%; sem itens extraordinários, −24,5%) e projeções retiradas"
-     ],
-     [
-      -1,
-      "Juros altos e consumo seletivo"
-     ],
-     [
-      1,
-      "Caixa líquido"
-     ],
-     [
-      1,
-      "P/L 6,7 e DY 9,5%"
-     ]
-    ],
     "olhar": [
      "Vendas de Black Friday e Natal",
      "Perdas de crédito",
@@ -4609,26 +4017,6 @@
     ]
    ],
    "bal": {
-    "placar": 0,
-    "revisado": "19/11/2026",
-    "criterios": [
-     [
-      -1,
-      "3T26 abaixo do esperado; empresa vê pressão nos próximos meses"
-     ],
-     [
-      -1,
-      "Minério na mínima de 16 meses"
-     ],
-     [
-      1,
-      "Caixa líquido"
-     ],
-     [
-      1,
-      "P/VP 0,28"
-     ]
-    ],
     "olhar": [
      "Preço do aço e do minério",
      "Volume da mineração",

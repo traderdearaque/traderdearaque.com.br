@@ -407,9 +407,20 @@ def pagina_edicao(eds):
 <p class="small">{hoje.code} · {data_longa(hoje.date)}</p></div>
 <a class="thumb" href="edicoes/{hoje.code}.html" aria-label="Abrir a edição completa">{seal("")}</a>
 </section>
-<section class="section"><div class="sec-head"><h2>Edições anteriores</h2><span class="sub">Arquivo do jornal, da mais nova para a mais antiga</span></div>
+<section class="section"><div class="sec-head"><h2>Edições anteriores</h2><span class="sub">Últimos 30 dias, da mais nova para a mais antiga</span></div>
 <table class="tbl"><tr><th>Data</th><th>Manchete</th><th class="n">Abrir</th></tr>{linhas}</table>
-<p class="small">O site guarda os PDFs dos últimos meses; as edições mais antigas seguem disponíveis para leitura no navegador.</p></section>'''
+<p class="small">O site guarda as edições dos últimos 30 dias, para ler e baixar. Edições com mais de 30 dias saem do site; o Placar guarda o histórico de acertos.</p></section>''' + dicionario(hoje)
+
+
+def dicionario(ed):
+    dic = next((x for x in ed.soup.select('section.section') if 'Dicionário' in text(x.select_one('.sec-head') or x)), None)
+    if not dic:
+        return ''
+    dic = copy.copy(dic)
+    n = dic.select_one('.sec-no')
+    if n:
+        n.decompose()
+    return str(dic)
 
 
 def pagina_acoes(ed, nomes, mencoes, gats):
@@ -999,6 +1010,40 @@ def cat_de(item):
     return TIPO.get(c, (c.capitalize() or 'Outro', c))
 
 
+TIPOS_PLACAR = ['Direção do Ibovespa', 'Faixa do Ibovespa', 'Gatilhos do dia', 'Gatilhos da semana', 'Bitcoin', 'Resultados']
+MESES_CURTO = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
+
+
+def tipo_placar(x):
+    t = (x.get('tipo') or '').lower()
+    c = (x.get('categoria') or '').lower()
+    if t == 'palpite_vies':
+        return 'Direção do Ibovespa'
+    if t == 'palpite_faixa':
+        return 'Faixa do Ibovespa'
+    if t == 'gatilho_dia':
+        return 'Gatilhos do dia'
+    if t in ('gatilho_semana', 'gatilho') or c == 'gatilho':
+        return 'Gatilhos da semana'
+    if t == 'cripto' or c == 'cripto':
+        return 'Bitcoin'
+    if t == 'resultado' or c == 'resultado':
+        return 'Resultados'
+    return 'Direção do Ibovespa' if 'vi' in t else 'Faixa do Ibovespa'
+
+
+def _conta(itens):
+    c = {k: [0, 0] for k in TIPOS_PLACAR}
+    for x in itens:
+        if x.get('resultado') in ('acerto', 'erro'):
+            c[tipo_placar(x)][0 if x['resultado'] == 'acerto' else 1] += 1
+    return c
+
+
+def _pct(a, e):
+    return f'{round(100 * a / (a + e))}%' if a + e else '—'
+
+
 def pagina_placar2(ed, placar):
     s = ed.soup
     mico = s.select_one('aside.mico.placar')
@@ -1007,62 +1052,92 @@ def pagina_placar2(ed, placar):
     if not placar:
         return pagina_placar(ed)
     conf = sorted(placar.get('conferidos', []), key=lambda x: (x.get('conferido_em', ''), x.get('conferir_em', '')))
-    ac = sum(1 for x in conf if x.get('resultado') == 'acerto')
-    er = sum(1 for x in conf if x.get('resultado') == 'erro')
+    conf = [x for x in conf if x.get('resultado') in ('acerto', 'erro')]
+    mes = placar.get('mes') or ed.date.strftime('%Y-%m')
+    nome_mes = MESES[int(mes[5:7]) - 1].capitalize() + ' de ' + mes[:4]
+    ac = sum(1 for x in conf if x['resultado'] == 'acerto')
+    er = len(conf) - ac
     pct = round(100 * ac / (ac + er)) if ac + er else 0
-    seq, tipo_seq = 0, None
-    for x in reversed(conf):
-        r = x.get('resultado')
-        if tipo_seq is None:
-            tipo_seq = r
-        if r == tipo_seq:
-            seq += 1
-        else:
-            break
-    seq_txt = (f'{seq} acerto{"s" if seq > 1 else ""} seguido{"s" if seq > 1 else ""}' if tipo_seq == 'acerto'
-               else (f'{seq} erro{"s" if seq > 1 else ""} seguido{"s" if seq > 1 else ""}' if tipo_seq == 'erro' else '—'))
-    cats = {}
-    for x in conf:
-        c = cat_de(x)[0]
-        cats.setdefault(c, [0, 0])
-        cats[c][0 if x.get('resultado') == 'acerto' else 1] += 1
-    catrows = ''.join(f'<tr><td>{esc(c)}</td><td class="n up">{v[0]}</td><td class="n dn">{v[1]}</td>'
-                      f'<td class="n">{round(100 * v[0] / (v[0] + v[1])) if sum(v) else 0}%</td></tr>' for c, v in cats.items())
-    topo = (f'<div class="placargrid"><div class="placarbig"><p class="kicker">Placar do Araque · aproveitamento</p>'
-            f'<p class="pct {"dn" if pct < 50 else ""}">{pct}%</p><p class="ult">{plural(ac, "acerto", "acertos")} · {plural(er, "erro", "erros")} · '
-            f'sequência atual: {esc(seq_txt)}</p>'
+    cnt = _conta(conf)
+    catrows = ''.join(f'<tr><td>{esc(k)}</td><td class="n up">{v[0]}</td><td class="n dn">{v[1]}</td>'
+                      f'<td class="n">{_pct(*v)}</td></tr>' for k, v in cnt.items())
+    topo = (f'<div class="placargrid"><div class="placarbig"><p class="kicker">Placar de {esc(nome_mes)}</p>'
+            f'<p class="pct {"dn" if pct < 50 else ""}">{pct if ac + er else "—"}{"%" if ac + er else ""}</p>'
+            f'<p class="ult">{plural(ac, "acerto", "acertos")} · {plural(er, "erro", "erros")} no mês</p>'
             + (f'<div class="joke"><span class="jh">Tirada do Araque</span><p>{esc(g("mc").strip("“”"))}</p></div>' if g('mc') else '')
             + f'</div><div><h3 class="art">Por tipo de opinião</h3><table class="tbl"><tr><th>Tipo</th><th class="n">Acertos</th>'
-              f'<th class="n">Erros</th><th class="n">Aproveit.</th></tr>{catrows}</table>'
-              f'<p class="small">Só conta o que nasce com régua: preço ou faixa e data de conferência, escritos na edição. '
-              f'Neutro não pontua. O placar do mês zera no primeiro pregão de cada mês; o histórico fica guardado.</p></div></div>')
+              f'<th class="n">Erros</th><th class="n">Aproveit.</th></tr>{catrows}</table></div></div>'
+              '<div class="box regraspl"><h3>Como o Araque confere</h3><ul>'
+              '<li><b>Direção e faixa do Ibovespa:</b> pelo fechamento do dia da edição.</li>'
+              '<li><b>Gatilhos do dia:</b> pelo fechamento do mesmo dia, contra o fechamento anterior. O alerta "dia de volatilidade" não pontua.</li>'
+              '<li><b>Gatilhos da semana:</b> pelo fechamento do último pregão da semana, contra o preço do dia em que o gatilho saiu pela primeira vez. Conta uma vez só; se o viés virar no meio da semana, o antigo é fechado naquele dia.</li>'
+              '<li><b>Bitcoin:</b> pela leitura de preço no dia e hora escritos na régua.</li>'
+              '<li><b>Resultados:</b> pela abertura do pregão seguinte à divulgação do balanço, contra o fechamento da véspera.</li>'
+              '<li>Neutro não pontua. O placar do mês zera no primeiro pregão de cada mês; o histórico fica na tabela abaixo.</li>'
+              '</ul></div>')
+    # lista detalhada: últimos 30 dias (mês atual + histórico)
+    todos = list(conf)
+    hist = placar.get('historico', []) or []
+    for h in hist:
+        if isinstance(h, dict):
+            todos += [x for x in h.get('conferidos', []) if x.get('resultado') in ('acerto', 'erro')]
+    limite = (ed.date - dt.timedelta(days=30)).strftime('%Y-%m-%d')
+    recentes = sorted([x for x in todos if (x.get('conferido_em') or x.get('conferir_em') or '') >= limite],
+                      key=lambda x: (x.get('conferido_em', ''), x.get('conferir_em', '')), reverse=True)
     cards = ''
-    for i, x in enumerate(reversed(conf)):
-        cat, sub = cat_de(x)
-        okk = x.get('resultado') == 'acerto'
+    for i, x in enumerate(recentes):
+        okk = x['resultado'] == 'acerto'
         piada = (PIADA_ACERTO if okk else PIADA_ERRO)[i % 5]
         org = x.get('origem', '')
         pg = f', página {x["pagina"]}' if x.get('pagina') else ''
+        atv = f' · {x["ativo"]}' if x.get('ativo') and tipo_placar(x) not in ('Direção do Ibovespa', 'Faixa do Ibovespa') else ''
         cards += (f'<div class="pcard {"ok" if okk else "nok"}"><div class="pc-h"><span class="res">{"✔ Acertou" if okk else "✘ Errou"}</span>'
-                  f'<span class="cat">{esc(cat)} · {esc(sub)}</span><span class="small">conferido em {esc(br_data(x.get("conferido_em", "")))}</span></div>'
+                  f'<span class="cat">{esc(tipo_placar(x))}{esc(atv)}</span><span class="small">conferido em {esc(br_data(x.get("conferido_em", "")))}</span></div>'
                   f'<p><b>O que o jornal disse:</b> {esc(traduz_texto(x.get("regra", "")))}'
                   f' <span class="small">(<a href="edicoes/{esc(org)}.html">{esc(org)}</a>{esc(pg)})</span></p>'
                   f'<p><b>O que aconteceu:</b> {esc(x.get("numero_real", ""))}</p>'
                   f'<p class="pc-j">{esc(piada)}</p></div>')
     pend = ''.join(f'<div class="pcard open"><div class="pc-h"><span class="res">⏳ Em aberto</span>'
-                   f'<span class="cat">{esc(cat_de(x)[0])}{(" · " + esc(x["ativo"])) if x.get("ativo") else ""}</span>'
+                   f'<span class="cat">{esc(tipo_placar(x))}{(" · " + esc(x["ativo"])) if x.get("ativo") and tipo_placar(x) not in ("Direção do Ibovespa", "Faixa do Ibovespa") else ""}</span>'
                    f'<span class="small">confere em {esc(br_data(x.get("conferir_em", "")))}</span></div>'
                    f'<p>{esc(traduz_texto(x.get("regra", "")))} <span class="small">(<a href="edicoes/{esc(x.get("origem", ""))}.html">'
-                   f'{esc(x.get("origem", ""))}</a>)</span></p></div>' for x in placar.get('pendentes', []))
-    neutros = ''.join(f'<li>{esc(traduz_texto(t))}</li>' for t in placar.get('nao_pontuam', []))
+                   f'{esc(x.get("origem", ""))}</a>)</span></p></div>'
+                   for x in sorted(placar.get('pendentes', []), key=lambda x: x.get('conferir_em', '')))
+    # histórico: uma linha por mês + total desde o início
+    meses = []
+    for h in hist:
+        if isinstance(h, dict) and h.get('mes'):
+            if h.get('conferidos'):
+                c = _conta(h['conferidos'])
+            else:
+                c = {k: list(h.get('por_tipo', {}).get(k, [0, 0])) for k in TIPOS_PLACAR}
+            meses.append((h['mes'], c))
+    meses.append((mes, cnt))
+    meses.sort(key=lambda m: m[0], reverse=True)
+    tot = {k: [0, 0] for k in TIPOS_PLACAR}
+    for _, c in meses:
+        for k in TIPOS_PLACAR:
+            tot[k][0] += c[k][0]
+            tot[k][1] += c[k][1]
+    def linha(rot, c, cls=''):
+        a_ = sum(v[0] for v in c.values())
+        e_ = sum(v[1] for v in c.values())
+        cel = ''.join(f'<td class="n tc">{(str(v[0]) + "/" + str(v[0] + v[1])) if sum(v) else "—"}</td>' for v in c.values())
+        return f'<tr{cls}><td>{rot}</td>{cel}<td class="n"><b>{a_}/{a_ + e_}</b></td><td class="n"><b>{_pct(a_, e_)}</b></td></tr>'
+    th = ''.join(f'<th class="n tc">{esc(k)}</th>' for k in TIPOS_PLACAR)
+    linhas = ''.join(linha(f'{MESES_CURTO[int(m[5:7]) - 1]}/{m[2:4]}', c) for m, c in meses)
+    linhas += linha('Desde 15/12/2026', tot, ' class="total"')
+    historico = (f'<section class="section"><div class="sec-head"><h2>Histórico</h2><span class="sub">Uma linha por mês: '
+                 f'acertos sobre o total conferido</span></div><p class="small somecel">No celular aparece só o total do mês; '
+                 f'a divisão por tipo está no computador.</p><div class="tblwrap"><table class="tbl hist"><tr><th>Mês</th>{th}'
+                 f'<th class="n">Total</th><th class="n">Aproveit.</th></tr>{linhas}</table></div></section>')
     return (f'<section class="section first"><div class="sec-head"><h2>Placar do Araque</h2><span class="sub">O jornal '
             f'confere os próprios palpites, todo dia, em público. Acerto e erro.</span></div>{topo}</section>'
-            f'<section class="section"><div class="sec-head"><h2>Conferidos</h2><span class="sub">Do mais novo para o mais '
-            f'antigo</span></div><div class="pcards">{cards}</div></section>'
             + (f'<section class="section"><div class="sec-head"><h2>Em aberto</h2><span class="sub">Esperando a data da '
                f'régua</span></div><div class="pcards">{pend}</div></section>' if pend else '')
-            + (f'<section class="section"><div class="sec-head"><h2>Neutros (não pontuam)</h2></div><ul>{neutros}</ul>'
-               f'</section>' if neutros else ''))
+            + f'<section class="section"><div class="sec-head"><h2>Conferidos</h2><span class="sub">Últimos 30 dias, do mais novo '
+              f'para o mais antigo</span></div><div class="pcards">{cards or "<p>Nada conferido nos últimos 30 dias.</p>"}</div></section>'
+            + historico)
 
 
 SITE_CSS2 = r"""
@@ -1124,78 +1199,968 @@ ul.crit{list-style:none;padding:0}ul.crit li{padding:6px 0;border-bottom:1px sol
 """
 
 
+
+# ================================================================ versão 2 do site (capa nova, busca, cripto)
+NOINDEX = True          # enquanto o site estiver em teste: robots noindex e robots.txt fechado
+EXTRA = {}              # precos.json, cripto.json e direcao.json lidos em gerar()
+NAV2 = [('index.html', 'Capa'), ('acoes.html', 'Ações'), ('resultados.html', 'Resultados'), ('cripto.html', 'Cripto'),
+        ('gatilhos.html', 'Gatilhos'), ('agenda.html', 'Agenda'), ('placar.html', 'Placar'),
+        ('edicao.html', 'O jornal'), ('quem-somos.html', 'Quem somos')]
+COT_ORDEM = ['Ibovespa', 'Dólar', 'S&P 500', 'Brent', 'Bitcoin', 'Minério']
+LUPA_SVG = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" '
+            'stroke="currentColor" stroke-width="2.4"/><line x1="15" y1="15" x2="21" y2="21" stroke="currentColor" '
+            'stroke-width="2.6" stroke-linecap="round"/></svg>')
+_GERADO = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
+
+
+def norm(s):
+    s = unicodedata.normalize('NFD', s or '')
+    return ''.join(c for c in s if unicodedata.category(c) != 'Mn').lower()
+
+
+def seta(v):
+    return '▲' if v > 0 else ('▼' if v < 0 else '■')
+
+
+def mcap(v):
+    if v >= 1e12:
+        return f'US$ {num(v / 1e12, 2)} tri'
+    if v >= 1e9:
+        return f'US$ {num(v / 1e9, 1)} bi'
+    return f'US$ {num(v / 1e6, 0)} mi'
+
+
+def preco_cr(p):
+    if p >= 1000:
+        return 'US$ ' + f'{p:,.0f}'.replace(',', '.')
+    if p >= 1:
+        return 'US$ ' + num(p, 2)
+    return 'US$ ' + num(p, 4)
+
+
+_DADOS_ED = {}
+
+
+def dados_ed(ed):
+    """Dados da edição: edicoes/dados/<código>.json (gravado pelo conferidor) ou extraídos na hora."""
+    if ed.code in _DADOS_ED:
+        return _DADOS_ED[ed.code]
+    f = os.path.join(os.path.dirname(ed.path), 'dados', ed.code + '.json')
+    d = None
+    if os.path.exists(f):
+        try:
+            d = json.load(open(f, encoding='utf-8'))
+        except Exception:
+            d = None
+    if d is None:
+        try:
+            import sys
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            from extrai_edicao import extrai
+            d = extrai(ed.raw, ed.code)
+        except Exception:
+            d = {}
+    _DADOS_ED[ed.code] = d
+    return d
+
+
+def cotacoes(ed):
+    """As 6 cotações fixas: precos.json do dia; sem ele, os quadros da edição."""
+    pr = EXTRA.get('precos')
+    if pr and pr.get('cotacoes'):
+        return [c for c in pr['cotacoes'] if c['k'] in COT_ORDEM]
+    itens = []
+    for c in dados_ed(ed).get('cotacoes', []):
+        k = 'Dólar' if c['k'].lower().startswith('dólar') else c['k']
+        if k in COT_ORDEM:
+            m = re.search(r'([\d.,]+)%', c.get('var', ''))
+            v = float(m.group(1).replace('.', '').replace(',', '.')) if m else 0.0
+            if '▼' in c.get('var', '') or '−' in c.get('var', ''):
+                v = -v
+            dtm = re.search(r'\(([^)]+)\)', c.get('var', ''))
+            itens.append({'k': k, 'v': c['v'], 'var': v, 'dt': dtm.group(1) if dtm else ''})
+    itens.sort(key=lambda c: COT_ORDEM.index(c['k']))
+    return itens
+
+
+def faixa_cot(ed):
+    itens = cotacoes(ed)
+    if not itens:
+        return ''
+    lis = ''.join(f'<li><span class="ck">{esc(c["k"])}</span><b>{esc(c["v"])}</b><i class="{cls_var(c["var"])}">'
+                  f'{seta(c["var"])} {num(abs(c["var"]))}%</i><small>{esc(c.get("dt", ""))}</small></li>' for c in itens)
+    return f'<div class="cot" role="region" aria-label="Cotações"><ul>{lis}</ul></div>'
+
+
+JS2 = '''<script>
+(function(){
+var b=document.querySelector('.menubtn'),n=document.querySelector('.nav');
+if(b){b.addEventListener('click',function(){var o=n.classList.toggle('aberto');b.setAttribute('aria-expanded',o?'true':'false')})}
+var l=document.querySelector('.lupa'),f=document.getElementById('buscanav');
+if(l&&f){l.addEventListener('click',function(){f.hidden=!f.hidden;l.setAttribute('aria-expanded',f.hidden?'false':'true');if(!f.hidden)f.querySelector('input').focus()})}
+var a=document.querySelector('.menu [aria-current]');if(a&&window.innerWidth>760){var m=a.parentElement;m.scrollLeft=a.offsetLeft-(m.clientWidth-a.offsetWidth)/2}
+var g=document.querySelector('meta[name="araque:gerado"]');
+if(g){var t=new Date(g.content),h=(Date.now()-t.getTime())/36e5;
+if(h>26){var v=document.getElementById('velho');v.hidden=false;
+v.textContent='Atenção: este site não é atualizado desde '+t.toLocaleDateString('pt-BR')+' às '+t.getHours()+'h. Os números podem estar velhos.'}}
+})();
+</script>'''
+
+
+def pagina2(ed, root, ativo, titulo, corpo, capa=False):
+    corpo = traduz_html(corpo)
+    aqui = next((n for h, n in NAV2 if h == ativo), 'Menu')
+    menu = ''.join(f'<a href="{root}{h}"{" aria-current=page" if h == ativo else ""}>{esc(n)}</a>' for h, n in NAV2)
+    nav = (f'<nav class="nav" aria-label="Menu do site"><button class="menubtn" type="button" aria-expanded="false" '
+           f'aria-controls="menu">☰ Menu<span class="aqui">{esc(aqui)}</span></button><div class="menu" id="menu">{menu}</div>'
+           f'<button class="lupa" type="button" aria-label="Buscar no site" aria-expanded="false" aria-controls="buscanav">'
+           f'{LUPA_SVG}</button></nav>\n'
+           f'<form class="buscanav" id="buscanav" action="{root}busca.html" method="get" role="search" hidden><input name="q" '
+           f'type="search" placeholder="Buscar ação, notícia ou edição… ex.: PETR4, Copom" aria-label="Buscar no site" '
+           f'autocomplete="off"><button type="submit">Buscar</button></form>')
+    topbar = ed.soup.select_one('.topbar')
+    topbar = str(topbar) if topbar else ''
+    if capa:
+        mast = copy.copy(ed.soup.select_one('header.masthead'))
+        mast.select_one('.medal').clear()
+        mast.select_one('.medal').append(BeautifulSoup(seal(root), 'html.parser'))
+        for el in mast.select('.mp, .mc, .tagline .alerta, .byline'):
+            el.decompose()
+        mast.select_one('aside.mico').name = 'a'
+        a = mast.select_one('a.mico')
+        a['href'] = root + 'placar.html'
+        cab = str(mast)
+    else:
+        cab = (f'<header class="masthead mini"><a class="mlink" href="{root}index.html"><span class="medal">{seal(root)}</span>'
+               f'<span class="mtitle"><span class="mkicker"><span>Jornal diário do mercado financeiro</span></span>'
+               f'<span class="h1">Trader de Araque</span></span></a></header>')
+    carimbo = (f'<p class="stamp"><b>Bom dia do Araque:</b> {esc(bom_dia(ed))}'
+               f'<span class="ed">Edição de {data_longa(ed.date)} · 6h · {ed.code}</span></p>') if capa else ''
+    robots = '<meta name="robots" content="noindex,nofollow">\n' if NOINDEX else ''
+    g = _GERADO
+    return f'''<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(titulo)}</title>
+{robots}<meta name="claude:search" content="{esc(SEARCH)}">
+<meta name="description" content="Trader de Araque — jornal diário do mercado financeiro. {esc(ed.manchete)}">
+<meta name="araque:gerado" content="{g.strftime('%Y-%m-%dT%H:%M')}-03:00">
+<link rel="icon" type="image/jpeg" href="{root}assets/favicon.jpg">
+<link rel="stylesheet" href="{root}assets/site.css">
+</head>
+<body>
+<div class="sheet">
+<div id="velho" class="velho" hidden></div>
+{topbar}
+{cab}
+{nav}
+{faixa_cot(ed)}
+{carimbo}
+<main>
+{corpo}
+</main>
+<footer class="footer sitefoot">
+<p class="disclaimer">{DISCLAIMER}</p>
+<p class="contato"><a href="{root}como-confere.html">Como o Araque confere</a> · Fale com o Araque: <a href="mailto:traderdearaque@outlook.com">traderdearaque@outlook.com</a></p>
+<p class="sign">Trader de Araque · traderdearaque.com.br · Editores: Felipe Matos e Luiz Otávio</p>
+<p class="small gerado">Página gerada em {g.strftime('%d/%m/%Y')} às {g.hour}h{g.minute:02d} (horário de Brasília).</p>
+</footer>
+</div>
+{JS2}
+</body>
+</html>
+'''
+
+
+# ---------------------------------------------------------------- capa nova
+def ligados(ed):
+    """Itens do Fique ligado: (título curto, texto completo do item)."""
+    out = []
+    for li in ed.soup.select('.ligado li'):
+        b = li.find(['b', 'strong'])
+        curto = text(b).rstrip(':').strip() if b else ''
+        if not curto:
+            curto = text(li).split(':')[0].strip()
+        out.append((curto, li))
+    return out
+
+
+def slug_ligado(curto):
+    return 'fique-ligado-' + slugify(curto)
+
+
+def curta(s, n=120):
+    s = (s or '').strip()
+    if len(s) <= n:
+        return s
+    return s[:n].rsplit(' ', 1)[0].rstrip(' ,;:.') + '…'
+
+
+_BR = re.compile(r'(?i)\bbrasil|ibovespa|\bb3\b|\bbc\b|copom|ipca|congresso|lula|haddad|orçamento|recesso|fgts|petrobras|'
+                 r'selic|\bdi\b|senado|câmara|real\b|tesouro nacional|stf')
+_MUNDO = re.compile(r'(?i)\beua\b|nova york|\bfed\b|s&p|nasdaq|china|japão|europa|londres|irã|ormuz|brent|trump|nvidia|'
+                    r'lutnick|treasury|payroll|wall street|xi\b')
+_MERC = re.compile(r'(?i)ibovespa|bolsa|ações|dólar|pregão|petróleo|índice|juros futuros|opções|vencimento')
+
+
+def etiquetas(m):
+    sec = norm(m['secao'])
+    tit = m['titulo']
+    corpo = ' '.join(text(n) for n in m['nodes'][:2])
+    tags = []
+    if 'agenda' in sec:
+        return 'Mercado'
+    if 'cripto' in sec:
+        tags.append('Cripto')
+    if 'brasil' in sec or _BR.search(tit):
+        tags.append('Brasil')
+    if 'cripto' in sec or 'bolsa' in sec or _MERC.search(tit):
+        tags.append('Mercado')
+    if 'estados unidos' in sec or _MUNDO.search(tit) or ('commodities' in norm(tit) and _MUNDO.search(corpo)) \
+            or ('bolsa' in sec and _MUNDO.search(tit)):
+        tags.append('Mundo')
+    if not tags:
+        tags.append('Brasil' if _BR.search(corpo) else 'Mundo')
+    vistos = []
+    for t in ['Cripto', 'Brasil', 'Mercado', 'Mundo']:
+        if t in tags and t not in vistos:
+            vistos.append(t)
+    return ' · '.join(vistos)
+
+
+def capa2(ed, mats, placar):
+    lig = ligados(ed)
+    if lig:
+        alerta = ('<div class="alerta curto" role="note"><span class="ah">⚠ Fique ligado</span><ul>'
+                  + ''.join(f'<li><a href="noticias/{slug_ligado(c)}.html">{esc(c)}</a></li>' for c, _ in lig)
+                  + '</ul></div>')
+    else:
+        alerta = ('<div class="alerta curto" role="note"><span class="ah">Fique ligado</span><ul><li>'
+                  'Hoje nada que mereça alarme. Hoje é ficar quietinho.</li></ul></div>')
+    lf = dados_ed(ed).get('linha_fina') or ''
+    man = (f'<div class="cman"><article class="man"><p class="kicker">Manchete do dia</p><h1 class="manh">'
+           f'<a href="noticias/manchete.html">{esc(ed.manchete)}</a></h1>'
+           + (f'<p class="mlf">{esc(lf)}</p>' if lf else '')
+           + '<p class="leiamais"><a href="noticias/manchete.html">Leia a matéria →</a></p></article></div>')
+    dest = [m for m in mats if 'agenda' not in norm(m['secao'])][:3]
+    lado = ''.join(f'<article class="dest"><p class="kicker">{esc(etiquetas(m))}</p><h2><a href="noticias/{m["slug"]}.html">'
+                   f'{esc(m["titulo"])}</a></h2><p>{esc(curta(m.get("resumo") or "", 120))}</p></article>' for m in dest)
+    resto = [m for m in mats if m not in dest]
+    grade = ''.join(f'<li><span class="etq">{esc(etiquetas(m))}</span><a href="noticias/{m["slug"]}.html">{esc(m["titulo"])}</a></li>'
+                    for m in resto)
+    return (f'{alerta}<section class="capa3">{man}<aside class="clado">{lado}</aside></section>'
+            f'<section class="section mais"><div class="sec-head"><h2>Mais notícias</h2></div><ul class="grade">{grade}</ul>'
+            f'<p class="leiamais"><a href="edicao.html">Ler o jornal inteiro →</a></p></section>')
+
+
+def pagina_ligado(curto, li, ed, mats):
+    t = text(li)
+    t = t[len(curto):].lstrip(' :') if t.startswith(curto) else t.split(':', 1)[-1].strip()
+    partes = re.split(r'\s*O que observar\s*:\s*', t, maxsplit=1)
+    p0 = partes[0].strip()
+    corpo = f'<p>{esc(p0[:1].upper() + p0[1:])}</p>'
+    if len(partes) > 1 and partes[1].strip():
+        o = partes[1].strip()
+        corpo += f'<div class="box"><h3>O que observar</h3><p>{esc(o[:1].upper() + o[1:])}</p></div>'
+    outras = (f'<li><a href="manchete.html">{esc(ed.manchete)}</a> <span class="small">Manchete</span></li>'
+              + ''.join(f'<li><a href="{m["slug"]}.html">{esc(m["titulo"])}</a> <span class="small">{esc(m["secao"])}</span></li>'
+                        for m in mats))
+    return (f'<article class="artpage"><p class="kicker">⚠ Fique ligado · {data_longa(ed.date)}</p><h1 class="arth1">{esc(curto)}</h1>'
+            f'<div class="artbody">{corpo}</div></article><section class="section"><div class="sec-head"><h2>Mais desta edição</h2>'
+            f'</div><ul class="maislist">{outras}</ul><p class="leiamais"><a href="../index.html">← Voltar para a capa</a></p></section>')
+
+
+# ---------------------------------------------------------------- busca
+def indice_busca(eds, mats, dados, direcao):
+    ed = eds[0]
+    d = ed.date.strftime('%d/%m/%Y')
+    L = []
+    def add(t, u, k, dd, x, n):
+        L.append({'t': t, 'u': u, 'k': k, 'd': dd, 'x': x, 'n': norm(n)})
+    man = manchete_mat(ed)
+    lf = dados_ed(ed).get('linha_fina') or ''
+    add(ed.manchete, 'noticias/manchete.html', 'Notícia', d, lf,
+        ed.manchete + ' ' + ' '.join(text(n) for n in man['nodes']) if man else ed.manchete)
+    for m in mats:
+        add(m['titulo'], f'noticias/{m["slug"]}.html', 'Notícia', d, m.get('resumo') or '',
+            m['titulo'] + ' ' + ' '.join(text(n) for n in m['nodes']))
+    for c, li in ligados(ed):
+        add(c, f'noticias/{slug_ligado(c)}.html', 'Fique ligado', d, '', c + '  ' + text(li))
+    for a in dados.get('ativos', []):
+        x = f'{a.get("resumo", "")} {a.get("setor", "")}'.strip()
+        add(f'{a["t"]} · {a["n"]}', f'acoes/{a["t"]}.html', 'Ação', '', x, f'{a["t"]}  {a["n"]} {x} ')
+    if direcao:
+        dd = direcao.get('data') or d
+        for a in direcao.get('ativos', []):
+            mot = a.get('motivo') or a.get('resumo') or ''
+            add(f'Resultado 4T26 · {a["ticker"]}', f'resultados/{a["ticker"]}.html', 'Resultado', dd, mot,
+                f'Resultado 4T26  {a["ticker"]} {a.get("nome", "")} {mot}')
+    for e in eds:
+        tits = [m['titulo'] for m in le_materias(e)]
+        add(e.manchete, f'edicoes/{e.code}.html', 'Edição', e.date.strftime('%d/%m/%Y'), ' '.join(tits),
+            e.manchete + ' ' + ' '.join(tits) + ' ')
+    return 'window.BUSCA=' + json.dumps(L, ensure_ascii=False, separators=(',', ':')) + ';'
+
+
+BUSCA_JS = ('<script>(function(){function n(s){return s.normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase()}'
+            'var q=document.getElementById("q"),r=document.getElementById("res"),inf=document.getElementById("rinfo");'
+            'function e(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}function go(){var t=n(q.value.trim());'
+            'r.innerHTML="";if(!t){inf.textContent="";return}var ps=t.split(/\\s+/);var a=(window.BUSCA||[]).filter(function(i){'
+            'return ps.every(function(p){return i.n.indexOf(p)>=0})});inf.textContent=a.length?(a.length+" resultado"+(a.length>1?"s":""))'
+            ':"Nada encontrado. Tente outra palavra.";a.slice(0,60).forEach(function(i){var li=document.createElement("li");'
+            'li.innerHTML="<span class=k>"+e(i.k)+(i.d?" · "+e(i.d):"")+"</span><a href=\\""+i.u+"\\">"+e(i.t)+"</a>"+(i.x?"<p>"'
+            '+e(i.x.slice(0,160))+"</p>":"");r.appendChild(li)})}var p=new URLSearchParams(location.search).get("q");'
+            'if(p){q.value=p;go()}q.addEventListener("input",go)})();</script>')
+
+
+def pagina_busca():
+    return ('<section class="section first"><div class="sec-head"><h2>Buscar</h2><span class="sub">Ações, notícias de hoje, '
+            'resultados e todas as edições do jornal</span></div><form action="busca.html" class="busca grande" method="get" '
+            'role="search"><label for="q">O que você procura?</label><div><input autocomplete="off" id="q" name="q" '
+            'placeholder="ex.: PETR4, Copom, inflação" type="search"/><button type="submit">Buscar</button></div></form>'
+            '<p aria-live="polite" class="small" id="rinfo"></p><ul class="resbusca" id="res"></ul></section>'
+            '<script src="assets/busca.js"></script>' + BUSCA_JS)
+
+
+# ---------------------------------------------------------------- cripto
+def termometro(v, rotulo):
+    ang = round(-90 + max(0, min(100, v)) * 1.8)
+    return (f'<svg aria-label="Índice de medo e ganância: {v} de 100, {esc(rotulo)}" role="img" viewBox="0 0 200 120">'
+            '<path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="#e4ddcc" stroke-width="18"></path>'
+            '<path d="M20 100 A80 80 0 0 1 52 36" fill="none" stroke="#b3261e" stroke-width="18"></path>'
+            '<path d="M52 36 A80 80 0 0 1 100 20" fill="none" stroke="#e07a4f" stroke-width="18"></path>'
+            '<path d="M100 20 A80 80 0 0 1 148 36" fill="none" stroke="#c9b458" stroke-width="18"></path>'
+            '<path d="M148 36 A80 80 0 0 1 180 100" fill="none" stroke="#1e7a3c" stroke-width="18"></path>'
+            f'<line stroke="#17140f" stroke-linecap="round" stroke-width="5" transform="rotate({ang} 100 100)" x1="100" x2="100" '
+            'y1="100" y2="34"></line><circle cx="100" cy="100" fill="#17140f" r="8"></circle></svg>')
+
+
+def pagina_cripto2(eds, mats):
+    ed = eds[0]
+    cr = EXTRA.get('cripto') or {}
+    cj = dados_ed(ed).get('cripto') or {}
+    top = [x for x in cr.get('top10', []) if not x.get('stable')][:10]
+    btc = next((x for x in top if x['s'] == 'BTC'), None)
+    # quadro do Bitcoin: preço do dia (cripto.json) + leitura do jornal das 6h
+    linhas = ''.join(f'<tr><td>{esc(a)}</td><td class="n">{esc(b)}</td></tr>' for a, b in (cj.get('quadro') or [])[1:])
+    tabela = f'<table class="tbl mini"><caption>Leitura do jornal (6h)</caption>{linhas}</table>' if linhas else ''
+    if btc:
+        grande = (f'<div class="btcgrande"><p class="kicker">Bitcoin (BTC)</p><p class="btcv">{preco_cr(btc["p"])}</p>'
+                  f'<p class="btcd"><span class="{cls_var(btc["d24"])}">{seta(btc["d24"])} {num(abs(btc["d24"]))}% em 24h</span>'
+                  + (f' · <span class="{cls_var(btc["d7"])}">{seta(btc["d7"])} {num(abs(btc["d7"]))}% em 7 dias</span>'
+                     if btc.get('d7') is not None else '')
+                  + f'</p><p class="small">Valor de mercado {mcap(btc["mc"])} · {esc(cr.get("fonte_precos", ""))}</p>{tabela}</div>')
+    else:
+        q = tile(ed, 'Bitcoin')
+        grande = (f'<div class="btcgrande"><p class="kicker">Bitcoin (BTC)</p><p class="btcv">{esc(q["v"]) if q else ""}</p>'
+                  f'{tabela}</div>')
+    fg = cr.get('medo_ganancia')
+    fng = ''
+    if fg:
+        serie = ' · '.join(str(x) for x in fg.get('serie', []))
+        fng = (f'<div class="fngbox"><p class="kicker">Termômetro do medo e da ganância</p><div class="fng">'
+               f'{termometro(fg["valor"], fg["rotulo"])}<p class="fngv"><b>{fg["valor"]}</b> de 100 · {esc(fg["rotulo"])}</p></div>'
+               f'<p class="small">0 = medo extremo, 100 = ganância extrema.'
+               + (f' Últimos {len(fg.get("serie", []))} dias: {serie}.' if serie else '')
+               + f' Fonte: {esc(cr.get("fonte_medo", ""))}, {esc(fg.get("data", ""))}.</p></div>')
+    blocos = grande + fng
+    tend = ''
+    if cj.get('leitura') or cj.get('vies'):
+        tend = ('<div class="box tend"><h3>Tendência e viés do Araque <span class="tag">opinião</span></h3>'
+                + (f'<p>{esc(cj["leitura"])}</p>' if cj.get('leitura') else '')
+                + (f'<p class="vies">{esc(cj["vies"])}</p>' if cj.get('vies') else '') + '</div>')
+    halv = ''
+    if cr.get('halving'):
+        halv = (f'<div class="box halv"><h3>Próximo halving <span class="tag">estimativa</span></h3><p>{esc(cr["halving"]["texto"])}'
+                '</p><p class="small">No halving, a recompensa de quem minera cai pela metade e entra menos bitcoin novo no '
+                'mercado.</p></div>')
+    tiles = ''
+    for i, x in enumerate(top, 1):
+        tiles += (f'<div class="ctile"><span class="cr">{i}º</span><b>{esc(x["s"])}</b><span class="cn">{esc(x["n"])}</span>'
+                  f'<span class="cp">{preco_cr(x["p"])}</span><i class="{cls_var(x["d24"])}">{seta(x["d24"])} '
+                  f'{num(abs(x["d24"]))}%</i><span class="cm">{mcap(x["mc"])}</span></div>')
+    top_html = (f'<section class="section"><div class="sec-head"><h2>As 10 maiores</h2><span class="sub">Por valor de mercado · '
+                f'{esc(cr.get("fonte_precos", ""))}</span></div><div class="ctiles">{tiles}</div>'
+                f'<p class="small">{esc(cr.get("regra_top10", ""))} Lista informativa: o Araque não indica moeda.</p></section>') if tiles else ''
+    arts = [m for m in mats if 'cripto' in m['secao'].lower()
+            and (CRIPTO_RE.search(m['titulo']) or any(CRIPTO_RE.search(text(n)) for n in m['nodes']))]
+    piada = next((m['piada'] for m in arts if m.get('piada')), None)
+    corpo = ''
+    if cr.get('analise'):
+        # texto próprio do Araque (tarefa Site diário): foco no bitcoin, outras moedas só se forem relevantes
+        for a in cr['analise']:
+            corpo += (f'<article class="artpage wide"><h3 class="art">{esc(a["titulo"])}</h3><div class="artbody">'
+                      + ''.join(f'<p>{esc(p)}</p>' for p in a['texto']) + '</div></article>')
+        fb = cr.get('fora_btc')
+        if fb:
+            corpo += f'<div class="box"><h3>{esc(fb["titulo"])}</h3><p>{esc(fb["texto"])}</p></div>'
+        if cr.get('observar'):
+            corpo += ('<div class="box"><h3>O que observar</h3><ul>'
+                      + ''.join(f'<li>{esc(o)}</li>' for o in cr['observar']) + '</ul></div>')
+        if piada:
+            corpo += str(piada)
+        if cr.get('fontes'):
+            corpo += f'<p class="small">Fontes consultadas: {esc(cr["fontes"])}</p>'
+    else:
+        for m in arts:
+            nos = [n for n in m['nodes'] if not (n.name == 'table' or has_cls(n, 'vies') or text(n).startswith('Leitura gráfica'))]
+            corpo += (f'<article class="artpage wide"><h2 class="arth2"><a href="noticias/{m["slug"]}.html">{esc(m["titulo"])}</a></h2>'
+                      f'<div class="artbody">{"".join(str(n) for n in nos)}</div></article>')
+            if m.get('piada'):
+                corpo += str(m['piada'])
+    return (f'<section class="section first"><div class="sec-head"><h2>Cripto</h2><span class="sub">Foco no Bitcoin, com o '
+            f'humor do mercado e as 10 maiores</span></div><div class="cgrid">{blocos}</div>{tend}{halv}</section>'
+            f'<section class="section"><div class="sec-head"><h2>Análise do Araque</h2><span class="sub">O que mexeu com o '
+            f'bitcoin, escrito pelo Araque</span></div>{corpo}<p class="small">Cripto negocia 24 horas, 7 dias por semana: '
+            f'cada número mostra a hora da leitura.</p></section>{top_html}')
+
+
+def chave_gat(g):
+    return norm(re.sub(r'[^\w]+', ' ', g.get('tema', ''))).strip()
+
+
+def historico_gatilhos(eds):
+    """Para cada tema da edição de hoje: desde quando aparece e se o texto mudou em relação à edição anterior."""
+    hoje = dados_ed(eds[0]).get('gatilhos', [])
+    ant = dados_ed(eds[1]).get('gatilhos', []) if len(eds) > 1 else []
+    ant_k = {chave_gat(g): g for g in ant}
+    situ = []
+    for g in hoje:
+        k = chave_gat(g)
+        desde = eds[0].date
+        for e in eds[1:]:
+            if any(chave_gat(x) == k for x in dados_ed(e).get('gatilhos', [])):
+                desde = e.date
+            else:
+                break
+        if k not in ant_k:
+            s = ('NOVO', 'novo')
+        elif norm(' '.join(g.get('vies', [])) + g.get('titulo', '')) != norm(' '.join(ant_k[k].get('vies', [])) + ant_k[k].get('titulo', '')):
+            s = (f'ATUALIZADO HOJE · desde {desde.strftime("%d/%m")}', 'atu')
+        else:
+            s = (f'MANTIDO desde {desde.strftime("%d/%m")}', 'man')
+        situ.append((g, s, desde))
+    saiu = [g for k, g in ant_k.items() if k not in {chave_gat(x) for x in hoje}]
+    return situ, saiu
+
+
+BOTECO_SEM_GATILHO = [
+    'Hoje o mercado está sem compromisso marcado. Fazer nada também é investimento.',
+    'Nenhum evento com hora marcada hoje. Dia de olhar o preço, tomar um café e não inventar moda.',
+    'Agenda vazia: hoje quem mexe no preço é o humor do mercado. Minha paz não tem preço.',
+    'Sem gatilho hoje. Quem quiser emoção que vá ao jogo; aqui é dia de ficar quietinho.',
+    'Hoje não tem dado, decisão nem vencimento. O mercado vai ter que se virar sozinho.',
+    'Calendário em branco. Se alguém te disser que hoje é dia de oportunidade única, desconfie.',
+    'Nada marcado para hoje. O Araque recomenda o de sempre: paciência e um pastel.',
+]
+_DM = re.compile(r'\b(\d{1,2})/(\d{1,2})\b')
+
+
+def data_evento(card, g, ed):
+    """Data do evento do cartão: atributo data-evento (AAAA-MM-DD) do jornal; sem ele, a 1ª data DD/MM do título."""
+    v = card.get('data-evento') if card is not None else None
+    if v:
+        try:
+            return dt.date.fromisoformat(v[:10])
+        except ValueError:
+            pass
+    t = g.get('titulo', '')
+    m = _DM.search(t)
+    if m:
+        d, mm = int(m.group(1)), int(m.group(2))
+        ano = ed.date.year + (1 if mm < ed.date.month - 6 else 0)
+        try:
+            return dt.date(ano, mm, d)
+        except ValueError:
+            pass
+    if re.search(r'(?i)\bhoje\b', t):
+        return ed.date.date() if hasattr(ed.date, 'date') else ed.date
+    return None
+
+
+def pagina_gatilhos2(eds):
+    ed = eds[0]
+    hoje = ed.date.date() if hasattr(ed.date, 'date') else ed.date
+    situ, saiu = historico_gatilhos(eds)
+    sec = next((x for x in ed.soup.select('section.section') if x.select('.gat')), None)
+    if not sec:
+        return pagina_gatilhos(ed)
+    sec = copy.copy(sec)
+    cards = sec.select('.gat')
+    do_dia, da_semana, fora = [], [], []
+    for card, (g, sit, desde) in zip(cards, situ):
+        card.extract()
+        hd = card.select_one('.hd')
+        if hd and sit[1] == 'novo':
+            hd.insert(0, BeautifulSoup('<span class="gnovo">Novo</span>', 'html.parser'))
+        elif sit[1] != 'novo':
+            card.append(BeautifulSoup(f'<p class="gdesde">No radar desde {desde.strftime("%d/%m")}</p>', 'html.parser'))
+        lados = card.select('.hd .lado')
+        neutro = bool(lados) and all('neutr' in norm(text(x)) for x in lados)
+        quando = data_evento(card, g, ed)
+        if quando == hoje:
+            if neutro:
+                for x in lados:
+                    x.string = 'Atenção: dia de volatilidade'
+                    x['class'] = ['lado', 'vol']
+            do_dia.append(card)
+        elif quando is not None and quando < hoje:
+            fora.append((g, 'evento já passou'))
+        elif neutro:
+            fora.append((g, 'sem direção clara; fica na Agenda'))
+        else:
+            da_semana.append((quando or dt.date.max, card))
+    da_semana.sort(key=lambda x: x[0])
+    head = sec.select_one('.sec-head')
+    sub = head.select_one('.sub') if head else None
+    if sub:
+        sub.string = 'O que pode fazer o preço subir ou cair, com o viés do editor: alta ou baixa'
+    regras = sec.select_one('.regras')
+    pe = sec.select_one('p.small')
+    for el in (regras, pe):
+        if el:
+            el.extract()
+    for el in list(sec.children):
+        if getattr(el, 'name', None) and el is not head:
+            el.extract()
+    dia = ''.join(str(c) for c in do_dia) or (
+        f'<div class="boteco"><p>{esc(BOTECO_SEM_GATILHO[hoje.toordinal() % len(BOTECO_SEM_GATILHO)])}</p></div>')
+    sem = ''.join(str(c) for _, c in da_semana) or (
+        '<div class="boteco"><p>Nenhum gatilho com direção clara nos próximos dias. O jornal procura todo dia e não '
+        'inventa gatilho para encher página.</p></div>')
+    notas = []
+    if saiu:
+        notas.append('Saiu da lista: ' + '; '.join(f'{g["tema"]} ({g.get("titulo", "")})' for g in saiu) + '.')
+    if fora:
+        notas.append('Fora da lista hoje: ' + '; '.join(f'{g["tema"]}, {m}' for g, m in fora) + '.')
+    notas_html = ''.join(f'<p class="gnota">{esc(n)}</p>' for n in notas)
+    corpo = (f'<h3 class="gpart">Gatilhos do dia <span>{data_longa(ed.date)}</span></h3>{dia}'
+             f'<h3 class="gpart">Gatilhos da semana <span>dos próximos dias</span></h3>{sem}{notas_html}'
+             + (str(regras) if regras else '') + (str(pe) if pe else ''))
+    sec.append(BeautifulSoup(corpo, 'html.parser'))
+    n = sec.select_one('.sec-no')
+    if n:
+        n.decompose()
+    sec['class'] = sec.get('class', []) + ['first']
+    out = str(sec)
+    return out
+
+
+# ---------------------------------------------------------------- Ações com preço datado
+def preco_acao(a):
+    """Preço do dia: precos.json da tarefa Site diário, se mais novo; senão, o do Banco de dados. Sempre com data."""
+    pr = (EXTRA.get('precos') or {}).get('acoes', {}).get(a['t'])
+    if pr and pr.get('p'):
+        return pr['p'], pr.get('d'), pr.get('dt', '')
+    m = re.search(r'(\d\d/\d\d)', a.get('dt', ''))
+    return a.get('p'), a.get('d'), (m.group(1) + '/' + str(dt.date.today().year)) if m else a.get('dt', '')
+
+
+def pagina_acoes3(ed, dados, nomes, mencoes, direcao):
+    dirs = {x['ticker']: x for x in (direcao or {}).get('ativos', [])}
+    ats = sorted(dados.get('ativos', []), key=lambda a: a['t'])
+    cards = ''
+    for a in ats:
+        p, d_, dt_ = preco_acao(a)
+        dr = dirs.get(a['t'])
+        tag = (f'<span class="dtag {"up" if dr["direcao"] == "alta" else ("dn" if dr["direcao"] == "baixa" else "fl")}">4T26: '
+               f'{dr["direcao"]}</span>') if dr else ''
+        cards += (f'<a class="tcard" href="acoes/{a["t"]}.html"><span class="tk">{a["t"]}</span>'
+                  f'<span class="nm">{esc(a["n"])}</span><span class="pr">R$ {num(p)} '
+                  f'<i class="{cls_var(d_)}">{seta(d_)} {num(abs(d_ or 0))}%</i></span>'
+                  f'<span class="small">fech. {esc(dt_[:5])}</span></a>')
+    datas = sorted({preco_acao(a)[2] for a in ats})
+    return (f'<section class="section first"><div class="sec-head"><h2>Ações</h2><span class="sub">As 30 ações '
+            f'acompanhadas pelo Araque, com o fechamento do último pregão</span></div>'
+            f'<div class="tgrid">{cards}</div><p class="small">Preços de fechamento de {esc(", ".join(datas))}. Cada preço '
+            f'mostra a data do pregão: se uma fonte falhar, fica o último preço conferido, com a data dele.</p></section>')
+
+
+# ---------------------------------------------------------------- Resultados (Análise de resultados 4T26)
+def gap_curto(a):
+    g = (a.get('operacao') or {}).get('gaps_historicos')
+    if not g:
+        return 'gaps: em levantamento'
+    return f'gap médio {num(g.get("media_abs", 0), 1)}% · {g.get("altas", 0)}↑ {g.get("baixas", 0)}↓'
+
+
+def pagina_resultados3(dr):
+    ats = dr['ativos']
+    linhas = ''
+    for r in dr['ranking']:
+        a = next(x for x in ats if x['ticker'] == r['ticker'])
+        cl = 'up' if a['direcao'] == 'alta' else ('dn' if a['direcao'] == 'baixa' else 'fl')
+        w = min(100, abs(a['nota']) * 20)
+        barra = (f'<div class="dbar"><div class="dneg">{f"<i style=width:{w}%></i>" if a["nota"] < 0 else ""}</div>'
+                 f'<div class="dpos">{f"<i style=width:{w}%></i>" if a["nota"] > 0 else ""}</div></div>')
+        linhas += (f'<tr><td class="n">{r["pos"]}</td><td><a href="resultados/{a["ticker"]}.html"><b>{a["ticker"]}</b></a>'
+                   f'<br><span class="small">{esc(a["empresa"])}</span></td><td class="{cl}"><b>{a["direcao"].capitalize()}</b>'
+                   + (f'<br><span class="small">convicção {esc(a["conviccao"])}</span>' if a["conviccao"] != "—" else "") + '</td>'
+                   f'<td>{barra}<span class="small">{num(a["nota"], 1, True)} de 5</span><span class="gapc">{gap_curto(a)}</span></td>'
+                   f'<td class="small">{esc(a["data_balanco_4t26"])}</td></tr>'
+                   f'<tr class="motivo"><td></td><td colspan="4"><b>Por quê:</b> {esc(a.get("motivo") or a["resumo"])}</td></tr>')
+    tab = (f'<div class="scroll"><table class="tbl rank"><tr><th class="n">#</th><th>Ação</th><th>Direção</th><th>Nota · gaps</th>'
+           f'<th>Balanço</th></tr>{linhas}</table></div>')
+    conf = [a for a in ats if 'CONFIRMADA' in a['data_balanco_4t26']]
+    cal = ''.join(f'<li><b>{esc(a["data_balanco_4t26"].split(" (")[0])}</b> · <a href="resultados/{a["ticker"]}.html">'
+                  f'{a["ticker"]} · {esc(a["empresa"])}</a></li>' for a in conf)
+    m = dr['metodo']
+    return (f'<section class="section first"><div class="sec-head"><h2>Resultados do 4T26</h2><span class="sub">Para que '
+            f'lado a ação tende a abrir no pregão seguinte ao balanço · conferido em {esc(dr["conferido_em"])}</span></div>'
+            f'<div class="box opv"><h3>Para que serve</h3><p>{esc(m.get("operacao", ""))} A conferência compara a abertura do dia '
+            f'seguinte com o fechamento da véspera.</p></div>'
+            f'<h3 class="art">Datas confirmadas pelas empresas</h3><ul>{cal or "<li>Nenhuma ainda.</li>"}</ul>'
+            f'{tab}<p class="small">Nota de −5 a +5 montada com seis blocos de fatos: {esc(", ".join(m["blocos"].values()))}. '
+            f'{esc(m["cortes"])} O ranking muda pouco: só quando os fatos mudam. Perto de cada balanço entra a revisão de véspera, com '
+            f'consenso, horário da divulgação, ADR e o movimento que as opções já embutem. É opinião dos editores, não recomendação. '
+            f'<a href="como-confere.html#resultados">Como a nota é feita →</a></p></section>')
+
+
+def operacao_box(a):
+    op = a.get('operacao') or {}
+    g = op.get('gaps_historicos')
+    if g:
+        gtxt = (f'{g.get("altas", 0)} em alta e {g.get("baixas", 0)} em baixa nos últimos {g.get("n", 0)} balanços; gap médio de '
+                f'{num(g.get("media_abs", 0), 1)}%')
+    else:
+        gtxt = 'em levantamento'
+    v5 = op.get('variacao_5_pregoes_antes')
+    me = op.get('movimento_esperado_opcoes')
+    itens = [('Horário da divulgação', op.get('horario_divulgacao') or 'a empresa ainda não informou o horário'),
+             ('ADR em Nova York', op.get('adr') or 'não tem ADR negociado em bolsa americana'),
+             ('Histórico de gaps', gtxt),
+             ('5 pregões antes', (f'{num(v5, 1, True)}%' if v5 is not None else 'entra na revisão de véspera')),
+             ('Movimento que as opções embutem', (f'±{num(me, 1)}%' if me is not None else 'entra na revisão de véspera'))]
+    tri = (g or {}).get('trimestres') or []
+    tab = ''
+    if tri:
+        tab = ('<div class="scroll"><table class="tbl mini"><caption>Gaps nos últimos balanços</caption><tr><th>Trimestre</th>'
+               '<th>Divulgação</th><th class="n">Fech. véspera</th><th class="n">Abertura</th><th class="n">Gap</th></tr>'
+               + ''.join(f'<tr><td>{esc(t.get("tri", ""))}</td><td class="small">{esc(t.get("divulgacao", ""))}</td>'
+                         f'<td class="n">{num(t.get("fech_vespera"))}</td><td class="n">{num(t.get("abertura"))}</td>'
+                         f'<td class="n {cls_var(t.get("gap_pct"))}">{num(t.get("gap_pct"), 1, True)}%</td></tr>' for t in tri)
+               + '</table></div>')
+    return ('<div class="box opv"><h3>Para a operação de véspera</h3><div class="opgrid">'
+            + ''.join(f'<div><b>{esc(k)}</b>{esc(v)}</div>' for k, v in itens)
+            + '</div>' + tab + '<p class="small">Conferência: abertura do pregão seguinte ao balanço contra o fechamento da véspera. '
+              'Se o balanço sair durante o pregão, a janela da operação muda.</p></div>')
+
+
+def pagina_resultado3(a, dr):
+    cl = 'up' if a['direcao'] == 'alta' else ('dn' if a['direcao'] == 'baixa' else 'fl')
+    blocos = ''
+    for k, b in a['blocos'].items():
+        its = ''.join(f'<li class="{ {"✔": "up", "✘": "dn"}.get(i["sinal"], "fl") }"><b>{i["sinal"]}</b> {esc(i["fato"])} '
+                      f'<span class="small">({esc(i["fonte"])})</span></li>' for i in b['itens'])
+        blocos += (f'<section class="section"><div class="sec-head"><h2>{k}. {esc(b["nome"])}</h2><span class="sub">média '
+                   f'{num(b["media"], 2, True)} · peso {int(b["peso"] * 100)}%</span></div><ul class="crit">{its}</ul></section>')
+    return (f'<article class="artpage"><p class="kicker">Resultados · 4T26</p><h1 class="arth1">{a["ticker"]} · {esc(a["empresa"])}</h1>'
+            f'<div class="box visao"><h3>Direção esperada para o pregão seguinte ao balanço <span class="tag">opinião</span></h3>'
+            f'<p class="{cl} vbig">{a["direcao"]} <span class="small">nota {num(a["nota"], 1, True)} de 5'
+            + (f' · convicção {esc(a["conviccao"])}' if a["conviccao"] != "—" else '') + '</span></p>'
+            f'<p>{esc(a["resumo"])}</p><p class="small">Conferido em {esc(a["conferido_em"])}. '
+            f'Balanço: {esc(a["data_balanco_4t26"])}.</p></div>{operacao_box(a)}{blocos}'
+            f'<p class="leiamais"><a href="../acoes/{a["ticker"]}.html">Página da ação →</a> · '
+            f'<a href="../resultados.html">← Ranking completo</a></p></article>')
+
+
+# ---------------------------------------------------------------- Como o Araque confere
+def pagina_como():
+    return '''<article class="artpage"><p class="kicker">Transparência</p><h1 class="arth1">Como o Araque confere</h1>
+<p>O Araque é opinião com número na mesa. Tudo o que vira palpite nasce com uma <b>régua</b>, escrita na edição, e é conferido em público, acerte ou erre.</p>
+<h3 class="art" id="placar">Placar</h3>
+<ul><li><b>Palpite do dia:</b> faixa e viés do Ibovespa, conferidos com o fechamento oficial da B3.</li>
+<li><b>Gatilhos:</b> cada viés de alta ou de baixa traz ativo, data e preço de referência.</li>
+<li><b>Bitcoin:</b> preço de referência e horário da leitura (cripto negocia 24 horas).</li>
+<li><b>Neutro não pontua.</b> O placar do mês zera no primeiro pregão; o histórico fica guardado.</li></ul>
+<h3 class="art" id="resultados">Resultados do 4T26</h3>
+<p>Esta aba é feita para a operação de véspera: entrar no fechamento do pregão anterior ao balanço e sair na abertura do pregão seguinte. Para cada uma das 30 ações, o Araque junta fatos em seis blocos: resultado esperado contra o trimestre anterior e o mesmo trimestre do ano passado; preços, câmbio e custos; saúde financeira e juros; valuation; expectativa e sentimento; e eventos. Cada fato vale ✔ (+1), ✘ (−1) ou • (0), sempre com a fonte. A média de cada bloco recebe um peso que depende do setor, e o total vira uma nota de −5 a +5. Nota de +2 para cima: alta; de −2 para baixo: baixa; no meio: neutro. Nenhum número do trimestre é inventado: enquanto não sai o consenso, a convicção fica no máximo média. Na véspera de cada balanço entram o consenso publicado, o horário da divulgação, a alta ou queda dos 5 pregões anteriores, a reação do ADR em Nova York (quando houver) e o movimento que o preço das opções já embute. Depois do balanço, o Araque confere pelo <b>gap</b>: a abertura do pregão seguinte contra o fechamento da véspera. Acerta se abrir para o lado indicado.</p>
+<p>Atenção para quem opera com opções: na véspera o prêmio costuma estar caro, porque o mercado já espera um movimento grande, e depois do balanço ele murcha. Acertar o lado não basta: o gap precisa ser maior do que o movimento que o prêmio já embute.</p>
+<h3 class="art">Números e datas</h3>
+<ul><li>Cada cotação mostra a data ou a hora em que foi lida. Se uma fonte falhar, fica o último número conferido, com a data dele: melhor velho e certo do que novo e errado.</li>
+<li>Se o site passar mais de um dia sem atualizar, aparece um aviso no topo.</li>
+<li>Fontes: B3, Banco Central, IBGE, empresas (CVM) e imprensa, citadas em cada edição.</li></ul>
+<h3 class="art">Textos</h3>
+<p>Escrevemos com as nossas palavras. Citação de outro veículo, quando existe, é curta e vem com a fonte.</p>
+<div class="joke"><span class="jh">Tirada do Araque</span><p>Aqui erro não some no rodapé: vai para o placar, com data e tudo. Minha paz não tem preço, mas a vergonha tem.</p></div>
+</article>'''
+
+
+SITE_CSS3 = r"""
+/* ---- site v2 ---- */
+.velho{background:#b3261e;color:#fff;font-weight:700;text-align:center;padding:8px 12px;font-size:15px}
+.nav{display:block;padding:0}
+.menubtn{display:none}
+.menu{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:0 6px}
+.menu::-webkit-scrollbar{display:none}
+.menu a{flex:none;color:var(--paper);text-decoration:none;font-family:var(--display);text-transform:uppercase;letter-spacing:.07em;font-size:15px;padding:11px 12px 10px;border-bottom:3px solid transparent}
+.menu a:hover{border-bottom-color:var(--gold)}
+.menu a[aria-current]{border-bottom-color:var(--red);color:#fff}
+.cot{background:var(--paper2);border-bottom:1px solid var(--rule)}
+.cot ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));list-style:none;margin:0;padding:0}
+.cot li{display:grid;grid-template-columns:auto 1fr;column-gap:6px;align-items:baseline;padding:5px 12px;border-right:1px solid var(--line);font-size:13px;line-height:1.25;min-width:0}
+.cot li:last-child{border-right:0}
+.nav{position:relative}
+.lupa{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--paper);padding:8px 10px;cursor:pointer;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center}
+.lupa:hover,.lupa[aria-expanded=true]{color:var(--gold)}
+.menu{padding-right:56px}
+.buscanav{display:flex;gap:6px;background:var(--ink);padding:0 10px 10px}
+.buscanav[hidden]{display:none}
+.buscanav input{flex:1;min-width:0;font:inherit;font-size:16px;padding:8px 10px;border:0;background:var(--paper)}
+.buscanav button{font-family:var(--display);letter-spacing:.06em;text-transform:uppercase;background:var(--red);color:#fff;border:0;padding:8px 14px;font-size:15px;cursor:pointer}
+.alerta.curto{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:7px 14px;margin:10px 0 6px}
+.alerta.curto .ah{display:inline;font-size:15px}
+.alerta.curto ul{display:flex;flex-wrap:wrap;gap:2px 18px;margin:0;padding:0;list-style:none}
+.alerta.curto li{margin:0;font-size:15.5px;font-weight:700}
+.alerta.curto li a{color:var(--ink);text-decoration:none}
+.alerta.curto li a:hover{color:var(--red)}
+.alerta.curto li+li::before{content:"·";color:var(--red);margin-right:18px;margin-left:-10px}
+.alerta.curto .amais{margin-left:auto}
+.capa3{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:0;margin-top:12px;border-top:4px solid var(--ink);border-bottom:1px solid var(--ink)}
+.cman{padding:14px 26px 16px 0;border-right:1px solid var(--rule)}
+.capa3 .man{border:0;padding:0}
+.capa3 .kicker{color:var(--red)}
+.capa3 .manh{font-size:clamp(34px,5.2vw,62px);line-height:1.02;margin:4px 0 12px;letter-spacing:-.015em}
+.capa3 .mlf{font-size:20px;line-height:1.45}
+.clado{padding:10px 0 10px 22px;display:flex;flex-direction:column}
+.dest{padding:10px 0 12px;border-bottom:1px solid var(--line)}
+.dest:last-child{border-bottom:0}
+.dest .kicker{font-size:12px;margin:0 0 3px}
+.dest h2{font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.18;margin:0 0 5px;text-transform:none;letter-spacing:0}
+.dest h2 a{text-decoration:none}.dest h2 a:hover{text-decoration:underline}
+.dest p{margin:0;font-size:15px;line-height:1.4}
+.grade{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px}
+.grade li{border-bottom:1px solid var(--line);padding:9px 0}
+.grade a{display:block;font-family:var(--serif);font-weight:700;font-size:17px;line-height:1.22;text-decoration:none}
+.grade a:hover{text-decoration:underline}
+.grade .etq{margin:0 0 2px}
+.cot .ck{grid-column:1/3;font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:11.5px;color:var(--muted)}
+.cot b{font-size:14.5px}.cot i{font-style:normal;font-weight:700;font-size:12.5px}
+.cot small{grid-column:1/3;font-size:11px;color:var(--muted)}
+.up{color:var(--green)}.dn{color:var(--red)}.fl{color:var(--muted)}
+.alerta{border:2px solid var(--red);background:#fdecea;margin:12px 0 4px;padding:8px 14px 10px}
+.alerta .ah{display:block;font-family:var(--display);letter-spacing:.07em;text-transform:uppercase;color:var(--red);font-size:16px}
+.alerta ul{margin:4px 0 4px;padding-left:18px}.alerta li{margin:0 0 4px;font-size:15.5px}
+.alerta .amais{font-weight:700;color:var(--red);text-decoration:none;font-size:14px}
+.capa2{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);grid-template-areas:"man side" "lista side";column-gap:28px;margin-top:10px;align-items:start}
+.capa2 .man{grid-area:man}.capa2 .clista{grid-area:lista}.capa2 .capaside{grid-area:side}
+.tcard .tk{border:0;padding:0;background:none}
+.man{border-bottom:4px double var(--ink);padding-bottom:6px}
+.manh{font-family:var(--serif);font-weight:700;font-size:clamp(30px,4.6vw,50px);line-height:1.06;margin:2px 0 8px;letter-spacing:-.01em}
+.manh a{text-decoration:none}.manh a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.mlf{font-size:19px;margin:0 0 6px}
+.tlist{list-style:none;padding:0;margin:0}
+.tlist li{border-bottom:1px solid var(--line);padding:9px 0}
+.tlist a{font-family:var(--serif);font-weight:700;font-size:19px;text-decoration:none;line-height:1.2}
+.tlist a:hover{text-decoration:underline}
+.etq{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
+.capaside{display:flex;flex-direction:column;gap:14px}
+.plmini{display:block;border:2px solid var(--ink);outline:1px solid var(--ink);outline-offset:3px;background:var(--card);padding:10px 14px;text-align:center;text-decoration:none;color:inherit}
+.plmini .k{display:block;font-family:var(--display);letter-spacing:.07em;text-transform:uppercase;font-size:14px}
+.plmini b{display:block;font-family:'Franklin',var(--serif);font-size:54px;line-height:1.05}
+.busca label{display:block;font-family:var(--display);letter-spacing:.07em;text-transform:uppercase;font-size:14px;margin-bottom:4px}
+.busca div{display:flex;gap:6px}
+.busca input{flex:1;min-width:0;font:inherit;font-size:16px;padding:9px 10px;border:2px solid var(--ink);background:#fff}
+.busca button,.filtros button{font-family:var(--display);letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);border:0;padding:9px 14px;font-size:15px;cursor:pointer;min-height:44px}
+.busca.grande{max-width:640px;margin:8px 0 6px}
+.atalhos{display:flex;flex-direction:column;border-top:1px solid var(--rule)}
+.atalhos a{padding:9px 2px;border-bottom:1px solid var(--line);font-weight:700;text-decoration:none}
+.atalhos a::after{content:" →";color:var(--red)}
+.filtros{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
+.filtros button{background:var(--card);color:var(--ink);border:2px solid var(--ink);padding:6px 12px;min-height:40px}
+.filtros button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.resbusca{list-style:none;padding:0}.resbusca li{border-bottom:1px solid var(--line);padding:8px 0}
+.resbusca .k{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.resbusca a{font-weight:700;font-size:18px}.resbusca p{margin:2px 0 0;font-size:14.5px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;margin:10px 0}
+.btcgrande,.fngbox{border:2px solid var(--ink);outline:1px solid var(--ink);outline-offset:4px;background:var(--card);padding:14px 16px}
+.btcgrande .btcv{font-size:52px}
+.tbl.mini{font-size:14px;margin-top:8px}.tbl.mini caption{text-align:left;font-weight:700;font-size:13px}
+.fng svg{display:block;width:100%;max-width:260px;margin:4px auto 0}
+.fngv{text-align:center;font-size:18px;margin:2px 0}.fngv b{font-size:30px}
+.box.tend,.box.halv{margin:12px 0}.box.tend .vies{font-weight:600}
+.ctiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.ctile{display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--card);padding:8px 10px;border-top:4px solid var(--ink);font-size:13px}
+.ctile.st{border-top-color:var(--gold);background:#fbf6e8}
+.ctile .cr{font-size:11px;color:var(--muted)}.ctile b{font-family:var(--display);font-size:22px;letter-spacing:.05em;line-height:1}
+.ctile .cn{font-weight:600}.ctile .cp{font-weight:700;font-size:14px}.ctile i{font-style:normal;font-weight:700}
+.ctile .cm{color:var(--muted);font-size:12px}
+.cnews{list-style:none;padding:0;margin:0}.cnews li{border-bottom:1px solid var(--line);padding:9px 0}
+.cnews .k{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.cnews b{font-family:var(--serif);font-size:18px}.cnews p{margin:3px 0 0;font-size:15.5px}
+.cnews a{font-size:13px;color:var(--muted)}
+.stb{align-self:flex-start;background:var(--gold);color:#fff;font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;padding:0 6px;font-weight:700;margin:2px 0}
+.gsit{display:inline-block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;font-weight:700;padding:1px 7px;color:#fff;background:var(--ink);margin-right:4px}
+.gsit.novo{background:#1f5fae}.gsit.atu{background:var(--green)}.gsit.man{background:var(--muted)}.gsit.sai{background:var(--red)}
+.box.mudou{border-top:5px solid #1f5fae;margin:10px 0 14px}
+.gpart{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:24px;letter-spacing:.02em;text-transform:uppercase;border-bottom:3px solid var(--ink);padding:0 0 4px;margin:22px 0 12px}
+.gpart span{font-family:'Lora',Georgia,serif;font-size:14px;text-transform:none;letter-spacing:0;color:var(--muted);margin-left:8px;font-style:italic}
+.gnovo{display:inline-block;font-family:'Franklin',Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1f5fae;border:1.5px solid #1f5fae;padding:0 6px;margin-right:6px;vertical-align:middle}
+.gdesde{font-family:'Franklin',Arial,sans-serif;font-size:12px;letter-spacing:.04em;color:var(--muted);text-align:right;margin:6px 0 0}
+.lado.vol{background:#b7852a!important;color:#fff!important}
+.boteco{border:1px dashed var(--muted);padding:12px 16px;margin:0 0 12px;font-style:italic;font-size:17px}
+.boteco p{margin:0}
+.gnota{font-size:14px;color:var(--muted);margin:4px 0}
+.regraspl{margin:14px 0 0}.regraspl ul{margin:6px 0 0;padding-left:20px}.regraspl li{margin:0 0 4px;font-size:15px}
+.tblwrap{overflow:visible}
+@media (max-width:760px){.tbl.hist .tc{display:none}}
+.somecel{display:none}@media (max-width:760px){.somecel{display:block}}.tbl.hist th{font-size:12px}
+.tbl.hist tr.total td{border-top:2px solid var(--ink);background:#efe8d6}
+@media (max-width:760px){.gpart span{display:block;margin:2px 0 0}}.box.mudou ul{list-style:none;padding:0}.box.mudou li{margin:0 0 6px}
+.tbl.rank tr.motivo td{border-top:0;padding-top:0;font-size:14.5px;line-height:1.4;color:var(--ink)}
+.tbl.rank tr:not(.motivo) td{border-bottom:0}
+.box.opv{margin:8px 0 12px}
+.gapc{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;white-space:nowrap}
+.opgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 18px;margin:6px 0}
+.opgrid div{border-top:1px solid var(--line);padding-top:5px}.opgrid b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.dtag{align-self:flex-start;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;border:1px solid currentColor;padding:0 6px;margin-top:3px}
+.sitefoot .gerado{text-align:center;margin:4px 0 0;color:var(--muted)}
+@media (max-width:760px){
+  .menubtn{display:flex;width:100%;justify-content:space-between;align-items:center;background:var(--ink);color:var(--paper);border:0;font-family:var(--display);letter-spacing:.08em;text-transform:uppercase;font-size:17px;padding:11px 14px;min-height:46px;cursor:pointer}
+  .menubtn .aqui{font-size:13px;color:var(--gold)}
+  .menu{display:none;flex-direction:column;padding:0 0 6px;overflow:visible}
+  .nav.aberto .menu{display:flex}
+  .menu a{padding:12px 16px;border-bottom:1px solid #3a342a;font-size:16px}
+  .menu a[aria-current]{border-bottom-color:#3a342a;border-left:4px solid var(--red)}
+  .cot ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cot li{display:block;padding:5px 8px;border-bottom:1px solid var(--line);white-space:nowrap;overflow:hidden}
+  .cot li .ck,.cot li b,.cot li i,.cot li small{display:block}
+  .cot li:nth-child(3n){border-right:0}
+  .cot b{font-size:13.5px}
+  .lupa{top:23px}
+  .menubtn{padding-right:60px}
+  .menubtn .aqui{margin-left:auto;margin-right:4px}
+  .alerta.curto .amais{margin-left:0}
+  .alerta.curto li+li::before{content:none}
+  .alerta.curto ul{flex-direction:column}
+  .capa3{grid-template-columns:1fr}
+  .cman{padding:12px 0 14px;border-right:0;border-bottom:1px solid var(--rule)}
+  .capa3 .mlf{font-size:17.5px}
+  .clado{padding:4px 0}
+  .grade{grid-template-columns:1fr}
+  .capa2{grid-template-columns:1fr;grid-template-areas:"man" "side" "lista"}
+  .cgrid{grid-template-columns:1fr}
+  .capaside{margin-top:12px}
+  .tlist a{font-size:18px}
+  .mlf{font-size:17px}
+  .btcgrande .btcv{font-size:40px}
+  .plmini b{font-size:44px}
+}
+"""
+
+
 def gerar(edicoes_dir, out, dados_dir=None, ranking_info=None):
     hdir, pdir = os.path.join(edicoes_dir, 'html'), os.path.join(edicoes_dir, 'pdf')
     eds = [Edicao(os.path.join(hdir, f), pdir) for f in os.listdir(hdir) if re.match(r'Ed_\d\d_\d\d_\d\d_TA\.html$', f)]
     eds.sort(key=lambda e: e.date, reverse=True)
     ed = eds[0]
+    limite = ed.date - dt.timedelta(days=DIAS_ARQUIVO)
+    eds = [e for e in eds if e.date >= limite]      # o site guarda só os últimos 30 dias; o Drive guarda tudo
     if os.path.exists(out):
         shutil.rmtree(out)
-    for sub in ['noticias', 'acoes', 'resultados', os.path.join('edicoes', 'pdf')]:
+    for sub in ['noticias', 'acoes', 'resultados', os.path.join('edicoes', 'pdf'), os.path.join('edicoes', 'dados')]:
         os.makedirs(os.path.join(out, sub))
 
     faces, jornal_css = extrai_assets(ed, out)
     open(os.path.join(out, 'assets', 'site.css'), 'w', encoding='utf-8').write(
-        faces + '\n' + jornal_css + '\n' + SITE_CSS + '\n' + SITE_CSS2)
+        faces + '\n' + jornal_css + '\n' + SITE_CSS + '\n' + SITE_CSS2 + '\n' + SITE_CSS3)
 
     dados, placar = carrega_dados(dados_dir)
+    for nome in ('precos', 'cripto', 'direcao'):
+        f = os.path.join(dados_dir or '', nome + '.json')
+        EXTRA[nome] = json.load(open(f, encoding='utf-8')) if dados_dir and os.path.exists(f) else None
+    direcao = EXTRA.get('direcao')
     mats = le_materias(ed)
     nomes, mencoes, gats = le_acoes(ed)
     for a in dados.get('ativos', []):
         nomes.setdefault(a['t'], a['n'])
     w = lambda rel, conteudo: open(os.path.join(out, rel), 'w', encoding='utf-8').write(conteudo)
+    P = pagina2
 
-    w('index.html', pagina(ed, '', 'index.html', 'Trader de Araque · jornal diário do mercado financeiro',
-                           capa(ed, mats, nomes, mencoes), capa=True))
+    w('index.html', P(ed, '', 'index.html', 'Trader de Araque · jornal diário do mercado financeiro',
+                      capa2(ed, mats, placar), capa=True))
     man = manchete_mat(ed)
-    w('noticias/manchete.html', pagina(ed, '../', '', f'{ed.manchete} · Trader de Araque',
-                                       materia_html(man, mats, '../', ed, manchete=True)))
+    w('noticias/manchete.html', P(ed, '../', 'index.html', f'{ed.manchete} · Trader de Araque',
+                                  materia_html(man, mats, '../', ed, manchete=True)))
     for m in mats:
-        w(f'noticias/{m["slug"]}.html', pagina(ed, '../', '', f'{m["titulo"]} · Trader de Araque',
-                                               materia_html(m, mats, '../', ed)))
-    w('edicao.html', pagina(ed, '', 'edicao.html', 'Edição completa · Trader de Araque', pagina_edicao(eds)))
-    w('fique-ligado.html', pagina(ed, '', 'fique-ligado.html', 'Fique ligado · Trader de Araque', pagina_ligado(eds)))
-    w('agenda.html', pagina(ed, '', 'agenda.html', 'Agenda · Trader de Araque', pagina_agenda(ed)))
-    w('cripto.html', pagina(ed, '', 'cripto.html', 'Cripto · Trader de Araque', pagina_cripto(eds, mats)))
-
+        w(f'noticias/{m["slug"]}.html', P(ed, '../', 'index.html', f'{m["titulo"]} · Trader de Araque',
+                                          materia_html(m, mats, '../', ed)))
+    for curto, li in ligados(ed):
+        w(f'noticias/{slug_ligado(curto)}.html', P(ed, '../', 'index.html', f'{curto} · Trader de Araque',
+                                                  pagina_ligado(curto, li, ed, mats)))
+    w('noticias.html', '<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex">'
+      '<meta http-equiv="refresh" content="0;url=index.html"><title>Notícias</title>'
+      '<a href="index.html">As notícias agora ficam na capa</a>')
+    w('busca.html', P(ed, '', '', 'Buscar · Trader de Araque', pagina_busca()))
+    w('assets/busca.js', indice_busca(eds, mats, dados, direcao))
+    w('edicao.html', P(ed, '', 'edicao.html', 'O jornal · Trader de Araque', pagina_edicao(eds)))
+    w('fique-ligado.html', '<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex">'
+      '<meta http-equiv="refresh" content="0;url=index.html"><title>Fique ligado</title>'
+      '<a href="index.html">O Fique ligado agora fica na capa</a>')
+    w('agenda.html', P(ed, '', 'agenda.html', 'Agenda · Trader de Araque', pagina_agenda(ed)))
+    w('cripto.html', P(ed, '', 'cripto.html', 'Cripto · Trader de Araque', pagina_cripto2(eds, mats)))
     cobertos = {a['t']: a for a in dados.get('ativos', [])}
-    if cobertos:
-        w('acoes.html', pagina(ed, '', 'acoes.html', 'Ações · Trader de Araque', pagina_acoes2(ed, dados, nomes, mencoes, gats)))
-    else:
-        w('acoes.html', pagina(ed, '', 'acoes.html', 'Ações · Trader de Araque', pagina_acoes(ed, nomes, mencoes, gats)))
+    w('acoes.html', P(ed, '', 'acoes.html', 'Ações · Trader de Araque', pagina_acoes3(ed, dados, nomes, mencoes, direcao)))
     for t in sorted(set(cobertos) | set(mencoes)):
-        w(f'acoes/{t}.html', pagina(ed, '../', 'acoes.html', f'{t} · Trader de Araque',
-                                    pagina_acao2(t, cobertos.get(t), ed, nomes, mencoes, gats, dados)))
-
-    rank = ranking(dados)
-    anterior = []
-    if ranking_info:
-        # "Mudança" compara com a última vez em que o ranking mudou de verdade (rodada do Banco de dados),
-        # não com a geração anterior: o site é refeito pelo jornal (6h) e pelo Banco de dados (seg/qua/sex).
-        chave = lambda rr: [(r.get('t'), r.get('placar')) for r in (rr or [])]
-        if chave(ranking_info.get('ranking')) == chave(rank):
-            anterior = ranking_info.get('anterior', [])
-        else:
-            anterior = ranking_info.get('ranking', [])
-    if cobertos:
-        w('resultados.html', pagina(ed, '', 'resultados.html', 'Resultados · Trader de Araque',
-                                    pagina_resultados2(dados, rank, anterior)))
-        for t, a in cobertos.items():
-            w(f'resultados/{t}.html', pagina(ed, '../', 'resultados.html', f'Resultado 4T26 de {t} · Trader de Araque',
-                                             pagina_resultado2(a, rank)))
+        a = cobertos.get(t)
+        if a:
+            p, d_, dt_ = preco_acao(a)
+            a = dict(a, p=p, d=d_, dt='fech. ' + dt_)
+        w(f'acoes/{t}.html', P(ed, '../', 'acoes.html', f'{t} · Trader de Araque',
+                               pagina_acao2(t, a, ed, nomes, mencoes, gats, dados)))
+    if direcao:
+        w('resultados.html', P(ed, '', 'resultados.html', 'Resultados · Trader de Araque', pagina_resultados3(direcao)))
+        for a in direcao['ativos']:
+            w(f'resultados/{a["ticker"]}.html', P(ed, '../', 'resultados.html', f'Resultado 4T26 de {a["ticker"]} · Trader de Araque',
+                                                 pagina_resultado3(a, direcao)))
     else:
-        w('resultados.html', pagina(ed, '', 'resultados.html', 'Resultados · Trader de Araque', pagina_resultados(ed)))
-    w('gatilhos.html', pagina(ed, '', 'gatilhos.html', 'Gatilhos da semana · Trader de Araque', pagina_gatilhos(ed)))
-    w('placar.html', pagina(ed, '', 'placar.html', 'Placar do Araque · Trader de Araque', pagina_placar2(ed, placar)))
-    w('quem-somos.html', pagina(ed, '', 'quem-somos.html', 'Quem somos · Trader de Araque', pagina_quem()))
+        w('resultados.html', P(ed, '', 'resultados.html', 'Resultados · Trader de Araque', pagina_resultados(ed)))
+    w('gatilhos.html', P(ed, '', 'gatilhos.html', 'Gatilhos da semana · Trader de Araque', pagina_gatilhos2(eds)))
+    w('placar.html', P(ed, '', 'placar.html', 'Placar do Araque · Trader de Araque', pagina_placar2(ed, placar)))
+    w('quem-somos.html', P(ed, '', 'quem-somos.html', 'Quem somos · Trader de Araque', pagina_quem()))
+    w('como-confere.html', P(ed, '', '', 'Como o Araque confere · Trader de Araque', pagina_como()))
     for e in eds:
         shutil.copy(e.path, os.path.join(out, 'edicoes', e.code + '.html'))
         if e.pdf:
             shutil.copy(e.pdf, os.path.join(out, 'edicoes', 'pdf', e.code + '.pdf'))
     w('CNAME', 'traderdearaque.com.br\n')
+    w('robots.txt', 'User-agent: *\nDisallow: /\n' if NOINDEX else 'User-agent: *\nAllow: /\n')
     print(f'Site gerado a partir de {ed.code}: {len(mats)} matérias, {len(cobertos)} ações acompanhadas, '
-          f'{len(mencoes)} citadas, {len(eds)} edições, placar {"ok" if placar else "ausente"}.')
-    return {'edicao': ed.code, 'ranking': rank, 'anterior': anterior}
+          f'{len(mencoes)} citadas, {len(eds)} edições, placar {"ok" if placar else "ausente"}, '
+          f'preços {"do dia" if EXTRA.get("precos") else "do Banco"}, cripto {"ok" if EXTRA.get("cripto") else "sem dados"}, '
+          f'resultados {"da Análise" if direcao else "ausentes"}.')
+    return {'edicao': ed.code}
+
+
+DIAS_ARQUIVO = 30
+
+
+def poda_edicoes(ed_dir):
+    """Tira do repositório as edições (HTML, PDF e dados) com mais de 30 dias da mais recente.
+    Todas continuam guardadas no Google Drive."""
+    datas = []
+    for f in os.listdir(ed_dir):
+        m = re.match(r'(Ed_\d\d_\d\d_\d\d_TA)\.html$', f)
+        if m:
+            datas.append(ed_date(m.group(1)))
+    if not datas:
+        return []
+    limite = max(datas) - dt.timedelta(days=DIAS_ARQUIVO)
+    saiu = []
+    for sub, ext in (('', '.html'), ('pdf', '.pdf'), ('dados', '.json')):
+        pasta = os.path.join(ed_dir, sub)
+        if not os.path.isdir(pasta):
+            continue
+        for f in os.listdir(pasta):
+            m = re.match(r'(Ed_\d\d_\d\d_\d\d_TA)' + re.escape(ext) + '$', f)
+            if m and ed_date(m.group(1)) < limite:
+                os.remove(os.path.join(pasta, f))
+                saiu.append(f)
+    if saiu:
+        print(f'Edições com mais de {DIAS_ARQUIVO} dias tiradas do site (seguem no Drive): {", ".join(sorted(saiu))}')
+    return saiu
 
 
 def gerar_no_repo(repo):
@@ -1208,20 +2173,21 @@ def gerar_no_repo(repo):
     os.makedirs(os.path.join(src, 'html'))
     os.makedirs(os.path.join(src, 'pdf'))
     ed_dir = os.path.join(repo, 'edicoes')
+    poda_edicoes(ed_dir)
     for f in os.listdir(ed_dir):
         if f.endswith('.html'):
             shutil.copy(os.path.join(ed_dir, f), os.path.join(src, 'html', f))
+    dd = os.path.join(ed_dir, 'dados')
+    if os.path.isdir(dd):
+        shutil.copytree(dd, os.path.join(src, 'html', 'dados'))
     pdf_dir = os.path.join(ed_dir, 'pdf')
     if os.path.isdir(pdf_dir):
         for f in os.listdir(pdf_dir):
             shutil.copy(os.path.join(pdf_dir, f), os.path.join(src, 'pdf', f))
     out = os.path.join(tmp, 'out')
     dados_dir = os.path.join(repo, '_dados')
-    rfile = os.path.join(dados_dir, 'ranking.json')
-    rinfo = json.load(open(rfile, encoding='utf-8')) if os.path.exists(rfile) else None
-    novo_rank = gerar(src, out, dados_dir, rinfo)
+    gerar(src, out, dados_dir)
     if os.path.isdir(dados_dir):
-        json.dump(novo_rank, open(rfile, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         pf = os.path.join(dados_dir, 'placar.json')
         if os.path.exists(pf):   # versão pública do placar sempre na linguagem alta/baixa
             txt = open(pf, encoding='utf-8').read()

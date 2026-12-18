@@ -1,0 +1,146 @@
+{
+ "gerado": "2026-12-17T22:55:00-03:00",
+ "fonte_precos": "Coinpaprika, 17/12 às 22h55 (Brasília)",
+ "fonte_medo": "alternative.me e CryptoTicker",
+ "medo_ganancia": {
+  "valor": 8,
+  "rotulo": "Medo extremo",
+  "data": "18/12/2026",
+  "serie": [
+   5,
+   7,
+   7,
+   6,
+   5,
+   6,
+   5,
+   8
+  ]
+ },
+ "top10": [
+  {
+   "s": "BTC",
+   "n": "Bitcoin",
+   "p": 45297.04,
+   "mc": 911575245617,
+   "d24": 1.36,
+   "d7": -3.12,
+   "stable": false
+  },
+  {
+   "s": "ETH",
+   "n": "Ethereum",
+   "p": 1450.89,
+   "mc": 177459884418,
+   "d24": 4.46,
+   "d7": 0.2,
+   "stable": false
+  },
+  {
+   "s": "BNB",
+   "n": "BNB",
+   "p": 439.28,
+   "mc": 57768336196,
+   "d24": 1.42,
+   "d7": -0.25,
+   "stable": false
+  },
+  {
+   "s": "XRP",
+   "n": "XRP",
+   "p": 0.7729,
+   "mc": 49268052835,
+   "d24": 4.5,
+   "d7": -0.6,
+   "stable": false
+  },
+  {
+   "s": "SOL",
+   "n": "Solana",
+   "p": 56.28,
+   "mc": 33523828809,
+   "d24": 2.11,
+   "d7": -2.84,
+   "stable": false
+  },
+  {
+   "s": "TRX",
+   "n": "TRON",
+   "p": 0.2794,
+   "mc": 26565795142,
+   "d24": 0.0,
+   "d7": 4.33,
+   "stable": false
+  },
+  {
+   "s": "HYPE",
+   "n": "Hyperliquid",
+   "p": 62.94,
+   "mc": 14950953496,
+   "d24": -5.28,
+   "d7": 5.89,
+   "stable": false
+  },
+  {
+   "s": "ZEC",
+   "n": "Zcash",
+   "p": 658.98,
+   "mc": 10760064212,
+   "d24": 0.4,
+   "d7": -11.11,
+   "stable": false
+  },
+  {
+   "s": "LEO",
+   "n": "LEO Token",
+   "p": 9.0,
+   "mc": 8275634965,
+   "d24": -1.91,
+   "d7": -3.23,
+   "stable": false
+  },
+  {
+   "s": "DOGE",
+   "n": "Dogecoin",
+   "p": 0.04632,
+   "mc": 7281508500,
+   "d24": 4.02,
+   "d7": -1.67,
+   "stable": false
+  }
+ ],
+ "regra_top10": "Por valor de mercado, sem stablecoins (moedas atreladas ao dólar, como USDT e USDC) e sem tokens que só representam outra moeda (como stETH e WBTC).",
+ "halving": {
+  "texto": "Próximo halving do Bitcoin: estimativa entre março e abril de 2028 (bloco 1.050.000). A data exata depende do ritmo dos blocos.",
+  "estimativa": true
+ },
+ "analise": [
+  {
+   "titulo": "Bitcoin: um dia de alívio numa semana de fuga",
+   "texto": [
+    "O bitcoin viveu dois mercados em 48 horas. Na quarta-feira (16) desceu a US$ 42,5 mil. Na quinta (17) virou o jogo: chegou a US$ 46,4 mil, alta de cerca de 8,5% em 24 horas, no embalo do dia de festa em Nova York, com a Nvidia subindo mais de 11% e o S&P 500, 3,19%. Nesta sexta, pela manhã, já tinha devolvido boa parte e rodava perto de US$ 44 mil.",
+    "A subida de quinta teve mais cara de \"aperto de vendidos\" do que de compra nova. Quem apostava na queda foi obrigado a recomprar: das liquidações em bitcoin nas 24 horas até a tarde de quinta, US$ 193,9 milhões foram de posições vendidas, contra US$ 29,9 milhões de compradas. Esse tipo de alta costuma durar pouco quando não vem acompanhado de dinheiro novo, e foi o que se viu na sexta.",
+    "O pano de fundo segue pesado. A inflação americana está em 3,7% ao ano, os bancos centrais seguem apertando (o europeu subiu os juros para 2,75% na quinta e o do Japão, para 1,5%, valendo a partir de 21/12) e juro mais alto deixa menos atraente um ativo que não paga renda, como o bitcoin. Nos últimos 30 dias, 1,4 milhão de BTC foram mandados para corretoras com prejuízo, sinal de gente jogando a toalha.",
+    "O termômetro do medo e da ganância marca 8 de 100, medo extremo. Leituras assim costumam aparecer perto de fundos, mas não dizem qual é o dia do fundo: o bitcoin segue cerca de 65% abaixo do recorde de outubro de 2025."
+   ]
+  },
+  {
+   "titulo": "ETFs: seis pregões seguidos de saída",
+   "texto": [
+    "Os fundos de bitcoin à vista nos EUA tiveram na quinta a sexta sessão seguida de resgates: US$ 89,4 milhões no dia (a maior saída foi do GBTC, da Grayscale) e cerca de US$ 1,15 bilhão na sequência. Em dezembro, as saídas já passam de US$ 1,7 bilhão, depois de US$ 6,2 bilhões em novembro.",
+    "É esse fluxo que explica por que a alta de quinta não segurou: enquanto o dinheiro grande estiver saindo dos fundos, cada subida tende a encontrar vendedor. Uma sequência de dias de entrada seria o primeiro sinal de que o humor mudou."
+   ]
+  }
+ ],
+ "fora_btc": {
+  "titulo": "Fora do bitcoin: ether retoma o 2º lugar",
+  "texto": "O ether subiu 12% em 24 horas na quinta, passou a valer cerca de US$ 179 bilhões e voltou a valer mais que o USDT, retomando o posto de segunda maior cripto. Os ETFs de ether receberam US$ 49,2 milhões no dia, na contramão dos de bitcoin. Ajudou também uma nota da SEC, de 16/12, dizendo que emprestar criptos que não são valores mobiliários em certos pools abertos não exige registro: não é regra definitiva, mas tira um peso do ecossistema do ether."
+ },
+ "observar": [
+  "US$ 42,5 mil: mínima desta semana (16/12). Perder esse ponto reabre a pressão vendedora.",
+  "US$ 46,4 mil: máxima de quinta (17/12). Voltar acima dele mostraria que a alta não foi só aperto de vendidos.",
+  "Fluxo dos ETFs: dias seguidos de entrada seriam o primeiro sinal de virada.",
+  "Juros: o Banco do Japão a 1,5% a partir de 21/12 e os próximos dados de inflação dos EUA."
+ ],
+ "fontes": "Farside Investors e SoSoValue (fluxo dos ETFs), CoinGlass (liquidações), TokenPost, CoinCodex, FinScans, CryptoTimes, Coinpaper, CoinMarketCap e Eurasia Business News, todas de 17 e 18/12/2026. Texto do Araque."
+}
