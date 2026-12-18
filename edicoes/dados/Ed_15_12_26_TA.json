@@ -1,0 +1,137 @@
+{
+ "versao": 1,
+ "codigo": "Ed_15_12_26_TA",
+ "manchete": "Bolsa trava nos 163 mil, dólar volta a rondar R$ 5,80 e ata do Copom não traz o alívio que o mercado queria",
+ "linha_fina": "O Ibovespa fechou a segunda-feira (14) em 163.550 pontos, queda de 0,98%, a terceira seguida e o menor fechamento desde janeiro.",
+ "bom_dia": "",
+ "nota_editor": "os números do pregão de ontem (14/12) são de fechamento. Os de hoje (15/12) são leituras intradiárias entre 9h e 14h (horário de Brasília) e podem ter mudado até o fim do dia.",
+ "ligado": [],
+ "ligado_curto": [],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "163.550",
+   "var": "▼ 0,98% (fech. 14/12)",
+   "cls": "dn",
+   "obs": "14h hoje: 163.483 (−0,04%)"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,773",
+   "var": "▲ 0,40% (fech. 14/12)",
+   "cls": "dn",
+   "obs": "14h hoje: R$ 5,790 (+0,33%)"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,62%",
+   "var": "▲ 0,065 p.p.",
+   "cls": "dn",
+   "obs": "9h13 de hoje (DI1F28)"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "novembro (IBGE)"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Próx. FOMC: 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "6.991",
+   "var": "▲ 0,10%",
+   "cls": "up",
+   "obs": "leitura das 12h03"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "23.428",
+   "var": "▲ 0,51%",
+   "cls": "up",
+   "obs": "leitura das 12h03"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "48.329",
+   "var": "▼ 0,35%",
+   "cls": "dn",
+   "obs": "leitura das 12h03"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "4,88%",
+   "var": "juro americano",
+   "cls": "fl",
+   "obs": "leitura das 12h03"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "≈ US$ 83",
+   "var": "▼ 0,7% a 1,3%",
+   "cls": "dn",
+   "obs": "WTI ≈ US$ 77 (manhã)"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 45.074",
+   "var": "▼ 1,36%",
+   "cls": "dn",
+   "obs": "leitura das 12h03"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Ibovespa",
+   "vies": [
+    "Viés: neutro"
+   ],
+   "titulo": "Orçamento de 2027 e pacote fiscal, quinta 17/12",
+   "texto": "Ibovespa Viés: neutro Orçamento de 2027 e pacote fiscal, quinta 17/12 Gatilho: votação do Orçamento de 2027 no Congresso em 17/12, antes do recesso (a partir de 23/12). Dados: a PEC fiscal passou na Câmara em 11/12 por 362 a 121, mas a economia estimada para 2027 caiu de R$ 100 bi para R$ 92 bi. O Ibovespa fechou em 165.174 pontos em 11/12 (−0,24%), depois de cair 1,51% em 10/12. Viés do Araque (opinião): neutro. A aprovação é o cenário mais provável e boa parte dela já está no preço, então o ganho de um call seria pequeno e o prêmio já vem caro. O put só ganha força se a votação travar ou for adiada. Muda de ideia se: aprovar sem desidratar e o dólar ceder; aí um call curto faz sentido. Tirada do Araque: no Congresso aprovar é fácil; difícil é sobrar alguma coisa do que foi aprovado."
+  },
+  {
+   "tema": "Inflação",
+   "vies": [
+    "Viés: put leve",
+    "IPCA-15 · PCE"
+   ],
+   "titulo": "IPCA-15 de dezembro, quarta 23/12, às 9h",
+   "texto": "Inflação Viés: put leve IPCA-15 · PCE IPCA-15 de dezembro, quarta 23/12, às 9h Gatilho: o IPCA-15 sai às 9h, uma hora antes da abertura da B3, e o PCE dos EUA às 10h30. Anterior no Brasil: 0,22% no mês (esperado: 0,36%) e 4,64% em 12 meses. Consenso de dezembro não localizado: confira nas Projeções Broadcast na véspera. Petróleo ajuda: Brent a US$ 84,77 em 11/12, −7,5% na semana e mínima desde agosto (perto de US$ 110 no fim de outubro); o repasse para a bomba demora. Dólar não ajuda: de R$ 5,58 (1/12) a R$ 5,74 (11/12), com pico de R$ 5,78 em 10/12; câmbio mais caro pressiona bens industriais. Energia neutra: bandeira verde em dezembro, mas a energia subiu 0,49% no IPCA de novembro por reajustes regionais. Comida pesa: IPCA de novembro 0,36% e 4,82% em 12 meses (teto: 4,5%); alimentos +1,70%, tomate +43,36% (+172% no ano). Focus de 14/12: IPCA de 2026 em 5,2%, 4ª alta seguida. Viés do Araque (opinião): put leve, convicção baixa a média. Petróleo e dólar puxam em direções opostas, e neste dado a comida pesa mais que o combustível: o cenário mais provável é um IPCA-15 ainda pressionado, sem o alívio que o petróleo sugere. Risco do contrário: o tomate está esticado e pode devolver parte da alta; dado abaixo do consenso derruba o DI e favorece o call em bancos, construtoras e varejo. Posição: o dado sai antes da abertura e o Ibovespa já abre com gap; quem quer estar dentro monta até o fechamento de 22/12 (put no Ibovespa ou em setores sensíveis a juros). Tirada do Araque: Brent caindo, dólar subindo e tomate a +172% no ano. O analista fala em cenário, o bolso já sabe o resultado. Vai na minha que depois não chora."
+  },
+  {
+   "tema": "BBAS3",
+   "vies": [
+    "Viés: fora do call"
+   ],
+   "titulo": "Troca no comando do Banco do Brasil, sem data",
+   "texto": "BBAS3 Viés: fora do call Troca no comando do Banco do Brasil, sem data Gatilho: oficialização de Rossano Maranhão no lugar de Tarciana Medeiros, noticiada em 8/12 (Lauro Jardim, Estadão); data a confirmar. Dados: em 8/12 a ação fechou em alta de 7,45%, a R$ 16,16, na máxima do dia e como melhor do Ibovespa. Em 9/12 devolveu 1,98%. Em 10/12 o banco disse à CVM que não recebeu comunicação da Presidência. Viés do Araque (opinião): fora do call. O boato já pagou 7,45% e o dia seguinte já devolveu parte: o histórico recente sugere realização quando o fato vier, sem garantia disso. Entrar em call agora é comprar caro. Muda de ideia se: o papel devolver boa parte da alta sem o anúncio, aí o call volta a ter preço. Risco: sem data, o anúncio pode sair de surpresa; desmentido também mexe na ação. Tirada do Araque: quem comprou no boato já espera o fato como quem espera o ônibus: todo mundo sabe que vem, ninguém sabe se vem lotado."
+  },
+  {
+   "tema": "PETR4 · PRIO3",
+   "vies": [
+    "Viés: put em PRIO3",
+    "Call se escalar"
+   ],
+   "titulo": "Brent e o fim da guerra com o Irã",
+   "texto": "PETR4 · PRIO3 Viés: put em PRIO3 Call se escalar Brent e o fim da guerra com o Irã Gatilho: manchetes de paz e de Ormuz. Em 11/12 o Brent caiu 6%, a US$ 84,77, com novo primeiro-ministro em Israel e esperança de fim do conflito com o Irã. Dados: −7,5% na semana, mínima desde agosto; PETR4 a R$ 39,79 (−3,94%). Um centro chinês informou queda no consumo de petróleo da China em 2026, a Opep+ mantém as cotas até 2027 e os estoques dos EUA subiram 2,4 milhões de barris até 4/12. Viés do Araque (opinião): put em PRIO3, que tende a reagir mais ao Brent que a PETR4, enquanto a oferta folgada e a demanda fraca dominarem. Risco: manchete de ataque no Golfo vira o jogo em minutos, inclusive de madrugada, e a abertura vem com gap de alta. Muda de ideia se: houver ataque a petroleiros ou refinarias; aí o call passa a ser a leitura. Tirada do Araque: o Brent tem humor de gato de apartamento: dorme tranquilo e te ataca de madrugada."
+  }
+ ],
+ "palpite": "Palpite do dia opinião Lateral nervoso, com viés de baixa. Ibovespa faixa provável de 162.500 a 165.000 pontos Dólar R$ 5,76 a R$ 5,82 Gatilho de queda perder 163.294 abre caminho para 160 mil Gatilho de alívio voltar acima de 164.871, topo da faixa que virou resistência Os níveis técnicos vêm da leitura do Investing.com de hoje. A faixa de dólar é estimativa do jornal. Palpite não é recomendação.",
+ "cripto": {
+  "titulo": "Bitcoin perde os US$ 45 mil",
+  "texto": "O Bitcoin caiu abaixo de US$ 45 mil na madrugada e voltou a operar em torno desse nível. Nos dez primeiros dias de dezembro, cerca de US$ 9,97 bilhões em posições compradas foram liquidadas, segundo o Mercado Bitcoin, com o mercado pressionado pela perspectiva de política monetária mais dura nos EUA. Spacemoney, Broadcast"
+ }
+}

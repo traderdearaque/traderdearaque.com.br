@@ -1,0 +1,143 @@
+{
+ "versao": 1,
+ "codigo": "Ed_17_12_26_TA",
+ "manchete": "Bolsa sai do buraco com bancos; hoje BC, BCE e Congresso decidem tudo no mesmo dia",
+ "linha_fina": "O Ibovespa fechou a quarta-feira (16) em alta de 0,70%, aos 163.610 pontos, e interrompeu quatro quedas seguidas, puxado por Banco do Brasil e Bradesco.",
+ "bom_dia": "",
+ "nota_editor": "números de fechamento de 16/12; Ásia, futuros, petróleo, ouro e cripto lidos na madrugada de hoje, entre 3h e 5h30 (horário de Brasília). O pregão de hoje ainda não começou.",
+ "ligado": [
+  "<b>Raízen troca todo o comando:</b> Lorival Luz assumiu a presidência no lugar de Nelson Gomes e o novo conselho (quatro nomes dos credores, três da Shell) tomou posse, etapa da recuperação extrajudicial de R$ 65,1 bilhões. Observar a reação do papel na abertura.",
+  "<b>Hang Seng no menor fechamento em mais de um ano:</b> 21.956,81 pontos em 16/12 (−0,77%), e voltou a cair hoje, na contramão de Japão e Coreia. O que observar: a mínima de 21.714 tocada ontem."
+ ],
+ "ligado_curto": [
+  "Raízen troca todo o comando",
+  "Hang Seng no menor fechamento em mais de um ano"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "163.610",
+   "var": "▲ 0,70% (fech. 16/12)",
+   "cls": "up",
+   "obs": "Dezembro: −8,26%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,776",
+   "var": "▲ 0,08% (fech. 16/12)",
+   "cls": "dn",
+   "obs": "Dezembro: +3,76%"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,605%",
+   "var": "● estável (fech. 16/12)",
+   "cls": "fl",
+   "obs": "jan/31: 13,860% (−0,04)"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "novembro (IBGE)"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Próx. FOMC: 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "6.974",
+   "var": "▲ 1,17% (fech. 16/12)",
+   "cls": "up",
+   "obs": "futuro madrugada: +0,75%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "23.449",
+   "var": "▲ 1,48% (fech. 16/12)",
+   "cls": "up",
+   "obs": "futuro madrugada: +1,19%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "47.916",
+   "var": "▲ 0,43% (fech. 16/12)",
+   "cls": "up",
+   "obs": "futuro madrugada: +0,38%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "4,907%",
+   "var": "▲ 0,068 p.p. (16/12)",
+   "cls": "dn",
+   "obs": "30 anos: 5,30%"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 86,18",
+   "var": "▲ 3,62% (fech. 16/12)",
+   "cls": "up",
+   "obs": "3h de hoje: US$ 88,13"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 45.048",
+   "var": "▲ 2,42% (24h)",
+   "cls": "up",
+   "obs": "leitura 4h03 de hoje"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Ibovespa",
+   "vies": [
+    "Viés: neutro"
+   ],
+   "titulo": "RPM às 8h e Orçamento hoje, quinta 17/12",
+   "texto": "Ibovespa Viés: neutro RPM às 8h e Orçamento hoje, quinta 17/12 Gatilho: RPM às 8h, antes da abertura (10h); CMO às 10h e sessão do Congresso às 12h, em pleno pregão. Dados: a CMO cancelou as reuniões de 15 e 16/12; o governo pediu corte de R$ 10,3 bi e elevou para R$ 17,8 bi a economia com fraudes; meta de superávit de R$ 73,22 bi; DI jan/31 caiu de 13,900% para 13,860% em 16/12. Como ficou: Ibovespa +0,70% ontem, primeira alta em cinco pregões. Viés do Araque (opinião): neutro, convicção média. Aprovar ainda é o cenário mais provável, e o adiamento já foi precificado em parte. Risco do contrário: novo adiamento ou gasto de última hora puxa o DI e favorece o put. Muda de ideia se: aprovar sem gordura e o índice passar de 164.871. Posição: fora. Conferência: neutro não pontua. Tirada do Araque Votar o Orçamento ao meio-dia da última quinta antes do recesso é fazer a mala com o táxi buzinando: sempre fica alguma coisa para trás, geralmente o bom senso."
+  },
+  {
+   "tema": "PETR4 · PRIO3",
+   "vies": [
+    "Viés hoje: neutro",
+    "Put registrado em 15/12"
+   ],
+   "titulo": "Brent volta a subir com estoques e Ormuz",
+   "texto": "PETR4 · PRIO3 Viés hoje: neutro Put registrado em 15/12 Brent volta a subir com estoques e Ormuz Como ficou: PRIO3 +0,31% (R$ 54,50) e PETR4 −0,33% (R$ 38,91). Gatilho: manchetes de Ormuz a qualquer hora e vencimento de opções sobre ações amanhã (18/12). Dados: Brent +3,62% a US$ 86,18 e US$ 88,13 às 3h; estoques dos EUA −2,1 milhões de barris contra +860 mil esperados; Irã diz que quatro petroleiros pegaram fogo (sem confirmação); PETR4 com data-com de R$ 1,1873 em 21/12. Viés do Araque (opinião): neutro, convicção baixa. O put em PRIO3 dependia de oferta folgada, e o dado de estoque e os ataques mudaram o quadro: mudo de ideia junto com os dados. Risco do contrário: se Ormuz esfriar, a sobra de oferta volta a mandar e o put teria acertado. Posição: fora. Conferência: o put de 15/12 segue no Placar, sem desculpa: acerta se PRIO3 fechar 18/12 abaixo de R$ 54,33. Tirada do Araque Mudar de opinião quando o dado muda não é fraqueza, é gestão de risco. Teimosia em opção também tem nome: prêmio virando pó na sexta."
+  },
+  {
+   "tema": "Inflação",
+   "vies": [
+    "Viés: put leve",
+    "IPCA-15 · PCE"
+   ],
+   "titulo": "IPCA-15 de dezembro, quarta 23/12, às 9h",
+   "texto": "Inflação Viés: put leve IPCA-15 · PCE IPCA-15 de dezembro, quarta 23/12, às 9h Gatilho: IPCA-15 às 9h, uma hora antes da abertura; PCE dos EUA às 10h30. Anterior: 0,22% no mês e 4,64% em 12 meses. Petróleo e câmbio: o Brent voltou a subir (US$ 86,18 em 16/12, +3,62%) e o dólar está em R$ 5,776, com +3,76% em dezembro: os dois agora pesam contra. Energia e comida: bandeira verde em dezembro; alimentos +1,70% e tomate +43,36% no IPCA de novembro. Serviços e projeções: serviços a 0,37% em novembro; Focus de 5,20% no ano; Anbima vê IPCA de dezembro em 0,78%; o RPM de hoje traz as contas do BC. Viés do Araque (opinião): put leve, convicção baixa a média: com petróleo e dólar agora do mesmo lado, o cenário mais provável é um IPCA-15 ainda pressionado. Risco do contrário: alimentos devolvem a alta e o DI despenca, bom para call em bancos, construtoras e varejo. Muda de ideia se: o dólar voltar abaixo de R$ 5,70. Posição: montada até o fechamento de 22/12. Conferência: acerta se o Ibovespa fechar 23/12 abaixo do fechamento de 22/12. Tirada do Araque Contava com o petróleo para segurar a inflação e ele virou a casaca no intervalo. Parceiro de aposta assim, só torcedor que troca de camisa quando o time toma o primeiro gol."
+  },
+  {
+   "tema": "BBAS3",
+   "vies": [
+    "Viés: call leve"
+   ],
+   "titulo": "Troca no comando ainda sem data; régua vence 23/12",
+   "texto": "BBAS3 Viés: call leve Troca no comando ainda sem data; régua vence 23/12 Como ficou: +2,55%, a R$ 15,31, acima da referência de R$ 14,93. Gatilho: oficialização de Rossano Maranhão no lugar de Tarciana Medeiros, noticiada em 8/12 e ainda não confirmada pela União. Dados: a S&P reafirmou a nota BB do banco, mas rebaixou a avaliação individual de bbb para bb+ (14/12); a CSLL dos bancos sobe de 20% para 25% em 2027; no 3º trimestre o ROE foi de 2,8%. Viés do Araque (opinião): call leve, convicção baixa. A ação voltou a subir sem notícia, junto com o setor; o fundamento continua fraco, então o call é de preço, não de balanço. Risco do contrário: realização depois de +2,55% e anúncio da troca, que no histórico recente virou venda. Muda de ideia se: a ação cair com o índice subindo. Posição: tamanho pequeno. Conferência: acerta se BBAS3 fechar 23/12 acima de R$ 14,93. Tirada do Araque O BB subiu 2,55% sem anúncio, sem troca de presidente e com imposto maior no horizonte. Estatal na bolsa é assim: ninguém entende, todo mundo opina e o gráfico ri por último."
+  }
+ ],
+ "palpite": "Palpite do dia opinião Alta leve, convicção baixa. Ibovespa faixa provável de 162.300 a 165.000 pontos Dólar R$ 5,73 a R$ 5,80 Gatilho de alta passar 164.439 (máxima de ontem) abre 164.871 Gatilho de queda perder 162.382 (mínima de ontem) põe 160 mil na mira Régua de conferência: a faixa acerta se o Ibovespa fechar 17/12 entre 162.300 e 165.000 pontos; o viés de alta acerta se fechar acima de 163.610,00 (fechamento de 16/12). Resultado no Placar de amanhã. Conferência do Araque (16/12): faixa de 161.500 a 164.500: acertou , fechou em 163.610. Viés de alta: acertou (+0,70%). Acertei as duas, ma",
+ "cripto": {
+  "titulo": "Ouro cai, Bitcoin toca US$ 42,5 mil e devolve",
+  "texto": "Com o dólar no maior nível em 21 meses, o ouro perdeu 2,66% e voltou para perto da mínima de duas semanas. O Bitcoin chegou a US$ 42.501 na quarta, recuperou-se na madrugada e acumula queda de 28% em dezembro. Investrade, SpaceMoney"
+ }
+}

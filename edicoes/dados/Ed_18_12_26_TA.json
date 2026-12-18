@@ -1,0 +1,167 @@
+{
+ "versao": 1,
+ "codigo": "Ed_18_12_26_TA",
+ "manchete": "Nvidia e petróleo levam o Ibovespa a 165 mil e o dólar abaixo de R$ 5,70; hoje vencem as opções",
+ "linha_fina": "O Ibovespa fechou a quinta-feira (17) em alta de 0,87%, aos 165.026 pontos, a segunda alta seguida, com Petrobras (+3,03%) pegando carona no petróleo e construtoras disparando depois do Conselho do FGTS.",
+ "bom_dia": "Sexta de vencimento: o jornal chegou às 6h, as opções somem às 17h. Escolha bem em quem confiar.",
+ "nota_editor": "números de fechamento de 17/12; Ásia, futuros, petróleo e ouro lidos na madrugada de hoje, Bitcoin às 4h05 (horário de Brasília). O pregão de hoje ainda não começou.",
+ "ligado": [
+  "<b>Ormuz no pior dia da guerra para os navios:</b> o Irã atingiu ao menos oito petroleiros em 24 horas, o maior número desde fevereiro, segundo fontes de segurança marítima ouvidas pela Reuters. O Brent subiu 4,04%, a US$ 89,66. O que observar: a máxima de US$ 90,18 de 10/12.",
+  "<b>S&amp;P 500 +3,19% e dólar −1,72%:</b> segundo melhor dia do ano em Nova York e real forte aqui, a R$ 5,677. O que observar: os futuros americanos caem na madrugada e a Micron recua no after-market."
+ ],
+ "ligado_curto": [
+  "Ormuz no pior dia da guerra para os navios",
+  "S&P 500 +3,19% e dólar −1,72%"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "165.026",
+   "var": "▲ 0,87% (fech. 17/12)",
+   "cls": "up",
+   "obs": "Dezembro: −7,47%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,677",
+   "var": "▼ 1,72% (fech. 17/12)",
+   "cls": "up",
+   "obs": "Dezembro: +1,98%"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,560%",
+   "var": "▼ 0,045 p.p. (17/12)",
+   "cls": "up",
+   "obs": "jan/33: 13,950%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "novembro (IBGE)"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Próx. FOMC: 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.197",
+   "var": "▲ 3,19% (fech. 17/12)",
+   "cls": "up",
+   "obs": "futuro madrugada: −0,45%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "24.420",
+   "var": "▲ 4,14% (fech. 17/12)",
+   "cls": "up",
+   "obs": "futuro madrugada: −0,69%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "48.974",
+   "var": "▲ 2,21% (fech. 17/12)",
+   "cls": "up",
+   "obs": "futuro madrugada: −0,26%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "4,971%",
+   "var": "▲ 0,064 p.p. (17/12)",
+   "cls": "dn",
+   "obs": "30 anos: 5,36%"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 89,66",
+   "var": "▲ 4,04% (fech. 17/12)",
+   "cls": "up",
+   "obs": "madrugada: US$ 89,38"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 44.823",
+   "var": "▼ 0,50% (24h)",
+   "cls": "dn",
+   "obs": "leitura 4h05 de hoje"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Ibovespa",
+   "vies": [
+    "Viés: neutro"
+   ],
+   "titulo": "Vencimento de opções hoje, sexta 18/12",
+   "texto": "Ibovespa Viés: neutro Vencimento de opções hoje, sexta 18/12 Como ficou: o RPM cortou o PIB de 2027 para 0,7% e o Orçamento foi aprovado; o índice subiu 0,87% e o DI de 2028 caiu a 13,560%. Gatilho: vencimento de opções sobre ações, com exercício no fim do pregão. Dados: índice entre 163.644 e 165.829 ontem; futuros de NY de −0,26% a −0,69% na madrugada; Micron caindo no after-market. Viés do Araque (opinião): neutro, convicção média. Vencimento costuma prender o preço perto dos strikes mais negociados, e o exterior aponta para um lado e o petróleo para o outro. Risco do contrário: realização forte em tecnologia lá fora. Muda de ideia se: o índice perder 163.644 antes do meio-dia. Posição: fora. Conferência: neutro não pontua. Tirada do Araque Dia de vencimento é baile de formatura: todo mundo arrumado, ninguém sabe dançar e às 17h metade sai chorando no estacionamento."
+  },
+  {
+   "tema": "PETR4 · PRIO3",
+   "vies": [
+    "Viés PETR4: alta leve",
+    "Viés de baixa em PRIO3 registrado em 15/12"
+   ],
+   "titulo": "Ormuz e data-com da Petrobras na segunda, 21/12",
+   "texto": "PETR4 · PRIO3 Viés PETR4: alta leve Viés de baixa em PRIO3 registrado em 15/12 Ormuz e data-com da Petrobras na segunda, 21/12 Como ficou: PETR4 +3,03% (R$ 40,09) e PRIO3 +3,03% (R$ 56,15). Gatilho: manchetes de Ormuz a qualquer hora; data-com de R$ 1,1873 por ação da Petrobras na segunda (21/12). Dados: Brent +4,04% a US$ 89,66 e US$ 89,38 na madrugada; oito petroleiros atingidos em 24 horas (Reuters); bloqueio americano às exportações do Irã segue; a máxima recente do Brent é US$ 90,18 (10/12). Viés do Araque (opinião): alta leve em PETR4, convicção baixa: o prêmio de risco de Ormuz voltou e a data-com costuma atrair compradores até o último dia com direito. Risco do contrário: sinal de acordo EUA–Irã derruba o Brent, e o preço já subiu 3,03% ontem. Muda de ideia se: o Brent voltar abaixo de US$ 86. Posição: fora. Conferência: acerta se PETR4 fechar 21/12 acima de R$ 40,09. O viés de baixa de PRIO3 (15/12) é conferido hoje: precisa fechar abaixo de R$ 54,33, uma queda de 3,24%. Tirada do Araque Apostei na queda da PRIO e o Irã resolveu explodir oito petroleiros. Já avisei que vai dar merda isso: escrever régua de petróleo em ano de guerra é marcar churrasco em dia de previsão de temporal."
+  },
+  {
+   "tema": "Inflação",
+   "vies": [
+    "Viés hoje: neutro",
+    "Viés de baixa registrado em 15/12"
+   ],
+   "titulo": "IPCA-15 de dezembro, quarta 23/12, às 9h",
+   "texto": "Inflação Viés hoje: neutro Viés de baixa registrado em 15/12 IPCA-15 de dezembro, quarta 23/12, às 9h Gatilho: IPCA-15 às 9h, uma hora antes da abertura; PCE dos EUA no mesmo dia. Anterior: 0,22% no mês e 4,64% em 12 meses. Petróleo e câmbio, agora em lados opostos: Brent a US$ 89,66 (+7,8% em dois dias) contra o dólar a R$ 5,677 (−1,72% ontem; +1,98% em dezembro). Energia e comida: bandeira verde em dezembro; alimentos +1,70% e tomate +43,36% no IPCA de novembro. Serviços e projeções: serviços a 0,37% em novembro; Focus de 5,20% no ano; Anbima vê dezembro em 0,78%; BC projeta 5,1% em 2027. Viés do Araque (opinião): neutro hoje, convicção baixa: o dólar ajuda e o petróleo atrapalha, e os dois se anulam. Risco do contrário: alimentos devolvem a alta e o DI despenca, bom para bancos, construtoras e varejo. Muda de ideia se: o dólar passar de R$ 5,80 ou o Brent de US$ 95. Posição: fora. Conferência: o viés de baixa registrado em 15/12 segue no Placar: acerta se o Ibovespa fechar 23/12 abaixo do fechamento de 22/12. Tirada do Araque O dólar caiu e o petróleo subiu no mesmo dia, como casal que divide a conta: no fim, o IPCA paga a gorjeta e você paga o resto."
+  },
+  {
+   "tema": "BBAS3",
+   "vies": [
+    "Viés: alta leve"
+   ],
+   "titulo": "Régua vence quarta, 23/12; troca no comando ainda sem data",
+   "texto": "BBAS3 Viés: alta leve Régua vence quarta, 23/12; troca no comando ainda sem data Como ficou: −0,91%, a R$ 15,17, na mínima do dia, com os outros bancos subindo; ainda acima da referência de R$ 14,93. Gatilho: oficialização de Rossano Maranhão no lugar de Tarciana Medeiros, noticiada em 8/12 e ainda não confirmada pela União. Dados: a S&P rebaixou a avaliação individual do banco de bbb para bb+ (14/12); a CSLL dos bancos sobe de 20% para 25% em 2027; no 3º trimestre o ROE foi de 2,8%. Viés do Araque (opinião): alta leve, convicção baixa. A folga sobre a régua é de 1,6%, e o DI em queda ajuda os bancos. Risco do contrário: cair num dia de alta do setor é sinal de cansaço. Muda de ideia se: fechar abaixo de R$ 14,93 antes de quarta. Posição: pequena. Conferência: acerta se BBAS3 fechar 23/12 acima de R$ 14,93. Tirada do Araque Todos os bancos subindo e o BB caindo 0,91% na mínima. Parece aquele convidado que chega na festa, olha o buffet e vai embora com fome."
+  }
+ ],
+ "palpite": "Palpite do dia opinião Baixa leve, convicção baixa. Ibovespa faixa provável de 163.300 a 166.300 pontos Dólar R$ 5,63 a R$ 5,73 Gatilho de alta passar 165.829 (máxima de ontem) Gatilho de queda perder 163.644 (mínima de ontem) põe 162.382 na mira Régua de conferência: a faixa acerta se o Ibovespa fechar 18/12 entre 163.300 e 166.300 pontos; o viés de baixa acerta se fechar abaixo de 165.026,19 (fechamento de 17/12). Resultado no Placar de domingo. Conferência do Araque (17/12): faixa de 162.300 a 165.000: errou , fechou em 165.026,19, 26 pontos acima do teto. Viés de alta: acertou (+0,87%). Me",
+ "cripto": {
+  "titulo": "Bitcoin: sexto dia de saída nos ETFs",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (4h05 de hoje)",
+    "US$ 44.823 · R$ 254.460"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "−0,50% · −4,61% · −28,83%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.080 · −64,45%"
+   ],
+   [
+    "ETFs à vista nos EUA (17/12)",
+    "saída de US$ 89,4 mi"
+   ]
+  ],
+  "texto": "Nem o rali da Nvidia segurou o BTC: depois de US$ 46.444 na quinta, voltou a US$ 44.823 às 4h05. Os ETFs tiveram a sexta sessão seguida de saídas, lideradas por GBTC (US$ 62,1 milhões), IBIT e FBTC. O índice de medo e ganância está em 8 de 100. TokenPost, Cryptoticker, Farside, CoinLore, Coinbase",
+  "leitura": "Leitura gráfica: suportes em US$ 44.257, 43.093 e 42.501 (mínima de 16/12); resistências em 45.578 (média de 7 dias), 46.444 e 49.212 (média de 20 dias). Tendência de curto prazo: baixa, com IFR em 30.",
+  "vies": "Viés do Araque (opinião): baixa leve, convicção baixa. Preço abaixo das médias, saída de ETF e dólar global perto da máxima em 21 meses. Risco do contrário: medo extremo costuma preceder repiques. Conferência: acerta se o BTC estiver abaixo de US$ 44.823 na leitura de segunda, 21/12, às 5h."
+ }
+}

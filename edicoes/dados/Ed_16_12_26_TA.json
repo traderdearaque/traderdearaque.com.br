@@ -1,0 +1,143 @@
+{
+ "versao": 1,
+ "codigo": "Ed_16_12_26_TA",
+ "manchete": "Bolsa vai ao menor nível desde janeiro e encara hoje vencimento, Orçamento e varejo americano; Irã sobe o tom em Ormuz",
+ "linha_fina": "O Ibovespa fechou a terça-feira (15) em queda de 0,66%, aos 162.465,66 pontos, pressionado por Petrobras e Itaú.",
+ "bom_dia": "",
+ "nota_editor": "números de fechamento de 15/12; Ásia, futuros, petróleo e cripto lidos na madrugada e no começo da manhã de hoje, até 5h45 (horário de Brasília).",
+ "ligado": [
+  "<b>Ibovespa no menor fechamento desde 13 de janeiro:</b> 162.466 pontos, 4ª queda seguida e 10ª em 11 pregões de dezembro. Fechou na mínima do dia.",
+  "<b>Brent na mínima de quatro meses (US$ 83,17)</b> mesmo com o Irã dizendo ter dado ordem de atacar navios de guerra dos EUA que cheguem perto. O mercado vê sobra de petróleo; uma faísca em Ormuz muda tudo."
+ ],
+ "ligado_curto": [
+  "Ibovespa no menor fechamento desde 13 de janeiro",
+  "Brent na mínima de quatro meses (US$ 83,17)"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "162.466",
+   "var": "▼ 0,66% (fech. 15/12)",
+   "cls": "dn",
+   "obs": "Dezembro: −8,91%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,771",
+   "var": "● −0,03% (fech. 15/12)",
+   "cls": "fl",
+   "obs": "Dezembro: +3,67%"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,605%",
+   "var": "● estável (fech. 15/12)",
+   "cls": "fl",
+   "obs": "jan/31: 13,900%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "novembro (IBGE)"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Próx. FOMC: 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "6.893",
+   "var": "▼ 1,30% (fech. 15/12)",
+   "cls": "dn",
+   "obs": "futuro 5h30: +0,6%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "23.106",
+   "var": "▼ 0,87% (fech. 15/12)",
+   "cls": "dn",
+   "obs": "futuro 5h30: +1,0%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "47.714",
+   "var": "▼ 1,62% (fech. 15/12)",
+   "cls": "dn",
+   "obs": "No ano: −0,73%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "4,84%",
+   "var": "▼ 0,02 p.p. (15/12)",
+   "cls": "fl",
+   "obs": "juro americano"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 83,17",
+   "var": "▼ 1,9% (fech. 15/12)",
+   "cls": "dn",
+   "obs": "1h15 de hoje: US$ 84,01"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 44.456",
+   "var": "▲ 0,49%",
+   "cls": "up",
+   "obs": "leitura 5h03 de hoje"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Ibovespa",
+   "vies": [
+    "Viés: neutro"
+   ],
+   "titulo": "Orçamento de 2027: comissão hoje, plenário quinta 17/12",
+   "texto": "Ibovespa Viés: neutro Orçamento de 2027: comissão hoje, plenário quinta 17/12 Gatilho: voto do relatório final na CMO hoje, em horário de pregão, e no plenário do Congresso amanhã. Dados: meta de superávit de R$ 73,22 bi; EC 143 promulgada em 11/12; Ibovespa −8,91% em dezembro; DI jan/31 de 13,940% para 13,900% em 15/12. Viés do Araque (opinião): neutro, convicção média. Aprovar é o cenário mais provável e boa parte já está no preço. Risco do contrário: adiamento ou gasto extra de última hora puxa o DI e favorece o put. Muda de ideia se: passar sem gordura e o índice voltar acima de 164.871. Posição: fora. Conferência: neutro não pontua. Tirada do Araque No Orçamento, fazer nada também é investimento: quem fica de fora não precisa entender emenda."
+  },
+  {
+   "tema": "PETR4 · PRIO3",
+   "vies": [
+    "Viés: put em PRIO3",
+    "Call se escalar"
+   ],
+   "titulo": "Brent na mínima e Irã subindo o tom",
+   "texto": "PETR4 · PRIO3 Viés: put em PRIO3 Call se escalar Brent na mínima e Irã subindo o tom Como ficou: PRIO3 caiu 2,46% (R$ 54,33) e PETR4 1,29% (R$ 39,04). Gatilho: estoques dos EUA hoje às 12h30 e qualquer manchete de Ormuz, a qualquer hora. Dados: Brent a US$ 83,17 (15/12) e US$ 84,01 na madrugada; prévia do setor com queda de 1,43 milhão de barris; PETR4 com data-com de R$ 1,1873 em 21/12. Viés do Araque (opinião): put em PRIO3, convicção agora baixa: a sobra de oferta ainda manda, mas a ordem iraniana aumentou o risco de gap. Risco do contrário: ataque confirmado a navio dos EUA dispara o petróleo. Muda de ideia se: isso acontecer; aí a leitura vira call. Posição: tamanho pequeno. Conferência: acerta se PRIO3 fechar 18/12 abaixo de R$ 54,33. Tirada do Araque Put em petroleira com briga em Ormuz é dormir de sapato: dá para descansar, mas pronto para correr."
+  },
+  {
+   "tema": "Inflação",
+   "vies": [
+    "Viés: put leve",
+    "IPCA-15 · PCE"
+   ],
+   "titulo": "IPCA-15 de dezembro, quarta 23/12, às 9h",
+   "texto": "Inflação Viés: put leve IPCA-15 · PCE IPCA-15 de dezembro, quarta 23/12, às 9h Como ficou: IGP-10 +0,65% e BC projetando 5,5% no ano. Gatilho: IPCA-15 às 9h de 23/12, antes da abertura; PCE às 10h30. Anterior: 0,22% no mês e 4,64% em 12 meses. Petróleo e câmbio: Brent a US$ 83,17 (15/12) ajuda; dólar a R$ 5,771, com +3,67% no mês, atrapalha. Energia e comida: bandeira verde em dezembro; alimentos +1,70% e tomate +43,36% no IPCA de novembro. Serviços e projeções: serviços a 0,37% em novembro; Focus 5,20% no ano; Anbima vê IPCA de dezembro em 0,78%. Viés do Araque (opinião): put leve, convicção baixa a média: o cenário mais provável é comida ainda pesando mais que o alívio do petróleo. Risco do contrário: alimentos devolvem e o DI despenca, bom para call em bancos, construtoras e varejo. Muda de ideia se: o dólar voltar abaixo de R$ 5,70. Posição: montada até o fechamento de 22/12. Conferência: acerta se o Ibovespa fechar 23/12 abaixo do fechamento de 22/12. Tirada do Araque O IPCA-15 chega dois dias antes do Natal: presente que ninguém pediu e que não dá para trocar na loja."
+  },
+  {
+   "tema": "BBAS3",
+   "vies": [
+    "Viés: call leve"
+   ],
+   "titulo": "A alta do boato sumiu e a troca segue sem data",
+   "texto": "BBAS3 Viés: call leve A alta do boato sumiu e a troca segue sem data Como ficou: −0,93%, a R$ 14,93. Gatilho: oficialização de Rossano Maranhão no lugar de Tarciana Medeiros, noticiada em 8/12 e ainda não confirmada pela União. Dados: em 8/12 a ação subiu 7,45%, a R$ 16,16; o fechamento de ontem já está abaixo do nível anterior ao boato (R$ 15,04). Viés do Araque (opinião): call leve, convicção baixa. Eu disse que o call voltaria a ter preço se a alta fosse devolvida sem anúncio, e foi: a expectativa saiu do preço. Risco do contrário: bolsa em baixa, banco sensível ao juro e desmentido da troca. Muda de ideia se: o anúncio sair (realizar no fato) ou a ação cair mesmo com o índice subindo. Posição: só com tamanho pequeno. Conferência: acerta se BBAS3 fechar 23/12 acima de R$ 14,93. Tirada do Araque A ação devolveu o boato inteiro com troco. Fofoca de corredor em estatal vale igual promessa de academia em janeiro."
+  }
+ ],
+ "palpite": "Palpite do dia opinião Repique curto, convicção baixa. Ibovespa faixa provável de 161.500 a 164.500 pontos Dólar R$ 5,74 a R$ 5,82 Gatilho de alta passar 164.023 devolve fôlego Gatilho de queda perder 162.466 põe 160 mil na mira Régua de conferência: a faixa acerta se o Ibovespa fechar 16/12 entre 161.500 e 164.500 pontos; o viés de alta acerta se fechar acima de 162.465,66. Conferência do Araque (15/12): faixa de 162.500 a 165.000: errou , fechou em 162.466, 34 pontos abaixo. Viés de baixa: acertou . Mea culpa: errei o piso no último minuto, porque o índice terminou na mínima. Toma lê put na ",
+ "cripto": {
+  "titulo": "Minério respira e Bitcoin segue no chão",
+  "texto": "O minério tocou na segunda a mínima em mais de quatro anos e hoje sobe com recompra de vendidos, sem sinal de demanda forte na China. O Bitcoin oscila abaixo de US$ 45 mil, depois de cair 5% em 24 horas ontem. Business Recorder, SpaceMoney"
+ }
+}
