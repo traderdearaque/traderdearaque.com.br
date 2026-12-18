@@ -1211,6 +1211,7 @@ LUPA_SVG = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
             'stroke="currentColor" stroke-width="2.4"/><line x1="15" y1="15" x2="21" y2="21" stroke="currentColor" '
             'stroke-width="2.6" stroke-linecap="round"/></svg>')
 _GERADO = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
+VERSAO = _GERADO.strftime('%Y%m%d%H%M')   # muda a cada geração: o celular não fica preso em arquivo velho guardado
 
 
 def norm(s):
@@ -1348,7 +1349,7 @@ def pagina2(ed, root, ativo, titulo, corpo, capa=False):
 <meta name="description" content="Trader de Araque — jornal diário do mercado financeiro. {esc(ed.manchete)}">
 <meta name="araque:gerado" content="{g.strftime('%Y-%m-%dT%H:%M')}-03:00">
 <link rel="icon" type="image/jpeg" href="{root}assets/favicon.jpg">
-<link rel="stylesheet" href="{root}assets/site.css">
+<link rel="stylesheet" href="{root}assets/site.css?v={VERSAO}">
 </head>
 <body>
 <div class="sheet">
@@ -1514,7 +1515,7 @@ BUSCA_JS = ('<script>(function(){function n(s){return s.normalize("NFD").replace
             'function e(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}function go(){var t=n(q.value.trim());'
             'r.innerHTML="";if(!t){inf.textContent="";return}var ps=t.split(/\\s+/).map(function(p){return new RegExp("(^|[^a-z0-9])"+esc(p))});'
             'var a=(window.BUSCA||[]).filter(function(i){return ps.every(function(p){return p.test(i.n)})});'
-            'a.forEach(function(i){i.s=(ps.every(function(p){return p.test(i.h)})?0:1)});'
+            'a.forEach(function(i){i.s=(ps.every(function(p){return p.test(i.h||\"\")})?0:1)});'
             'a.sort(function(x,y){return (PESO[x.k]-PESO[y.k])||(x.s-y.s)||(y.o-x.o)});'
             'inf.textContent=a.length?(a.length+" resultado"+(a.length>1?"s":"")):"Nada encontrado. Tente outra palavra.";'
             'a.slice(0,60).forEach(function(i){var li=document.createElement("li");'
@@ -1529,7 +1530,7 @@ def pagina_busca():
             'role="search"><label for="q">O que você procura?</label><div><input autocomplete="off" id="q" name="q" '
             'placeholder="ex.: PETR4, Copom, inflação" type="search"/><button type="submit">Buscar</button></div></form>'
             '<p aria-live="polite" class="small" id="rinfo"></p><ul class="resbusca" id="res"></ul></section>'
-            '<script src="assets/busca.js"></script>' + BUSCA_JS)
+            f'<script src="assets/busca.js?v={VERSAO}"></script>' + BUSCA_JS)
 
 
 # ---------------------------------------------------------------- cripto
