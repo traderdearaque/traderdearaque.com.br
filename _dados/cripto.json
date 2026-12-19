@@ -1,111 +1,111 @@
 {
- "gerado": "2026-12-17T22:55:00-03:00",
- "fonte_precos": "Coinpaprika, 17/12 às 22h55 (Brasília)",
- "fonte_medo": "alternative.me e CryptoTicker",
+ "gerado": "2026-12-19T06:34-03:00",
+ "fonte_precos": "Coinpaprika, 19/12 às 4h27 (Brasília)",
+ "fonte_medo": "alternative.me (série conferida em TechBullion, TokenPost e Bitcoin.com News)",
  "medo_ganancia": {
-  "valor": 8,
+  "valor": 12,
   "rotulo": "Medo extremo",
-  "data": "18/12/2026",
+  "data": "19/12/2026",
   "serie": [
-   5,
-   7,
    7,
    6,
    5,
    6,
    5,
-   8
+   8,
+   10,
+   12
   ]
  },
  "top10": [
   {
    "s": "BTC",
    "n": "Bitcoin",
-   "p": 45297.04,
-   "mc": 911575245617,
-   "d24": 1.36,
-   "d7": -3.12,
+   "p": 47090.87,
+   "mc": 947670000000,
+   "d24": 5.41,
+   "d7": -0.92,
    "stable": false
   },
   {
    "s": "ETH",
    "n": "Ethereum",
-   "p": 1450.89,
-   "mc": 177459884418,
-   "d24": 4.46,
-   "d7": 0.2,
+   "p": 1564.75,
+   "mc": 191400000000,
+   "d24": 9.44,
+   "d7": 7.06,
    "stable": false
   },
   {
    "s": "BNB",
    "n": "BNB",
-   "p": 439.28,
-   "mc": 57768336196,
-   "d24": 1.42,
-   "d7": -0.25,
+   "p": 454.49,
+   "mc": 59770000000,
+   "d24": 5.23,
+   "d7": 1.15,
    "stable": false
   },
   {
    "s": "XRP",
    "n": "XRP",
-   "p": 0.7729,
-   "mc": 49268052835,
+   "p": 0.7928,
+   "mc": 50540000000,
    "d24": 4.5,
-   "d7": -0.6,
+   "d7": 1.56,
    "stable": false
   },
   {
    "s": "SOL",
    "n": "Solana",
-   "p": 56.28,
-   "mc": 33523828809,
-   "d24": 2.11,
-   "d7": -2.84,
+   "p": 60.09,
+   "mc": 35800000000,
+   "d24": 8.41,
+   "d7": 3.8,
    "stable": false
   },
   {
    "s": "TRX",
    "n": "TRON",
-   "p": 0.2794,
-   "mc": 26565795142,
-   "d24": 0.0,
-   "d7": 4.33,
+   "p": 0.2823,
+   "mc": 26840000000,
+   "d24": 0.67,
+   "d7": 4.55,
    "stable": false
   },
   {
    "s": "HYPE",
    "n": "Hyperliquid",
-   "p": 62.94,
-   "mc": 14950953496,
-   "d24": -5.28,
-   "d7": 5.89,
+   "p": 66.17,
+   "mc": 15570000000,
+   "d24": 4.85,
+   "d7": 10.05,
    "stable": false
   },
   {
    "s": "ZEC",
    "n": "Zcash",
-   "p": 658.98,
-   "mc": 10760064212,
-   "d24": 0.4,
-   "d7": -11.11,
+   "p": 683.7,
+   "mc": 11160000000,
+   "d24": 6.41,
+   "d7": -8.15,
    "stable": false
   },
   {
    "s": "LEO",
    "n": "LEO Token",
    "p": 9.0,
-   "mc": 8275634965,
-   "d24": -1.91,
-   "d7": -3.23,
+   "mc": 8279999999,
+   "d24": 0.05,
+   "d7": -3.46,
    "stable": false
   },
   {
    "s": "DOGE",
    "n": "Dogecoin",
-   "p": 0.04632,
-   "mc": 7281508500,
-   "d24": 4.02,
-   "d7": -1.67,
+   "p": 0.04985,
+   "mc": 7840000000,
+   "d24": 8.17,
+   "d7": 4.3,
    "stable": false
   }
  ],
@@ -116,31 +116,30 @@
  },
  "analise": [
   {
-   "titulo": "Bitcoin: um dia de alívio numa semana de fuga",
+   "titulo": "Bitcoin volta aos US$ 47 mil empurrado pelos vendidos",
    "texto": [
-    "O bitcoin viveu dois mercados em 48 horas. Na quarta-feira (16) desceu a US$ 42,5 mil. Na quinta (17) virou o jogo: chegou a US$ 46,4 mil, alta de cerca de 8,5% em 24 horas, no embalo do dia de festa em Nova York, com a Nvidia subindo mais de 11% e o S&P 500, 3,19%. Nesta sexta, pela manhã, já tinha devolvido boa parte e rodava perto de US$ 44 mil.",
-    "A subida de quinta teve mais cara de \"aperto de vendidos\" do que de compra nova. Quem apostava na queda foi obrigado a recomprar: das liquidações em bitcoin nas 24 horas até a tarde de quinta, US$ 193,9 milhões foram de posições vendidas, contra US$ 29,9 milhões de compradas. Esse tipo de alta costuma durar pouco quando não vem acompanhado de dinheiro novo, e foi o que se viu na sexta.",
-    "O pano de fundo segue pesado. A inflação americana está em 3,7% ao ano, os bancos centrais seguem apertando (o europeu subiu os juros para 2,75% na quinta e o do Japão, para 1,5%, valendo a partir de 21/12) e juro mais alto deixa menos atraente um ativo que não paga renda, como o bitcoin. Nos últimos 30 dias, 1,4 milhão de BTC foram mandados para corretoras com prejuízo, sinal de gente jogando a toalha.",
-    "O termômetro do medo e da ganância marca 8 de 100, medo extremo. Leituras assim costumam aparecer perto de fundos, mas não dizem qual é o dia do fundo: o bitcoin segue cerca de 65% abaixo do recorde de outubro de 2025."
+    "A sexta-feira (18) começou mal para o bitcoin: entre 10h e 11h de Brasília ele desceu a US$ 43.774. Daí virou. Passou de US$ 46.400 à noite e marcou US$ 47.438 pouco depois das 5h deste sábado. Às 4h27 valia US$ 47.091, alta de 5,4% em 24 horas. Mesmo assim, segue cerca de 63% abaixo do recorde de US$ 126.080 (06/10/2025).",
+    "De novo, quem puxou foi o aperto de vendidos, não dinheiro novo. Nas 24 horas até a madrugada de sábado, a CoinGlass contou US$ 504 milhões em liquidações no mercado cripto: US$ 349 milhões de quem apostava na queda e US$ 155 milhões de quem apostava na alta. Quando o vendido é obrigado a recomprar, o preço sobe rápido, e a alta se mantém só se aparecer comprador de verdade depois.",
+    "O vento de fora ajudou. Wall Street subiu pelo terceiro dia: o S&P 500 ganhou 1,46% na sexta, a 7.301 pontos, e a Nasdaq, 1,92%, a 24.888. Em três pregões, foram cerca de 5,9% e 7,7%, a maior arrancada desde abril de 2025. Bitcoin e ações de tecnologia andam juntos nesta fase. Ao fundo, o juro ainda pesa: o Banco do Japão leva a taxa a 1,5% a partir de 21/12."
    ]
   },
   {
-   "titulo": "ETFs: seis pregões seguidos de saída",
+   "titulo": "ETFs: a sangria parou, por pouco",
    "texto": [
-    "Os fundos de bitcoin à vista nos EUA tiveram na quinta a sexta sessão seguida de resgates: US$ 89,4 milhões no dia (a maior saída foi do GBTC, da Grayscale) e cerca de US$ 1,15 bilhão na sequência. Em dezembro, as saídas já passam de US$ 1,7 bilhão, depois de US$ 6,2 bilhões em novembro.",
-    "É esse fluxo que explica por que a alta de quinta não segurou: enquanto o dinheiro grande estiver saindo dos fundos, cada subida tende a encontrar vendedor. Uma sequência de dias de entrada seria o primeiro sinal de que o humor mudou."
+    "Os fundos de bitcoin à vista nos EUA tiveram na sexta uma entrada líquida de US$ 12,6 milhões. É pouco, mas encerrou seis pregões seguidos de saída, que somaram US$ 1,15 bilhão entre 10 e 17/12. Na semana, o saldo ainda ficou negativo em US$ 902 milhões, e dezembro acumula saída de US$ 1,71 bilhão, depois de cerca de US$ 6,2 bilhões em novembro.",
+    "O termômetro do medo e da ganância subiu a 12, ainda em medo extremo, mas saiu de um dígito depois de 14 dias seguidos, um recorde. Fim de semana tem pouco volume e movimento fácil para os dois lados. O próximo dado de fluxo sai na segunda (21/12): uma sequência de dias de entrada seria o sinal de que a alta tem dono."
    ]
   }
  ],
  "fora_btc": {
-  "titulo": "Fora do bitcoin: ether retoma o 2º lugar",
-  "texto": "O ether subiu 12% em 24 horas na quinta, passou a valer cerca de US$ 179 bilhões e voltou a valer mais que o USDT, retomando o posto de segunda maior cripto. Os ETFs de ether receberam US$ 49,2 milhões no dia, na contramão dos de bitcoin. Ajudou também uma nota da SEC, de 16/12, dizendo que emprestar criptos que não são valores mobiliários em certos pools abertos não exige registro: não é regra definitiva, mas tira um peso do ecossistema do ether."
+  "titulo": "Fora do bitcoin: ether lidera a volta",
+  "texto": "O ether subiu 9,4% em 24 horas, para US$ 1.565, e acumula 7,1% em sete dias, bem à frente do bitcoin. Nas liquidações, os vendidos em ether perderam US$ 125 milhões, mais do que os de bitcoin (US$ 121 milhões). E os ETFs de ether nos EUA tiveram entrada de US$ 47,7 milhões na semana, com dois dias seguidos de entrada (US$ 49,2 milhões na quinta e US$ 43 milhões na sexta), na contramão dos fundos de bitcoin."
  },
  "observar": [
-  "US$ 42,5 mil: mínima desta semana (16/12). Perder esse ponto reabre a pressão vendedora.",
-  "US$ 46,4 mil: máxima de quinta (17/12). Voltar acima dele mostraria que a alta não foi só aperto de vendidos.",
-  "Fluxo dos ETFs: dias seguidos de entrada seriam o primeiro sinal de virada.",
-  "Juros: o Banco do Japão a 1,5% a partir de 21/12 e os próximos dados de inflação dos EUA."
+  "US$ 43.774: mínima de sexta (18/12). Voltar abaixo dela apaga a alta do fim de semana.",
+  "US$ 47.438: máxima da madrugada de sábado (19/12). Acima, US$ 48 mil, onde as altas de 12 a 14/12 pararam.",
+  "Fluxo dos ETFs na segunda (21/12): a entrada de sexta precisa virar sequência.",
+  "Juros: Banco do Japão a 1,5% a partir de 21/12 e os próximos dados de inflação dos EUA."
  ],
- "fontes": "Farside Investors e SoSoValue (fluxo dos ETFs), CoinGlass (liquidações), TokenPost, CoinCodex, FinScans, CryptoTimes, Coinpaper, CoinMarketCap e Eurasia Business News, todas de 17 e 18/12/2026. Texto do Araque."
+ "fontes": "Coinpaprika (preços, 19/12), CoinGlass via CryptoTicker (liquidações, 19/12), Farside e SoSoValue via crypto.news, TechBullion e CryptoTicker (fluxo dos ETFs, 18 e 19/12), Bitcoin.com News, KuCoin News e Closing Look (preços, bolsas, 18 e 19/12), alternative.me (medo e ganância, 19/12). Texto do Araque."
 }
