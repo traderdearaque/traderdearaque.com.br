@@ -1,0 +1,160 @@
+{
+ "versao": 1,
+ "codigo": "Ed_19_12_26_TA",
+ "manchete": "O mundo sobe, o Ibovespa empata: semana termina em −0,07%, dólar cai 1,58% e o Brent volta aos US$ 90 com ataques em Ormuz",
+ "linha_fina": "O Ibovespa fechou a semana em 165.061 pontos, queda de 0,07%, a terceira semana negativa seguida: caiu na segunda e na terça, subiu na quarta e na quinta e empatou na sexta de vencimento de opções.",
+ "bom_dia": "Cinco pregões, três bancos centrais e um Orçamento para o Ibovespa andar 0,07%. Esteira de academia também cansa e não sai do lugar.",
+ "nota_editor": "edição de sábado, “A semana que passou”: fechamentos de sexta (18/12) e variações da semana (11 a 18/12); Bitcoin lido às 4h de hoje (horário de Brasília). Próximo pregão da B3: segunda, 21/12.",
+ "ligado": [
+  "<b>Bitcoin sobe 6% em 24 horas:</b> US$ 47.033 às 4h de hoje, depois de tocar US$ 43.818 na sexta. A alta veio de vendidos liquidados, não de dinheiro novo. O que observar: a máxima de US$ 48.661 (13/12) e o suporte de US$ 46.000.",
+  "<b>Ormuz no pior momento para os petroleiros:</b> pelo menos oito navios atingidos em 24 horas (Reuters), e o Brent fechou a semana em US$ 90,02 (+6,19%), acima de US$ 90 pela primeira vez desde 8/12. O que observar: novos ataques no fim de semana e qualquer sinal de conversa entre EUA e Irã."
+ ],
+ "ligado_curto": [
+  "Bitcoin sobe 6% em 24 horas",
+  "Ormuz no pior momento para os petroleiros"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "165.061",
+   "var": "▼ 0,07% na semana",
+   "cls": "dn",
+   "obs": "sexta 18/12: +0,02%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,660",
+   "var": "▼ 1,58% na semana",
+   "cls": "up",
+   "obs": "sexta 18/12: −0,31%"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,590%",
+   "var": "▼ 0,09 p.p. na semana",
+   "cls": "up",
+   "obs": "fechamento de 18/12"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "novembro (IBGE)"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Próx. FOMC: 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.301",
+   "var": "▲ 3,33% na semana",
+   "cls": "up",
+   "obs": "sexta 18/12: +1,46%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "24.888",
+   "var": "▲ 5,51% na semana",
+   "cls": "up",
+   "obs": "sexta 18/12: +1,92%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "49.575",
+   "var": "▲ 1,19% na semana",
+   "cls": "up",
+   "obs": "sexta 18/12: +1,23%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "4,98%",
+   "var": "▲ 0,10 p.p. na semana",
+   "cls": "dn",
+   "obs": "2 anos: 4,81% (18/12)"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 90,02",
+   "var": "▲ 6,19% na semana",
+   "cls": "up",
+   "obs": "WTI US$ 81,25 (+5,25%)"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 47.033",
+   "var": "▲ 6,0% em 24h",
+   "cls": "up",
+   "obs": "4h de hoje; 7 dias: −1,07%"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "PETR4",
+   "vies": [
+    "Viés: alta leve"
+   ],
+   "titulo": "Data-com dos proventos e Ormuz, segunda 21/12",
+   "texto": "PETR4 Viés: alta leve Data-com dos proventos e Ormuz, segunda 21/12 Como ficou: PETR4 subiu 1,50% na sexta, a R$ 40,69, acima da régua de R$ 40,09. Gatilho: segunda (21) é o último dia com direito a R$ 1,1873 por ação (R$ 0,8254 em JCP e R$ 0,3619 em dividendo); na terça a ação negocia “ex”. Manchetes de Ormuz podem sair a qualquer hora do fim de semana. Dados: o provento equivale a 2,92% do preço de sexta (conta do jornal); Brent a US$ 90,02, +6,19% na semana; pelo menos oito petroleiros atingidos em 24 horas (Reuters, 17/12); bloqueio naval americano segue e o Irã diz não haver negociação séria. Viés do Araque (opinião): alta leve, convicção baixa. O prêmio de risco da guerra voltou ao petróleo e o último dia com direito costuma atrair quem quer o provento. Risco do contrário: sinal de acordo EUA–Irã derruba o Brent; e o JPMorgan vê oferta do Golfo acima do pré-guerra. Muda de ideia se: o Brent voltar abaixo de US$ 86. Posição: fora. Conferência: acerta se PETR4 fechar 21/12 acima de R$ 40,09 (régua registrada em 18/12). Tirada do Araque Na segunda, a Petrobras é ingresso de show na véspera: todo mundo quer. Na terça, vira ingresso de show que já passou, com desconto de R$ 1,19 e nenhuma música.",
+   "data_evento": "2026-12-21"
+  },
+  {
+   "tema": "Inflação",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "IPCA-15 e PCE, quarta 23/12, às 9h e às 10h30",
+   "texto": "Inflação Viés: baixa leve IPCA-15 e PCE, quarta 23/12, às 9h e às 10h30 Gatilho: IPCA-15 de dezembro às 9h, uma hora antes da abertura; PCE de novembro e PIB do terceiro trimestre dos EUA às 10h30. Anterior no Brasil: 0,22% no mês e 4,64% em 12 meses. Petróleo atrapalha: Brent a US$ 90,02, +6,19% na semana. Dólar ajuda: R$ 5,660, −1,58% na semana (PTAX de R$ 5,6807). Comida e serviços: alimentos +1,70% e serviços +0,37% no IPCA de novembro. Projeções: Focus de 5,20% para 2026; Anbima vê dezembro em 0,78%; BC projeta 5,1% em 2027. Nos EUA, PCE de outubro em 3,8% e núcleo em 3,3%. Viés do Araque (opinião): baixa leve para o Ibovespa no dia, convicção baixa: a comida e o petróleo pesam mais que o alívio do dólar, e um PCE quente reforça o Fed de janeiro. Risco do contrário: IPCA-15 abaixo do esperado derruba o DI, bom para bancos, construtoras e varejo. Muda de ideia se: o dólar ficar abaixo de R$ 5,60 e o Brent voltar a US$ 85 antes de quarta. Posição: fora. Conferência: acerta se o Ibovespa fechar 23/12 abaixo do fechamento de 22/12 (régua registrada em 15/12). Tirada do Araque O dólar caiu 1,58% e o Brent subiu 6,19% na mesma semana. Na planilha do IPCA, é o mês em que o salário cai na conta e a fatura do cartão vence no mesmo dia.",
+   "data_evento": "2026-12-23"
+  },
+  {
+   "tema": "BBAS3",
+   "vies": [
+    "Viés: alta leve"
+   ],
+   "titulo": "Régua vence quarta, 23/12; troca no comando ainda sem data",
+   "texto": "BBAS3 Viés: alta leve Régua vence quarta, 23/12; troca no comando ainda sem data Como ficou: −0,26% na sexta, a R$ 15,13, 1,34% acima da referência de R$ 14,93 (conta do jornal). Gatilho: oficialização de Rossano Maranhão no lugar de Tarciana Medeiros, noticiada em 8/12 e ainda não confirmada pela União; fechamento de quarta (23). Dados: a S&P rebaixou a avaliação individual do banco de bbb para bb+ (14/12); a CSLL dos bancos sobe de 20% para 25% em 2027; o ROE do 3º trimestre foi de 2,8%; o DI de 2029 caiu 0,20 ponto na semana. Viés do Araque (opinião): alta leve, convicção baixa. A folga sobre a régua é pequena, mas juro futuro em queda ajuda os bancos. Risco do contrário: casas de análise seguem cautelosas com o BB e o papel caiu em dias de alta do setor. Muda de ideia se: fechar abaixo de R$ 14,93 antes de quarta. Posição: pequena. Conferência: acerta se BBAS3 fechar 23/12 acima de R$ 14,93 (régua registrada em 16/12). Tirada do Araque O BB está 1,34% acima da régua faltando três pregões. É o time que faz 1 a 0 e resolve tocar a bola na defesa até o apito: dá para segurar, mas o coração do torcedor não agradece.",
+   "data_evento": "2026-12-23"
+  }
+ ],
+ "palpite": "Hoje não tem pregão na B3 sábado Sábado de bolsa fechada: o único gráfico que importa hoje é o da temperatura da cerveja. Próximo pregão segunda-feira, 21/12, abertura às 10h Semana curta três pregões (21, 22 e 23/12); sem pregão em 24 e 25/12 Conferência do Araque (pregão de sexta, 18/12): Faixa do Ibovespa: 163.300 a 166.300 pontos; fechou em 165.061,41: acertou . Acertei, mas não se acostume. Direção do Ibovespa: baixa, abaixo de 165.026,19; fechou em 165.061,41 (+0,02%): errou por 35 pontos . Mea culpa: apostei na realização depois de duas altas, e a Petrobras salvou o índice no fim da tar",
+ "cripto": {
+  "titulo": "Bitcoin: alta de 6% veio de vendido recomprando, não de dinheiro novo",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (4h de 19/12)",
+    "US$ 47.033 · R$ 266.940"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "+6,0% · −1,07% · −25,34%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.080 · −62,70%"
+   ],
+   [
+    "ETFs à vista nos EUA (18/12)",
+    "entrada de US$ 12,6 mi"
+   ]
+  ],
+  "texto": "O BTC apanhou quase a semana toda: caiu a US$ 42.478 na quarta (16), com o Fed prometendo mais juro e seis pregões seguidos de saída nos ETFs americanos (US$ 1,15 bilhão de 10 a 17/12). Na sexta, com o Japão subindo o juro, furou US$ 44 mil e tocou US$ 43.818. Farside, Bitnotícias, ANC",
+  "leitura": "Leitura gráfica: suportes em US$ 46.000 (pivô da semana), 43.818 (mínima de 18/12) e 42.478 (mínima de 16/12); resistências em 47.397 (máxima de hoje), 48.661 (máxima de 13/12) e 50.000. Tendência de curto prazo: repique dentro de tendência de baixa, abaixo das médias de 20, 50, 100 e 200 semanas.",
+  "vies": "Viés do Araque (opinião): baixa leve, convicção baixa. Alta de vendidos, ETF no vermelho na semana e Fed falando em juro maior; a resistência de US$ 48.661 tende a segurar. Risco do contrário: com a alavancagem lavada, entrada forte nos ETFs leva o preço a US$ 50 mil. Conferência: acerta se o BTC estiver abaixo de US$ 47.033 na leitura de terça, 22/12, às 5h (horário de Brasília)."
+ }
+}
