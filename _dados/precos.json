@@ -21,14 +21,14 @@
    "v": "7.301",
    "var": 1.46,
    "dt": "fech. 18/12",
-   "fonte": "Closing Look/Bitcoin.com"
+   "fonte": "Investrade/Closing Look"
   },
   {
    "k": "Brent",
    "v": "US$ 90,02",
    "var": 0.4,
    "dt": "fech. 18/12",
-   "fonte": "O Povo/Forbes"
+   "fonte": "Investrade/O Povo/Forbes"
   },
   {
    "k": "Bitcoin",
@@ -42,7 +42,7 @@
    "v": "624 iuanes",
    "var": -0.16,
    "dt": "Dalian 18/12",
-   "fonte": "Banco de dados e Forbes (Dalian, contrato de maio/27)"
+   "fonte": "Reuters via Business Recorder e Kitco; Trading Economics (Dalian, contrato de maio/27, fechamento do pregão diurno de 18/12)"
   }
  ],
  "acoes": {
