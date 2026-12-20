@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-19T06:34-03:00",
+ "gerado": "2026-12-20T06:50-03:00",
  "referencia": "fechamento de 18/12/2026",
  "cotacoes": [
   {
@@ -12,9 +12,9 @@
   {
    "k": "Dólar",
    "v": "R$ 5,659",
-   "var": -0.31,
+   "var": -0.32,
    "dt": "fech. 18/12",
-   "fonte": "Forbes/O Repórter"
+   "fonte": "InfoMoney/Vero Notícias"
   },
   {
    "k": "S&P 500",
@@ -32,9 +32,9 @@
   },
   {
    "k": "Bitcoin",
-   "v": "US$ 47.091",
-   "var": 5.41,
-   "dt": "19/12 4h27",
+   "v": "US$ 46.513",
+   "var": -1.35,
+   "dt": "20/12 4h42",
    "fonte": "Coinpaprika"
   },
   {
