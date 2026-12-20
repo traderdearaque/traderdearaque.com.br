@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-20",
  "mes": "2026-12",
  "acertos": 5,
  "erros": 4,
@@ -14,7 +14,7 @@
    "conferir_em": "2026-12-23",
    "categoria": "gatilho",
    "pagina": 7,
-   "observacao": "Viés de baixa leve reafirmado na Ed_19_12_26_TA (gatilho da semana de 21 a 23/12)."
+   "observacao": "Viés de baixa leve reafirmado na Ed_19_12_26_TA e na Ed_20_12_26_TA (gatilho da semana de 21 a 23/12)."
   },
   {
    "origem": "Ed_16_12_26_TA",
@@ -23,7 +23,7 @@
    "vies": "alta leve",
    "regra": "BBAS3 fecha 23/12/2026 acima de R$ 14,93 (fechamento de 15/12)",
    "conferir_em": "2026-12-23",
-   "observacao": "Viés mantido na Ed_19_12_26_TA. BBAS3 fechou 18/12 em R$ 15,13 (−0,26%).",
+   "observacao": "Viés mantido na Ed_19_12_26_TA e na Ed_20_12_26_TA. BBAS3 fechou 18/12 em R$ 15,13 (−0,26%).",
    "categoria": "gatilho",
    "pagina": 7
   },
@@ -36,7 +36,7 @@
    "vies": "alta leve",
    "regra": "PETR4 fecha 21/12/2026 acima de R$ 40,09 (fechamento de 17/12)",
    "conferir_em": "2026-12-21",
-   "observacao": "Viés mantido na Ed_19_12_26_TA. PETR4 fechou 18/12 em R$ 40,69 (+1,50%)."
+   "observacao": "Viés mantido na Ed_19_12_26_TA e na Ed_20_12_26_TA. PETR4 fechou 18/12 em R$ 40,69 (+1,50%)."
   },
   {
    "origem": "Ed_18_12_26_TA",
@@ -47,7 +47,7 @@
    "vies": "baixa leve",
    "regra": "BTC abaixo de US$ 44.823 na leitura de segunda-feira, 21/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
    "conferir_em": "2026-12-21",
-   "observacao": "BTC a US$ 47.033 às 4h de 19/12 (Bitnotícias/Criptodata)."
+   "observacao": "BTC a US$ 47.033 às 4h de 19/12 (Bitnotícias/Criptodata). Em 20/12 às 4h13, US$ 46.438 (Coinpaprika)."
   },
   {
    "origem": "Ed_19_12_26_TA",
@@ -58,12 +58,24 @@
    "vies": "baixa leve",
    "regra": "BTC abaixo de US$ 47.033 na leitura de terça-feira, 22/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
    "conferir_em": "2026-12-22"
+  },
+  {
+   "origem": "Ed_20_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 46.438 na leitura de quarta-feira, 23/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-23",
+   "observacao": "BTC a US$ 46.438 às 4h13 de 20/12 (Coinpaprika)."
   }
  ],
  "nao_pontuam": [
   "Ibovespa/vencimento de opções 18/12: viés neutro (Ed_18)",
   "Inflação/IPCA-15: viés de hoje neutro (o viés de baixa de 15/12 continua pendente)",
-  "Ibovespa/Orçamento e RPM 17/12: viés neutro (Ed_16 e Ed_17)"
+  "Ibovespa/Orçamento e RPM 17/12: viés neutro (Ed_16 e Ed_17)",
+  "LPR da China, Focus e confiança do consumidor (21 e 22/12): sem direção, só na agenda (Ed_20)"
  ],
  "conferidos": [
   {
@@ -173,5 +185,8 @@
  "historico": [],
  "aproveitamento_mes": "56%",
  "ultimo_resultado": "Direção do Ibovespa de 18/12: errou por 35 pontos",
- "comentario": "Fecho a semana com 56%: nota de quem passa de ano, mas leva bilhete para os pais assinarem."
+ "comentario": "Domingo sem conferência: o placar não mexe, igual centroavante no banco que mantém a média porque não chuta.",
+ "erratas": [
+  "Ed_19_12_26_TA: dólar de 18/12 fechou a R$ 5,659 (−0,32%), não R$ 5,660 (−0,31%); máxima do Ibovespa em 18/12 foi 165.225, não 165.255 (InfoMoney e B3). Publicada na Ed_20_12_26_TA."
+ ]
 }

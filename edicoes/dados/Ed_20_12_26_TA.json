@@ -1,0 +1,158 @@
+{
+ "versao": 1,
+ "codigo": "Ed_20_12_26_TA",
+ "manchete": "Três pregões até o Natal: IPCA-15 e PCE na quarta decidem os juros, e o Irã diz que mais quatro petroleiros pegaram fogo em Ormuz",
+ "linha_fina": "A semana que vem tem só três pregões na B3 (21, 22 e 23/12) e concentra tudo na quarta: IPCA-15 às 9h, com o mercado esperando 0,67% no mês e 5,07% em 12 meses, e PCE e PIB americanos às 10h30.",
+ "bom_dia": "Três pregões até o Natal. Semana curta, mas o IPCA-15 de quarta tem fôlego de maratona.",
+ "nota_editor": "edição de domingo, “A semana que vem”: painel com os fechamentos de sexta (18/12) e as variações da semana (11 a 18/12); Bitcoin lido às 4h13 de hoje (horário de Brasília). Próximo pregão da B3: segunda, 21/12, às 10h.",
+ "ligado": [
+  "<b>Ormuz sem trégua no fim de semana:</b> a Guarda Revolucionária do Irã diz que quatro petroleiros pegaram fogo no sábado (19/12) e anunciou proibição temporária de navegação no estreito da noite de sábado à manhã de domingo; a Reuters não conseguiu confirmar. O Brent fechou a sexta em US$ 90,02, maior nível desde 8/12. O que observar: a reabertura do petróleo na noite de domingo e se a Petrobras abre a segunda acima dos R$ 40,69 de sexta."
+ ],
+ "ligado_curto": [
+  "Ormuz sem trégua no fim de semana"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "165.061",
+   "var": "▼ 0,07% na semana",
+   "cls": "dn",
+   "obs": "sexta 18/12: +0,02%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,659",
+   "var": "▼ 1,58% na semana",
+   "cls": "up",
+   "obs": "sexta 18/12: −0,32%"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,590%",
+   "var": "▼ 0,09 p.p. na semana",
+   "cls": "up",
+   "obs": "fechamento de 18/12"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "novembro (IBGE)"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Próx. FOMC: 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.301",
+   "var": "▲ 3,33% na semana",
+   "cls": "up",
+   "obs": "sexta 18/12: +1,46%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "24.888",
+   "var": "▲ 5,51% na semana",
+   "cls": "up",
+   "obs": "sexta 18/12: +1,92%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "49.575",
+   "var": "▲ 1,19% na semana",
+   "cls": "up",
+   "obs": "sexta 18/12: +1,23%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "4,98%",
+   "var": "▲ 0,10 p.p. na semana",
+   "cls": "dn",
+   "obs": "2 anos: 4,81% (18/12)"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 90,02",
+   "var": "▲ 6,19% na semana",
+   "cls": "up",
+   "obs": "WTI US$ 81,25 (+5,25%)"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 46.438",
+   "var": "▼ 1,95% em 24h",
+   "cls": "dn",
+   "obs": "4h13 de hoje; 7 dias: −4,4%"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "PETR4",
+   "vies": [
+    "Viés: alta leve"
+   ],
+   "titulo": "Data-com dos proventos e Ormuz, segunda 21/12",
+   "texto": "PETR4 Viés: alta leve Data-com dos proventos e Ormuz, segunda 21/12 Gatilho: segunda (21) é o último dia com direito a R$ 1,1873 por ação (R$ 0,8254 em JCP e R$ 0,3619 em dividendo); na terça a ação negocia “ex”. O petróleo reabre na noite de domingo, depois de um fim de semana de explosões em Ormuz. Dados: PETR4 fechou a sexta a R$ 40,69 (+1,50%), 1,50% acima da régua de R$ 40,09; o provento equivale a 2,92% do preço (conta do jornal); Brent a US$ 90,02, +6,19% na semana; o Irã diz que quatro petroleiros pegaram fogo no sábado (sem confirmação independente) e suspendeu a navegação até a manhã de domingo; fluxo por Ormuz em 58% do pré-guerra (Kpler). Viés do Araque (opinião): alta leve, convicção baixa. O prêmio de risco da guerra segue no petróleo e o último dia com direito costuma atrair quem quer o provento. Risco do contrário: sinal de conversa entre EUA e Irã derruba o Brent; o JPMorgan lembra que as exportações do Golfo estão acima do pré-guerra. Muda de ideia se: o Brent reabrir abaixo de US$ 86. Posição: fora. Conferência: acerta se PETR4 fechar 21/12 acima de R$ 40,09 (régua registrada em 18/12). Tirada do Araque Toma lê call: provento na segunda e Brent acima de US$ 90 é o combo da padaria, pão com manteiga e café pelo preço de um. Só não vale esquecer que na terça o combo sai do cardápio.",
+   "data_evento": "2026-12-21"
+  },
+  {
+   "tema": "Inflação",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "IPCA-15 e PCE, quarta 23/12, às 9h e às 10h30",
+   "texto": "Inflação Viés: baixa leve IPCA-15 e PCE, quarta 23/12, às 9h e às 10h30 Gatilho: IPCA-15 de dezembro às 9h, uma hora antes da abertura; PCE de novembro e PIB do terceiro trimestre dos EUA às 10h30. Esperado no Brasil: 0,67% no mês e 5,07% em 12 meses (anterior: 0,22% e 4,64%). Prévia da FGV: IPC-S de 0,76% na 2ª quadrissemana de dezembro, 4,85% em 12 meses (16/12). Energia: conta de luz +5,54% no IPC-S; passagens aéreas +6,30%. Petróleo atrapalha, dólar ajuda: Brent a US$ 90,02 (+6,19% na semana); dólar a R$ 5,659 (−1,58%). Projeções: Focus de 5,20% para 2026; BC vê 5,1% em 2027. Nos EUA, núcleo do PCE esperado em +0,2% no mês. Viés do Araque (opinião): baixa leve para o Ibovespa no dia, convicção baixa: a prévia da FGV e a energia apontam para um número pesado, e uma inflação acima de 5% atrasa o corte da Selic que o mercado espera para 2027. Risco do contrário: boa parte da alta já está no consenso; um IPCA-15 abaixo de 0,67% e um PCE calmo derrubam o DI, bom para bancos, construtoras e varejo. Muda de ideia se: o dólar cair abaixo de R$ 5,60 e o Brent voltar a US$ 85 antes de quarta. Posição: fora. Conferência: acerta se o Ibovespa fechar 23/12 abaixo do fechamento de 22/12 (régua registrada em 15/12). Tirada do Araque O mercado espera um IPCA-15 três vezes maior que o de novembro. É o 13º salário da inflação: chega em dezembro, chega gordo e ninguém consegue gastar por você. É isso que você não está entendendo.",
+   "data_evento": "2026-12-23"
+  },
+  {
+   "tema": "BBAS3",
+   "vies": [
+    "Viés: alta leve"
+   ],
+   "titulo": "Régua vence quarta, 23/12; troca no comando ainda sem data",
+   "texto": "BBAS3 Viés: alta leve Régua vence quarta, 23/12; troca no comando ainda sem data Gatilho: oficialização de Rossano Maranhão no lugar de Tarciana Medeiros, noticiada em 8/12 e ainda não confirmada pela União; fechamento de quarta (23). Dados: −0,26% na sexta, a R$ 15,13, 1,34% acima da referência de R$ 14,93 (conta do jornal); a S&P rebaixou a avaliação individual do banco de bbb para bb+ (14/12); a CSLL dos bancos sobe de 20% para 25% em 2027; o ROE do 3º trimestre foi de 2,8%; o DI de 2029 caiu 0,20 ponto na semana passada. Viés do Araque (opinião): alta leve, convicção baixa. A folga sobre a régua é pequena, mas juro futuro em queda ajuda os bancos. Risco do contrário: um IPCA-15 pesado na quarta levanta o DI justo no dia da conferência, e as casas de análise seguem cautelosas com o BB. Muda de ideia se: fechar abaixo de R$ 14,93 antes de quarta. Posição: pequena. Conferência: acerta se BBAS3 fechar 23/12 acima de R$ 14,93 (régua registrada em 16/12). Tirada do Araque O BB tem três pregões para defender 1,34% de folga, e o último cai no dia do IPCA-15. É jogar a final com o placar a favor e descobrir que o juiz é a inflação.",
+   "data_evento": "2026-12-23"
+  }
+ ],
+ "palpite": "Hoje não tem pregão na B3 domingo Domingo sem pregão: o único spread que interessa hoje é o da farofa no prato. Próximo pregão segunda-feira, 21/12, abertura às 10h Semana curta três pregões (21, 22 e 23/12); sem pregão em 24 e 25/12 Conferência do Araque (domingo, 20/12): Nada venceu hoje; a sexta foi conferida ontem. Bitcoin (régua de 21/12, às 5h, abaixo de US$ 44.823): às 4h13 de hoje, US$ 46.438, 3,6% acima. No mês: Direção do Ibovespa 3 acertos · 1 erro; Faixa do Ibovespa 2 · 2; Gatilho da semana 0 · 1. Total: 5 · 4 (56%). Abertos: PETR4 (21/12), Bitcoin (21, 22 e 23/12), Ibovespa no IPC",
+ "cripto": {
+  "titulo": "Bitcoin: alta de sábado murcha no domingo, com pouco volume",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (4h13 de 20/12)",
+    "US$ 46.438 · R$ 262.790"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "−1,95% · −4,4% · −19,8%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.173 · −63,20%"
+   ],
+   [
+    "ETFs à vista nos EUA (18/12)",
+    "entrada de US$ 12,55 mi"
+   ]
+  ],
+  "texto": "O sábado começou animado: o BTC chegou a US$ 47.437 na Coinbase, alta de 7,4% em 24 horas e quase 12% acima da mínima de US$ 42.450 de quarta (16). O combustível foi o mesmo de sexta: US$ 171,6 milhões em apostas na queda liquidadas em um dia (CoinGlass) e os ETFs americanos voltando a receber dinheiro, US$ 12,55 milhões, depois de seis pregões de saída que somaram US$ 1,15 bilhão. Bitcoin.com News, Farside",
+  "leitura": "Leitura gráfica: suportes em US$ 45.920 (média de 7 dias), 43.818 (mínima de 18/12) e 42.450 (mínima de 16/12); resistências em 47.437 (máxima de sábado), 48.721 (máxima de 13/12) e 50.000. Tendência de curto prazo: repique dentro de tendência de baixa, abaixo das médias de 20, 50 e 200 dias.",
+  "vies": "Viés do Araque (opinião): baixa leve, convicção baixa. A alta foi de recompra de vendidos, o volume sumiu no domingo e há bitcoin chegando às corretoras para venda; sem fluxo forte nos ETFs, US$ 47.437 tende a segurar. Risco do contrário: um PCE calmo na quarta e entrada grande nos ETFs levam o preço a US$ 48.721. Conferência: acerta se o BTC estiver abaixo de US$ 46.438 na leitura de quarta, 23/12, às 5h (horário de Brasília)."
+ }
+}
