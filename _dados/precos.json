@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T06:30-03:00",
+ "gerado": "2026-12-21T06:50-03:00",
  "referencia": "fechamento de 18/12/2026",
  "cotacoes": [
   {
@@ -32,17 +32,17 @@
   },
   {
    "k": "Bitcoin",
-   "v": "US$ 46.513",
-   "var": -1.35,
-   "dt": "20/12 4h42",
+   "v": "US$ 45.948",
+   "var": -1.3,
+   "dt": "21/12 4h57",
    "fonte": "Coinpaprika"
   },
   {
    "k": "Minério",
-   "v": "624 iuanes",
-   "var": -0.16,
-   "dt": "Dalian 18/12",
-   "fonte": "Reuters via Business Recorder e Kitco; Trading Economics (Dalian, contrato de maio/27, fechamento do pregão diurno de 18/12)"
+   "v": "614,5 iuanes",
+   "var": -1.68,
+   "dt": "Dalian 21/12",
+   "fonte": "Reuters via UAnalyze (Dalian, contrato mais negociado, maio/27, fechamento do pregão diurno de 21/12; Singapura jan/27 a US$ 85 às 15h de Pequim); 9qihuo (i2705 a 616 às 14h56 de Pequim)"
   }
  ],
  "acoes": {
