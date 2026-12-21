@@ -1,16 +1,16 @@
 {
- "atualizado": "18/12/2026",
- "precos": "fechamento de 17/12/2026",
+ "atualizado": "21/12/2026",
+ "precos": "fechamento de 18/12/2026",
  "fonte": "Banco de dados 4T26 do Trader de Araque",
  "ativos": [
   {
    "t": "ITSA4",
    "n": "Itaúsa",
    "setor": "Holding (Itaú)",
-   "p": 12.67,
-   "d": 0.4,
-   "dt": "17/12 (fech.)",
-   "mes": -12.2,
+   "p": 12.68,
+   "d": 0.08,
+   "dt": "18/12 (fech.)",
+   "mes": -12.13,
    "a12": 9.92,
    "d30": -8.81,
    "lo": 11.06,
@@ -119,6 +119,10 @@
     [
      "16/12",
      "Lei do pacote fiscal sancionada sem vetos (Alckmin no exercício da Presidência): CSLL dos bancos de 20% para 25%, a partir de abril/2027. Pesa sobre o Itaú, principal ativo da holding (InfoMoney, SpaceMoney)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 12,68 (+0,08%); −12,13% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -136,10 +140,10 @@
    "t": "ITUB4",
    "n": "Itaú Unibanco",
    "setor": "Banco",
-   "p": 38.31,
-   "d": 0.9,
-   "dt": "17/12 (fech.)",
-   "mes": -12.58,
+   "p": 38.39,
+   "d": 0.21,
+   "dt": "18/12 (fech.)",
+   "mes": -12.4,
    "a12": -1.17,
    "d30": -11.02,
    "lo": 37.14,
@@ -262,6 +266,14 @@
     [
      "16/12",
      "CSLL dos bancos de 25% sancionada sem vetos (vigora a partir de abril/2027). 2ª prévia do Ibovespa de jan–abr/2027: entra ITUB3 (ON), com peso de 0,824% (B3, via InfoMoney)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 38,39 (+0,21%); −12,40% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "HSBC elevou a recomendação do Itaú de manter para compra (notícia de fluxo; MarketBeat). Em 21/12, ITUB4 subia 1,02% às 10h53 (InfoMoney)."
     ]
    ],
    "bal": {
@@ -280,10 +292,10 @@
    "t": "BBDC4",
    "n": "Bradesco",
    "setor": "Banco",
-   "p": 14.1,
-   "d": 2.1,
-   "dt": "17/12 (fech.)",
-   "mes": -12.16,
+   "p": 14.2,
+   "d": 0.71,
+   "dt": "18/12 (fech.)",
+   "mes": -11.54,
    "a12": -22.28,
    "d30": -7.0,
    "lo": 13.49,
@@ -298,6 +310,7 @@
     "A mesma lei permite converter perdas com crédito inadimplido em crédito compensável (cálculo a confirmar)"
    ],
    "neg": [
+    "Trabuco deixa a presidência do conselho (18/12) para assumir a Fazenda",
     "Lei sancionada sem vetos em 16/12: CSLL dos bancos de 20% para 25% a partir de abril/2027",
     "CSLL de 25% sobre o lucro a partir de 2027",
     "Inadimplência 90d de 4,6% e PDD R$ 10,6 bi (+24,3%)",
@@ -426,10 +439,23 @@
     [
      "17/12",
      "Fechou a R$ 14,10 (+2,10%), maior alta entre os grandes bancos (InfoMoney, Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 14,20 (+0,71%); −11,54% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Luiz Carlos Trabuco renunciou à presidência do conselho (cargo desde 2017) para assumir a Fazenda em 05/01/2027; deixou também Bradespar, controladoras e comitês. Alexandre da Silva Glüher assume a presidência do conselho e Maurício Machado de Minas a vice (InfoMoney, TradeMap)."
+    ],
+    [
+     "18/12",
+     "HSBC elevou a recomendação do Bradesco de manter para compra (notícia de fluxo; MarketBeat)."
     ]
    ],
    "bal": {
     "olhar": [
+     "Novo presidente do conselho (Glüher) depois da saída de Trabuco",
      "JCP complementar de R$ 3,9 bi (ex em 29/12)",
      "Efeito da CSLL de 25% (sancionada em 16/12; vale a partir de abril/2027) e regra do crédito compensável",
      "Reavaliação dos créditos tributários com a CSLL de 25%",
@@ -446,10 +472,10 @@
    "t": "BBAS3",
    "n": "Banco do Brasil",
    "setor": "Banco (estatal)",
-   "p": 15.17,
-   "d": -0.91,
-   "dt": "17/12 (fech.)",
-   "mes": -9.05,
+   "p": 15.13,
+   "d": -0.26,
+   "dt": "18/12 (fech.)",
+   "mes": -9.29,
    "a12": -29.79,
    "d30": -1.13,
    "lo": 14.12,
@@ -579,6 +605,10 @@
     [
      "17/12",
      "Fechou a R$ 15,17 (−0,91%), na mínima do dia, na contramão dos outros bancos; motivo não citado (InfoMoney)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 15,13 (−0,26%); −9,29% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -598,10 +628,10 @@
    "t": "BBSE3",
    "n": "BB Seguridade",
    "setor": "Seguros",
-   "p": 35.54,
-   "d": 0.74,
-   "dt": "17/12 (fech.)",
-   "mes": -6.87,
+   "p": 35.85,
+   "d": 0.87,
+   "dt": "18/12 (fech.)",
+   "mes": -6.06,
    "a12": 9.49,
    "d30": -7.42,
    "lo": 30.7,
@@ -609,6 +639,7 @@
    "resumo": "Sem dívida, ROE de 68% e DY ~12%, mas caiu junto com o Banco do Brasil.",
    "lp": "observar",
    "pos": [
+    "Fato relevante de 18/12: 100% do lucro de 2026 vira dividendo (pagamento até 60 dias após o balanço de 15/02/2027)",
     "Lucro R$ 2,43 bi acima do consenso de R$ 2,2 bi",
     "Intercalares de R$ 3,85 bi pagos em setembro",
     "Sem dívida"
@@ -699,26 +730,35 @@
     [
      "15/12",
      "Fechou a R$ 34,56 (−1,31%). −9,4% desde 30/11. Sem fato relevante encontrado."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 35,85 (+0,87%); −6,06% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Fato relevante: conselho aprovou destinar 100% do lucro líquido de 2026 a dividendos (descontados os intercalares do 1º semestre, pagos em 03/09/2026). Pagamento em até 60 dias após o resultado anual; valor por ação e datas virão em aviso aos acionistas. O mesmo fato relevante informa a publicação dos resultados de 2026 em 15/02/2027 (texto: \"prevista para 15.02.2027\"; horário não informado) (AVNews / TV Sim Brasil)."
     ]
    ],
    "bal": {
     "olhar": [
+     "Balanço de 2026/4T26 em 15/02/2027 (fato relevante de 18/12; horário não informado) e aviso com o valor do dividendo de 100% do lucro",
      "Guidance de 2027",
      "Prêmios do rural e prestamista",
      "Dividendos do 2º semestre"
     ],
     "reacao": "−4,5% às 12h25 de 04/11 (balanço em 03/11)",
-    "data_confirmada": null
+    "data_confirmada": "15/02/2027"
    }
   },
   {
    "t": "B3SA3",
    "n": "B3",
    "setor": "Bolsa",
-   "p": 15.08,
-   "d": -0.46,
-   "dt": "17/12 (fech.)",
-   "mes": -12.58,
+   "p": 15.23,
+   "d": 0.99,
+   "dt": "18/12 (fech.)",
+   "mes": -11.71,
    "a12": 7.48,
    "d30": -1.54,
    "lo": 12.6,
@@ -726,6 +766,7 @@
    "resumo": "Monopólio com ROE de 30%, caixa líquido e volume recorde, longe da máxima.",
    "lp": "sim",
    "pos": [
+    "JCP de R$ 925 mi aprovado em 18/12 (R$ 0,1864 por ação; data-com 30/12, pagamento 13/01/2027)",
     "Recompra de até 195 mi de ações e retorno de 90–110% do lucro em 2027",
     "Lucro recorrente R$ 1,4 bi (+10%); receita +11%",
     "Volume médio diário R$ 28,6 bi (+26%); BDRs +64%",
@@ -854,6 +895,14 @@
     [
      "16/12",
      "Senado aprovou o PL 2.926/2023, marco das infraestruturas do mercado financeiro; texto vai à sanção (InfoMoney, 15/12 à noite)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 15,23 (+0,99%); −11,71% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Conselho aprovou R$ 925 mi em JCP (R$ 425 mi regulares e R$ 500 mi extraordinários): R$ 0,18644524 bruto por ação; data-com 30/12/2026, ex em 04/01/2027, pagamento em 13/01/2027 (Sago Investimentos)."
     ]
    ],
    "bal": {
@@ -872,10 +921,10 @@
    "t": "CURY3",
    "n": "Cury",
    "setor": "Construção (econômico)",
-   "p": 26.98,
-   "d": 2.2,
-   "dt": "17/12 (fech.)",
-   "mes": -6.52,
+   "p": 26.52,
+   "d": -1.7,
+   "dt": "18/12 (fech.)",
+   "mes": -8.11,
    "a12": -21.74,
    "d30": -11.18,
    "lo": 24.24,
@@ -1024,6 +1073,14 @@
     [
      "17/12",
      "Conselho Curador do FGTS subiu em média 7% os tetos das Faixas 1 e 2 do MCMV e cortou os juros da Faixa 3 (8,16% → 7,5% a.a.) e da Classe Média (10% → 9%). CURY3 fechou em +2,20% (InfoMoney)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 26,52 (−1,70%); −8,11% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "21/12",
+     "Detalhe do MCMV (FGTS, 17/12): Faixa 3 de 8,16% para 7,5% a.a. e Faixa 4/Classe Média de 10% para 9% em parte da faixa; teto das Faixas 1 e 2 a R$ 290 mil. Cury citada entre as beneficiadas (InfoMoney)."
     ]
    ],
    "bal": {
@@ -1040,10 +1097,10 @@
    "t": "MDNE3",
    "n": "Moura Dubeux",
    "setor": "Construção (Nordeste)",
-   "p": 16.69,
-   "d": -0.36,
-   "dt": "17/12 (fech.)",
-   "mes": -17.91,
+   "p": 16.16,
+   "d": -3.18,
+   "dt": "18/12 (fech.)",
+   "mes": -20.52,
    "a12": -24.32,
    "d30": -6.32,
    "lo": 15.53,
@@ -1177,6 +1234,10 @@
     [
      "17/12",
      "Setorial: Conselho Curador do FGTS cortou os juros da Faixa 3 do MCMV (8,16% → 7,5%) e da Classe Média (10% → 9%). A Moura Dubeux não foi citada na notícia; a ação fechou em −0,36% (InfoMoney, Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 16,16 (−3,18%); −20,52% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -1191,10 +1252,10 @@
    "t": "JHSF3",
    "n": "JHSF",
    "setor": "Imobiliário de alta renda",
-   "p": 9.74,
-   "d": 1.88,
-   "dt": "17/12 (fech.; lista do Dados de Mercado)",
-   "mes": -10.31,
+   "p": 9.49,
+   "d": -2.57,
+   "dt": "18/12 (fech.)",
+   "mes": -12.61,
    "a12": 29.06,
    "d30": -3.16,
    "lo": 6.97,
@@ -1333,6 +1394,10 @@
     [
      "16/12",
      "Fato relevante: concluiu a venda de estoques, lotes e produtos imobiliários ao FII JHSF Capital Desenvolvimento Imobiliário por R$ 5,235 bi; recebeu a 2ª e última parcela, de R$ 1,744 bi (a 1ª, de R$ 3,491 bi, entrou em dez/2025). Fica com ≈24,9% das cotas, na classe subordinada (SpaceMoney/TradeMap)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 9,49 (−2,57%); −12,61% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -1348,10 +1413,10 @@
    "t": "VBBR3",
    "n": "Vibra",
    "setor": "Distribuição de combustíveis",
-   "p": 33.0,
-   "d": 2.36,
-   "dt": "17/12 (fech.; lista do Dados de Mercado)",
-   "mes": -3.82,
+   "p": 31.93,
+   "d": -3.24,
+   "dt": "18/12 (fech.)",
+   "mes": -6.94,
    "a12": 26.91,
    "d30": 2.72,
    "lo": 23.85,
@@ -1491,6 +1556,14 @@
     [
      "16/12",
      "Pagamento de JCP de R$ 0,76 por ação (B3 Bora Investir)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 31,93 (−3,24%); −6,94% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Uma das maiores quedas do Ibovespa no dia (−3,24%, a R$ 31,93). Motivo não encontrado; sem fato relevante (Investidor10)."
     ]
    ],
    "bal": {
@@ -1506,10 +1579,10 @@
    "t": "UGPA3",
    "n": "Ultrapar",
    "setor": "Combustíveis, gás e logística",
-   "p": 32.13,
-   "d": 2.95,
-   "dt": "17/12 (fech.)",
-   "mes": -1.68,
+   "p": 31.55,
+   "d": -1.81,
+   "dt": "18/12 (fech.)",
+   "mes": -3.45,
    "a12": 51.06,
    "d30": -3.75,
    "lo": 19.13,
@@ -1665,6 +1738,10 @@
     [
      "17/12",
      "Fechou a R$ 32,13 (+2,95%), entre as maiores altas do Ibovespa; sem fato corporativo citado. Acumula ≈+63% em 2026 (Exame, InfoMoney)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 31,55 (−1,81%); −3,45% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -1680,10 +1757,10 @@
    "t": "VALE3",
    "n": "Vale",
    "setor": "Mineração",
-   "p": 55.1,
-   "d": 0.93,
-   "dt": "17/12 (fech.)",
-   "mes": -4.35,
+   "p": 55.02,
+   "d": -0.15,
+   "dt": "18/12 (fech.)",
+   "mes": -4.49,
    "a12": -17.61,
    "d30": -13.07,
    "lo": 54.59,
@@ -1697,6 +1774,7 @@
     "Vale Day em 1/12"
    ],
    "neg": [
+    "Minério em Dalian a 614,5 iuanes em 21/12, menor em mais de 4 anos; estoques chineses nos portos em alta",
     "Minério perto da mínima de ≈5 anos: Dalian a 622,5 iuanes (15/12, contrato de maio); spot US$ 86,90/t, menor desde nov/2022; Simandou acelerando",
     "Perda de ≈7 Mt em 2026 por problemas em três minas",
     "Lucro −53% e EBITDA −20%",
@@ -1789,6 +1867,14 @@
     [
      "18/12",
      "Data do balanço do 4T26 confirmada pela empresa: demonstrações financeiras anuais em 18/02/2027 e webcast do 4T26 em 19/02/2027 (calendário de eventos corporativos de 2027, Form 6-K de 10/12/2026; horário não informado) (SEC/StockTitan)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 55,02 (−0,15%); −4,49% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "21/12",
+     "Minério em Dalian caiu 1,68%, a 614,50 iuanes, menor nível em mais de 4 anos (mínima de 615,5 na madrugada, menor desde 01/11/2022); produção diária de ferro-gusa na China na menor em 9 meses e estoques nos portos em alta. VALE3 era o papel mais pressionado na abertura (InfoMoney, Business Recorder, Reuters/Kitco)."
     ]
    ],
    "bal": {
@@ -1808,10 +1894,10 @@
    "t": "ABEV3",
    "n": "Ambev",
    "setor": "Bebidas",
-   "p": 14.95,
-   "d": -1.19,
-   "dt": "17/12 (fech.)",
-   "mes": -6.68,
+   "p": 14.88,
+   "d": -0.47,
+   "dt": "18/12 (fech.; ex-proventos de R$ 0,4151 neste dia)",
+   "mes": -7.12,
    "a12": 17.36,
    "d30": -1.39,
    "lo": 12.72,
@@ -1876,6 +1962,14 @@
     [
      "15/12",
      "Fechou a R$ 15,57 (+0,19%). Data-com dos proventos de R$ 0,4151 por ação em 17/12 (ex em 18/12)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 14,88 (−0,47%); −7,12% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Ação ficou ex-proventos de R$ 0,4151 por ação (JCP e dividendos; pagamento em 30/12)."
     ]
    ],
    "bal": {
@@ -1891,10 +1985,10 @@
    "t": "MDIA3",
    "n": "M. Dias Branco",
    "setor": "Alimentos",
-   "p": 15.39,
-   "d": -0.77,
-   "dt": "17/12 (fech.)",
-   "mes": -5.11,
+   "p": 15.36,
+   "d": -0.19,
+   "dt": "18/12 (fech.)",
+   "mes": -5.29,
    "a12": -33.55,
    "d30": -8.65,
    "lo": 14.86,
@@ -1902,6 +1996,7 @@
    "resumo": "Barata e com caixa líquido, mas lucro caindo: tese de recuperação de margem.",
    "lp": "observar",
    "pos": [
+    "Dividendo mensal de R$ 0,03 mantido para 2027 (R$ 0,36 no ano), aprovado em 18/12",
     "Volume vendido +2,1% (5º trimestre seguido de alta); margem bruta 32,9%",
     "Geração operacional de caixa R$ 589 mi (+11,1%)",
     "Capex dobrou em automação",
@@ -2030,10 +2125,19 @@
     [
      "18/12",
      "Data-com do dividendo mensal de R$ 0,03 por ação; ex em 21/12, pagamento em 30/12 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 15,36 (−0,19%); −5,29% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Aprovou dividendos mensais de R$ 0,03 por ação para 2027 (12 parcelas, R$ 0,36 no total), dentro da meta de 80% do lucro ajustado; 1ª parcela com data-com em 21/01/2027, ex em 22/01 e pagamento em 29/01 (aviso às 18h08; Visno Invest)."
     ]
    ],
    "bal": {
     "olhar": [
+     "Dividendo mensal de R$ 0,03 em 2027 (meta de 80% do lucro ajustado)",
      "Preço do trigo",
      "Volume"
     ],
@@ -2045,10 +2149,10 @@
    "t": "RAPT4",
    "n": "Randoncorp",
    "setor": "Implementos e autopeças",
-   "p": 3.69,
-   "d": -2.38,
-   "dt": "17/12 (fech.)",
-   "mes": -18.72,
+   "p": 3.61,
+   "d": -2.17,
+   "dt": "18/12 (fech.)",
+   "mes": -20.48,
    "a12": -36.03,
    "d30": -5.0,
    "lo": 3.41,
@@ -2056,6 +2160,7 @@
    "resumo": "P/VP 0,46, mas prejuízo em 12 meses, dívida alta e sem dividendo: especulativa.",
    "lp": "nao",
    "pos": [
+    "Receita de novembro +4,1% (R$ 1.118,2 mi); jan–nov +0,7%",
     "Data do balanço confirmada: 25/02/2027 (videoconferência em 26/02)",
     "Voltou ao lucro (R$ 19,2 mi) após prejuízo de R$ 90,5 mi no 2T26",
     "Receita R$ 3,5 bi (+3,5%), margem bruta 27,6% (+1,1 p.p.)",
@@ -2199,10 +2304,19 @@
     [
      "18/12",
      "Data do balanço do 4T26 confirmada pela empresa: DFP de 2026 em 25/02/2027 e videoconferência do 4T26 em 26/02/2027 (Calendário Anual de Eventos Corporativos 2027 da Randoncorp; horário não informado)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 3,61 (−2,17%); −20,48% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "21/12",
+     "Receita líquida de novembro: R$ 1.118,2 mi (+4,1% sobre nov/2025); jan–nov: R$ 12.226,4 mi (+0,7%). Dados não auditados, sem operações descontinuadas. Último informe mensal: a empresa deixa de divulgar a receita mensal em 2027 (Acionista, Visno Invest)."
     ]
    ],
    "bal": {
     "olhar": [
+     "Receita de novembro +4,1% (último dado mensal); dezembro só no balanço",
      "Balanço do 4T26 em 25/02/2027 (confirmado; videoconferência em 26/02)",
      "Fim do Move Brasil",
      "Receita mensal (última em novembro)"
@@ -2215,10 +2329,10 @@
    "t": "CEAB3",
    "n": "C&A",
    "setor": "Varejo de moda",
-   "p": 7.7,
-   "d": -1.79,
-   "dt": "17/12 (fech.)",
-   "mes": -16.03,
+   "p": 7.84,
+   "d": 1.82,
+   "dt": "18/12 (fech.)",
+   "mes": -14.5,
    "a12": -41.07,
    "d30": -5.28,
    "lo": 6.55,
@@ -2300,6 +2414,10 @@
     [
      "18/12",
      "Maior alta do Ibovespa às 10h31 (+3,51%), depois do anúncio do JCP (TradeMap)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 7,84 (+1,82%); −14,50% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -2316,10 +2434,10 @@
    "t": "PRIO3",
    "n": "PRIO",
    "setor": "Petróleo",
-   "p": 56.15,
-   "d": 3.03,
-   "dt": "17/12 (fech.)",
-   "mes": -10.94,
+   "p": 55.35,
+   "d": -1.42,
+   "dt": "18/12 (fech.)",
+   "mes": -12.21,
    "a12": 37.86,
    "d30": -14.17,
    "lo": 38.21,
@@ -2443,6 +2561,14 @@
     [
      "17/12",
      "Fechou a R$ 56,15 (+3,03%) com o Brent +4,04% (US$ 89,66); sem fato próprio (SpaceMoney)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 55,35 (−1,42%); −12,21% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "AGE (14h) para aprovar a incorporação da PRIO Forte Ltda., sem aumento de capital nem emissão de ações; mapa de votação de 16/12 com ≈439,3 mi de votos a favor por item. Resultado final da AGE não conferido (comunicado na CVM via Investidor10)."
     ]
    ],
    "bal": {
@@ -2460,10 +2586,10 @@
    "t": "PETR4",
    "n": "Petrobras",
    "setor": "Petróleo (estatal)",
-   "p": 40.09,
-   "d": 3.03,
-   "dt": "17/12 (fech.)",
-   "mes": -4.16,
+   "p": 40.69,
+   "d": 1.5,
+   "dt": "18/12 (fech.; brapi.dev / Visno Invest)",
+   "mes": -2.73,
    "a12": 37.84,
    "d30": -11.27,
    "lo": 27.31,
@@ -2471,6 +2597,7 @@
    "resumo": "",
    "lp": "nao",
    "pos": [
+    "3ª arbitragem de minoritários vencida na CAM/B3 (18/12)",
     "R$ 9,7 bi de subvenções recebidos em 14/12 (≈R$ 28 bi acumulados)",
     "Búzios acima de 1,3 mi b/d em 14/12, recorde",
     "Novos ataques a petroleiros em Ormuz e no Iraque (16/12) e estoque americano em queda"
@@ -2589,6 +2716,18 @@
     [
      "18/12",
      "Abicom: diesel S10 ≈R$ 2,13 por litro abaixo da paridade internacional e gasolina A ≈R$ 0,30 abaixo (InfoMoney)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 40,69 (+1,50%); −2,73% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Comunicado à CVM (18h02): 3ª sentença arbitral final favorável na Câmara de Arbitragem do Mercado (B3); o tribunal afastou a responsabilidade da companhia em ação de minoritários por falhas informacionais (valor não divulgado; arbitragem confidencial) (Visno Invest)."
+    ],
+    [
+     "18/12",
+     "Subiu 1,50%, a R$ 40,69, com o Brent a US$ 90,02 (+0,40%); semana do Brent +6,2% (brapi.dev, Investidor10, CNBC)."
     ]
    ],
    "bal": {
@@ -2605,10 +2744,10 @@
    "t": "SUZB3",
    "n": "Suzano",
    "setor": "Celulose (exportadora)",
-   "p": 46.67,
-   "d": -2.61,
-   "dt": "17/12 (fech.)",
-   "mes": -12.04,
+   "p": 47.5,
+   "d": 1.78,
+   "dt": "18/12 (fech.)",
+   "mes": -10.48,
    "a12": 2.43,
    "d30": -10.2,
    "lo": 39.1,
@@ -2616,6 +2755,7 @@
    "resumo": "",
    "lp": "parcial",
    "pos": [
+    "Moody's elevou o rating para Baa2 (17/12)",
     "Capex de 2027 de R$ 10 bi, 11,5% abaixo do de 2026 (fato relevante de 17/12)",
     "Celulose reajustada para dezembro (+US$ 20 a 50/t) e dólar de volta a ≈R$ 5,77"
    ],
@@ -2727,6 +2867,14 @@
     [
      "17/12",
      "Fechou a R$ 46,67 (−2,61%), entre as maiores quedas do Ibovespa, no dia em que o dólar caiu 1,72% (SpaceMoney, Suno). Motivo da queda de 15/12 segue não conferido."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 47,50 (+1,78%); −10,48% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "17/12",
+     "Moody's elevou o rating da Suzano para Baa2, perspectiva estável (blog ao vivo da InfoMoney, ≈17h46; comunicado da agência não conferido)."
     ]
    ],
    "bal": {
@@ -2744,10 +2892,10 @@
    "t": "EMBJ3",
    "n": "Embraer",
    "setor": "Aeronaves (exportadora)",
-   "p": 110.93,
-   "d": -0.87,
-   "dt": "17/12 (fech.)",
-   "mes": 3.65,
+   "p": 111.65,
+   "d": 0.65,
+   "dt": "18/12 (fech.; brapi.dev)",
+   "mes": 4.32,
    "a12": 28.81,
    "d30": -0.41,
    "lo": 68.31,
@@ -2847,6 +2995,14 @@
     [
      "15/12",
      "Fechou a R$ 111,60 (−0,53%). 4,3% desde 30/11. Sem fato relevante encontrado."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 111,65 (+0,65%); +4,32% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "21/12",
+     "Data-com do JCP de R$ 0,14891130 bruto por ação (anunciado em 10/12); ex em 22/12 na B3, pagamento em 24/05/2027 (Visno Invest)."
     ]
    ],
    "bal": {
@@ -2863,10 +3019,10 @@
    "t": "CSNA3",
    "n": "CSN",
    "setor": "Siderurgia e mineração",
-   "p": 2.68,
-   "d": 0.37,
-   "dt": "17/12 (fech.)",
-   "mes": -33.17,
+   "p": 2.77,
+   "d": 3.36,
+   "dt": "18/12 (fech.)",
+   "mes": -30.93,
    "a12": -73.81,
    "d30": -31.72,
    "lo": 2.54,
@@ -2993,6 +3149,10 @@
     [
      "17/12",
      "Fechou a R$ 2,68 (+0,37%): subiu em 16 e 17/12 e interrompeu a série de 11 quedas (R$ 2,54 em 15/12). Em 18/12 caía 2,99% por volta das 10h17 (BPMoney). Sem fato novo de 16 a 18/12."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 2,77 (+3,36%); −30,93% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -3008,10 +3168,10 @@
    "t": "CMIN3",
    "n": "CSN Mineração",
    "setor": "Minério de ferro",
-   "p": 5.01,
-   "d": -0.6,
-   "dt": "17/12 (fech.)",
-   "mes": -5.29,
+   "p": 4.9,
+   "d": -2.2,
+   "dt": "18/12 (fech.)",
+   "mes": -7.37,
    "a12": -12.0,
    "d30": 4.31,
    "lo": 4.08,
@@ -3020,6 +3180,7 @@
    "lp": "nao",
    "pos": [],
    "neg": [
+    "Minério em Dalian a 614,5 iuanes em 21/12, menor em mais de 4 anos",
     "Minério perto da mínima de ≈5 anos (Dalian 622,5 iuanes em 15/12)"
    ],
    "fund": {
@@ -3103,6 +3264,14 @@
     [
      "15/12",
      "Fechou a R$ 4,84 (−1,22%). Minério em Dalian a 622,5 iuanes (contrato de maio/27), perto da mínima de ≈5 anos."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 4,90 (−2,20%); −7,37% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Na semana de 14 a 18/12 subiu 3,7%, maior alta de Materiais Básicos, mesmo com o minério na mínima de ≈4 anos (Visno Invest)."
     ]
    ],
    "bal": {
@@ -3118,10 +3287,10 @@
    "t": "MBRF3",
    "n": "MBRF (Marfrig + BRF)",
    "setor": "Proteínas",
-   "p": 18.73,
-   "d": -1.89,
-   "dt": "17/12 (fech.)",
-   "mes": -1.68,
+   "p": 18.92,
+   "d": 1.01,
+   "dt": "18/12 (fech.)",
+   "mes": -0.68,
    "a12": -5.24,
    "d30": 3.12,
    "lo": 14.52,
@@ -3225,6 +3394,10 @@
     [
      "17/12",
      "Fechou a R$ 18,73 (−1,89%), junto com Minerva (−2,50%); motivo não citado (InfoMoney, SpaceMoney)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 18,92 (+1,01%); −0,68% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -3241,10 +3414,10 @@
    "t": "TAEE11",
    "n": "Taesa",
    "setor": "Transmissão de energia",
-   "p": 38.97,
-   "d": 0.98,
-   "dt": "17/12 (fech.)",
-   "mes": -6.16,
+   "p": 38.35,
+   "d": -1.59,
+   "dt": "18/12 (fech.)",
+   "mes": -7.65,
    "a12": -1.3,
    "d30": -6.56,
    "lo": 35.98,
@@ -3334,6 +3507,14 @@
     [
      "15/12",
      "Fechou a R$ 38,34 (−0,73%); −7,7% desde 30/11."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 38,35 (−1,59%); −7,65% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "AGE aprovou a incorporação da subsidiária integral Ananaí Transmissora, com efeitos a partir de 30/12/2026, sem aumento de capital nem emissão de ações (ANEEL deu anuência em 01/12) (Visno Invest)."
     ]
    ],
    "bal": {
@@ -3348,10 +3529,10 @@
    "t": "GGBR4",
    "n": "Gerdau",
    "setor": "Siderurgia (Brasil e EUA)",
-   "p": 24.02,
-   "d": 1.91,
-   "dt": "17/12 (fech.)",
-   "mes": -8.65,
+   "p": 24.31,
+   "d": 1.21,
+   "dt": "18/12 (fech.)",
+   "mes": -7.55,
    "a12": 22.7,
    "d30": -4.65,
    "lo": 16.86,
@@ -3439,6 +3620,10 @@
     [
      "15/12",
      "Fechou a R$ 23,58 (−0,08%). Pagou dividendo de R$ 0,34 por ação (data-com 10/11) (InfoMoney)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 24,31 (+1,21%); −7,55% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -3455,10 +3640,10 @@
    "t": "WEGE3",
    "n": "WEG",
    "setor": "Bens de capital (exportadora)",
-   "p": 46.93,
-   "d": 0.71,
-   "dt": "17/12 (fech.)",
-   "mes": -6.94,
+   "p": 47.24,
+   "d": 0.66,
+   "dt": "18/12 (fech.)",
+   "mes": -6.33,
    "a12": -3.09,
    "d30": -9.3,
    "lo": 41.57,
@@ -3546,6 +3731,10 @@
     [
      "18/12",
      "Valor do JCP conferido: R$ 0,087575758 bruto por ação (R$ 0,07225 líquido), total de R$ 367,45 mi; data-com 18/12, ex 21/12, pagamento em 10/03/2027 (Visno Invest)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 47,24 (+0,66%); −6,33% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -3562,10 +3751,10 @@
    "t": "RENT3",
    "n": "Localiza",
    "setor": "Locação de veículos",
-   "p": 28.57,
-   "d": 1.6,
-   "dt": "17/12 (fech.)",
-   "mes": -18.07,
+   "p": 28.52,
+   "d": -0.18,
+   "dt": "18/12 (fech.)",
+   "mes": -18.21,
    "a12": -35.49,
    "d30": -5.92,
    "lo": 27.16,
@@ -3574,6 +3763,7 @@
    "lp": "observar",
    "pos": [],
    "neg": [
+    "Preço de seminovos −1,4% em dezembro (Bradesco BBI, 21/12): pressiona a depreciação",
     "Ação perto da mínima de 52 semanas"
    ],
    "fund": {
@@ -3665,10 +3855,19 @@
     [
      "15/12",
      "Fechou a R$ 28,29 (+0,75%). −18,9% desde 30/11. Sem fato relevante encontrado."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 28,52 (−0,18%); −18,21% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "21/12",
+     "Levantamento do Bradesco BBI: preços anunciados de seminovos caíram 1,4% em dezembro (−0,9% em novembro); média mensal de queda de 0,6% no 1º semestre e 1,0% no 2º. Pesa na depreciação da frota (notícia de fluxo; brapi.dev)."
     ]
    ],
    "bal": {
     "olhar": [
+     "Preço de seminovos (−1,4% em dezembro, Bradesco BBI) e depreciação",
      "Curva de juros",
      "Depreciação por carro",
      "Volume de seminovos"
@@ -3681,10 +3880,10 @@
    "t": "SBSP3",
    "n": "Sabesp",
    "setor": "Saneamento",
-   "p": 27.8,
-   "d": 0.0,
-   "dt": "17/12 (fech.; dia 0,00% no Dados de Mercado: conferir)",
-   "mes": -7.89,
+   "p": 27.67,
+   "d": -0.47,
+   "dt": "18/12 (fech.)",
+   "mes": -8.32,
    "a12": 8.22,
    "d30": 1.03,
    "lo": 22.78,
@@ -3777,6 +3976,14 @@
     [
      "15/12",
      "Fechou a R$ 27,50 (−0,87%). Conselho aprovou (11/12) recompra de até 17,8 mi de ações (≈0,5% das ações em circulação) em 18 meses, a partir de 14/12, para planos de incentivo (Safra)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 27,67 (−0,47%); −8,32% desde 30/11 (Dados de Mercado)."
+    ],
+    [
+     "21/12",
+     "Comunicado ao mercado: a CVM cancelou o registro da EMAE, controlada da Sabesp, que é companhia fechada desde 18/12/2026 e sai da B3 (incorporação com relação de 1,3195 SBSP3 por ação EMAE) (brapi.dev)."
     ]
    ],
    "bal": {
@@ -3794,10 +4001,10 @@
    "t": "LREN3",
    "n": "Lojas Renner",
    "setor": "Varejo de moda",
-   "p": 8.75,
-   "d": -1.69,
-   "dt": "17/12 (fech.)",
-   "mes": -14.89,
+   "p": 8.95,
+   "d": 2.29,
+   "dt": "18/12 (fech.)",
+   "mes": -12.94,
    "a12": -35.36,
    "d30": -9.47,
    "lo": 8.67,
@@ -3891,6 +4098,10 @@
     [
      "17/12",
      "Aprovou JCP do 4T26 de R$ 233,95 mi: R$ 0,248519 bruto por ação; data-com 22/12, ex 23/12, pagamento a partir de 12/01/2027 (aviso na CVM; Money Times, Visno Invest)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 8,95 (+2,29%); −12,94% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
@@ -3907,10 +4118,10 @@
    "t": "USIM5",
    "n": "Usiminas",
    "setor": "Siderurgia e mineração",
-   "p": 4.62,
-   "d": -1.49,
-   "dt": "17/12 (fech.; lista do Dados de Mercado)",
-   "mes": -11.33,
+   "p": 4.49,
+   "d": -2.81,
+   "dt": "18/12 (fech.)",
+   "mes": -13.83,
    "a12": -25.93,
    "d30": -7.95,
    "lo": 4.4,
@@ -4014,6 +4225,10 @@
     [
      "16/12",
      "Subiu 6,59%, a R$ 4,69, sem fato divulgado encontrado; em 17/12 fechou a R$ 4,62 (−1,49%) (Dados de Mercado)."
+    ],
+    [
+     "18/12",
+     "Fechou a R$ 4,49 (−2,81%); −13,83% desde 30/11 (Dados de Mercado)."
     ]
    ],
    "bal": {
