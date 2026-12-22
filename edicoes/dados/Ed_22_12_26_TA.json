@@ -1,0 +1,140 @@
+{
+ "versao": 1,
+ "codigo": "Ed_22_12_26_TA",
+ "manchete": "Ibovespa emenda a quarta alta e volta aos 167 mil com o adiamento da reforma tributária; hoje a Petrobras negocia sem proventos, o juro americano passa de 5% e os chips derrubam a Ásia",
+ "linha_fina": "O Ibovespa subiu 1,41% na segunda (21), a 167.388 pontos, quarta alta seguida, com Nova York no azul e a decisão de Dias Toffoli, do STF, de adiar para 1º de março a cobrança da CBS e do IBS.",
+ "bom_dia": "Quatro altas seguidas e o Papai Noel nem desceu a chaminé. Lê logo: às 10h isto aqui já é jornal de ontem.",
+ "nota_editor": "números de fechamento de segunda (21/12); Ásia, Europa, futuros, petróleo e ouro lidos na madrugada e no começo da manhã de hoje; Bitcoin às 2h43 (horário de Brasília). O pregão de hoje ainda não começou.",
+ "ligado": [
+  "<b>Bitcoin abaixo de US$ 45 mil:</b> às 2h43, US$ 44.899, com mínima de 24 horas de US$ 44.414 (CoinGlass), depois de nova saída de US$ 216,6 milhões dos ETFs na segunda (Farside). O que observar: os US$ 43.818 da mínima de 18/12, o próximo suporte."
+ ],
+ "ligado_curto": [
+  "Bitcoin abaixo de US$ 45 mil"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "167.388",
+   "var": "▲ 1,41% (fech. 21/12)",
+   "cls": "up",
+   "obs": "Dezembro: −6,15%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,656",
+   "var": "▼ 0,05% (fech. 21/12)",
+   "cls": "up",
+   "obs": "máxima do dia: R$ 5,691"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,555%",
+   "var": "▲ 0,021 p.p. (21/12)",
+   "cls": "dn",
+   "obs": "jan/31: 13,610%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "novembro (IBGE)"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Próx. FOMC: 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.349",
+   "var": "▲ 0,66% (fech. 21/12)",
+   "cls": "up",
+   "obs": "futuro às 5h53: −0,23%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "25.017",
+   "var": "▲ 0,52% (fech. 21/12)",
+   "cls": "up",
+   "obs": "Nasdaq-100 futuro: −1,00%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "49.800",
+   "var": "▲ 0,45% (fech. 21/12)",
+   "cls": "up",
+   "obs": "futuro às 5h53: +0,28%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "5,013%",
+   "var": "▲ 0,038 p.p. (21/12)",
+   "cls": "dn",
+   "obs": "2 anos: 4,854%"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 90,61",
+   "var": "▲ 0,66% (fech. 21/12)",
+   "cls": "up",
+   "obs": "madrugada: US$ 90,20"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 44.899",
+   "var": "▼ 1,51% (24h)",
+   "cls": "dn",
+   "obs": "leitura 2h43 de hoje"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Inflação",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "IPCA-15 e PCE, quarta 23/12, às 9h e às 10h30",
+   "texto": "Inflação Viés: baixa leve IPCA-15 e PCE, quarta 23/12, às 9h e às 10h30 Gatilho: IPCA-15 de dezembro às 9h, uma hora antes da abertura; PCE de novembro, PIB do 3º trimestre e bens duráveis dos EUA às 10h30. Esperado no Brasil: 0,67% no mês e 5,07% em 12 meses (anterior: 0,22% e 4,64%); nos EUA, núcleo do PCE em +0,2% no mês e 3,3% em 12 meses. Prévia da FGV: IPC-S de 0,76% na 2ª quadrissemana de dezembro, 4,85% em 12 meses. Energia: conta de luz +5,54% no IPC-S; passagens aéreas +6,30%. Petróleo e dólar: Brent a US$ 90,61 no fechamento de ontem; dólar a R$ 5,656 (−0,05%). Projeções: Focus manteve 5,20% para 2026 e subiu 2027 para 5,38%. Juros: DI de jan/28 a 13,555% e T-Note de 10 anos a 5,013%, os dois subindo na véspera. Viés do Araque (opinião): baixa leve para o Ibovespa no dia, convicção baixa: a prévia da FGV e a energia apontam para um número pesado, o Focus já piorou 2027 e o índice chega ao dado depois de quatro altas seguidas, com espaço para realizar. Risco do contrário: boa parte da alta já está no consenso; um IPCA-15 abaixo de 0,67% e um PCE calmo derrubam o DI, bom para bancos, construtoras e varejo. Muda de ideia se: o dólar cair abaixo de R$ 5,60 e o T-Note voltar abaixo de 4,95% antes de amanhã. Posição: fora. Conferência: acerta se o Ibovespa fechar 23/12 abaixo do fechamento de 22/12 (régua registrada em 15/12). Tirada do Araque Amanhã o IPCA-15 sai às 9h e o PCE às 10h30. Quem estiver posicionado tem uma hora e meia para descobrir se ganhou o Natal ou se vai devolver o panetone na troca.",
+   "data_evento": "2026-12-23"
+  }
+ ],
+ "palpite": "Palpite do dia opinião Baixa leve, convicção baixa. Ibovespa faixa provável de 165.700 a 168.700 pontos Dólar R$ 5,61 a R$ 5,71 Gatilho de alta passar 167.786 (máxima de segunda) Gatilho de queda perder 165.211 (mínima de segunda) põe 163.722 na mira Régua de conferência: a faixa acerta se o Ibovespa fechar 22/12 entre 165.700 e 168.700 pontos; o viés de baixa acerta se fechar abaixo de 167.388,41 (fechamento de 21/12). Resultado no Placar de amanhã. Conferência do Araque (22/12): Direção do Ibovespa (alta, acima de 165.061,41): fechou 21/12 em 167.388,41 (+1,41%), acertou . Faixa do Ibovespa ",
+ "cripto": {
+  "titulo": "Bitcoin: perde os US$ 45 mil com ETF vendendo e juro americano acima de 5%",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (2h43 de hoje)",
+    "US$ 44.899 · R$ 253.950"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "−1,51% · +1,50% · −26,59%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.173 · −64,41%"
+   ],
+   [
+    "ETFs à vista nos EUA (21/12)",
+    "saída de US$ 216,6 mi"
+   ]
+  ],
+  "texto": "O BTC tentou os US$ 47 mil no fim de semana e não segurou. Na segunda, perdeu os US$ 45 mil e marcou US$ 44.674; nas últimas 24 horas, a mínima foi US$ 44.414. A explicação é a mesma de sábado, agora sem disfarce: aquela alta veio de vendido recomprando, não de dinheiro novo, e o dinheiro segue saindo. Os ETFs à vista perderam US$ 216,6 milhões na segunda, com IBIT (−US$ 102 milhões) e FBTC (−US$ 100,8 milhões) à frente, e das liquidações de US$ 108 milhões em bitcoin, 80% foram de quem apostava na alta. CoinGlass, Farside via The Crypto Basic, Bitcoin.com",
+  "leitura": "Leitura gráfica: suportes em US$ 44.414 (mínima de 24 horas), 43.818 (mínima de 18/12) e 42.507 (mínima de 14 a 20/12); resistências em 46.066 (máxima de 24 horas), 47.450 (máxima de 20/12) e 50.000. Tendência de curto prazo: baixa.",
+  "vies": "Viés do Araque (opinião): baixa leve, convicção baixa. ETF vendendo, comprado alavancado sendo liquidado e juro americano acima de 5%. Risco do contrário: o índice de medo e ganância marcava 14, medo extremo, em 21/12, e um PCE calmo pode provocar nova recompra de vendidos até US$ 46.066. Conferência: acerta se o BTC estiver abaixo de US$ 44.899 na leitura de sexta, 25/12, às 5h (horário de Brasília)."
+ }
+}

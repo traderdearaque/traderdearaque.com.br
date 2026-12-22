@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "mes": "2026-12",
- "acertos": 5,
- "erros": 5,
+ "acertos": 8,
+ "erros": 7,
  "regras": "Palpite: a faixa e o viés são conferidos pelo fechamento do Ibovespa no dia da edição. Gatilho e cripto: viés de alta acerta se o ativo subir na janela definida; viés de baixa acerta se cair; neutro/fora não pontua. Placar zera no 1º dia útil de cada mês e guarda o histórico em 'historico'.",
  "pendentes": [
   {
@@ -14,39 +14,7 @@
    "conferir_em": "2026-12-23",
    "categoria": "gatilho",
    "pagina": 7,
-   "observacao": "Viés de baixa leve reafirmado na Ed_19, Ed_20 e Ed_21 (gatilho da semana de 21 a 23/12)."
-  },
-  {
-   "origem": "Ed_16_12_26_TA",
-   "tipo": "gatilho_semana",
-   "ativo": "BBAS3",
-   "vies": "alta leve",
-   "regra": "BBAS3 fecha 23/12/2026 acima de R$ 14,93 (fechamento de 15/12)",
-   "conferir_em": "2026-12-23",
-   "observacao": "Viés mantido na Ed_19, Ed_20 e Ed_21. BBAS3 fechou 18/12 em R$ 15,13 (−0,26%).",
-   "categoria": "gatilho",
-   "pagina": 7
-  },
-  {
-   "origem": "Ed_18_12_26_TA",
-   "tipo": "gatilho_semana",
-   "categoria": "gatilho",
-   "pagina": 7,
-   "ativo": "PETR4",
-   "vies": "alta leve",
-   "regra": "PETR4 fecha 21/12/2026 acima de R$ 40,09 (fechamento de 17/12)",
-   "conferir_em": "2026-12-21",
-   "observacao": "Viés mantido na Ed_19, Ed_20 e Ed_21 (gatilho do dia em 21/12, data-com). PETR4 fechou 18/12 em R$ 40,69 (+1,50%)."
-  },
-  {
-   "origem": "Ed_19_12_26_TA",
-   "tipo": "cripto",
-   "categoria": "cripto",
-   "pagina": 6,
-   "ativo": "BTC",
-   "vies": "baixa leve",
-   "regra": "BTC abaixo de US$ 47.033 na leitura de terça-feira, 22/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
-   "conferir_em": "2026-12-22"
+   "observacao": "Viés de baixa leve reafirmado na Ed_19, Ed_20, Ed_21 e Ed_22 (gatilho da semana de 21 a 23/12)."
   },
   {
    "origem": "Ed_20_12_26_TA",
@@ -61,26 +29,6 @@
   },
   {
    "origem": "Ed_21_12_26_TA",
-   "tipo": "palpite_vies",
-   "categoria": "palpite",
-   "pagina": 2,
-   "ativo": "Ibovespa",
-   "vies": "alta leve",
-   "regra": "Viés de alta: Ibovespa fecha 21/12/2026 acima de 165.061,41 (fechamento de 18/12)",
-   "conferir_em": "2026-12-21"
-  },
-  {
-   "origem": "Ed_21_12_26_TA",
-   "tipo": "palpite_faixa",
-   "categoria": "palpite",
-   "pagina": 2,
-   "ativo": "Ibovespa",
-   "vies": "alta leve",
-   "regra": "Ibovespa fecha 21/12/2026 entre 163.800 e 166.800 pontos",
-   "conferir_em": "2026-12-21"
-  },
-  {
-   "origem": "Ed_21_12_26_TA",
    "tipo": "cripto",
    "categoria": "cripto",
    "pagina": 6,
@@ -89,6 +37,37 @@
    "regra": "BTC abaixo de US$ 45.915 na leitura de quinta-feira, 24/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
    "conferir_em": "2026-12-24",
    "observacao": "BTC a US$ 45.915 às 3h27 de 21/12 (CoinGlass via Aktualita)."
+  },
+  {
+   "origem": "Ed_22_12_26_TA",
+   "tipo": "palpite_vies",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Viés de baixa: Ibovespa fecha 22/12/2026 abaixo de 167.388,41 (fechamento de 21/12)",
+   "conferir_em": "2026-12-22"
+  },
+  {
+   "origem": "Ed_22_12_26_TA",
+   "tipo": "palpite_faixa",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Ibovespa fecha 22/12/2026 entre 165.700 e 168.700 pontos",
+   "conferir_em": "2026-12-22"
+  },
+  {
+   "origem": "Ed_22_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 44.899 na leitura de sexta-feira, 25/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-25",
+   "observacao": "BTC a US$ 44.899 às 2h43 de 22/12 (CoinGlass)."
   }
  ],
  "nao_pontuam": [
@@ -96,7 +75,9 @@
   "Inflação/IPCA-15: viés de hoje neutro (o viés de baixa de 15/12 continua pendente)",
   "Ibovespa/Orçamento e RPM 17/12: viés neutro (Ed_16 e Ed_17)",
   "LPR da China, Focus e confiança do consumidor (21 e 22/12): sem direção, só na agenda (Ed_20)",
-  "Focus, votações da Câmara e confiança do consumidor (21 e 22/12): sem direção, só na agenda (Ed_21)"
+  "Focus, votações da Câmara e confiança do consumidor (21 e 22/12): sem direção, só na agenda (Ed_21)",
+  "Conference Board, confiança do consumidor da FGV, plenário do STF sobre a reforma tributária e promessa da Guarda Revolucionária (22/12): sem direção ou sem data, só na agenda e no radar (Ed_22)",
+  "PETR4 negociando ex-proventos em 22/12: desconto contábil, não virou gatilho (Ed_22)"
  ],
  "conferidos": [
   {
@@ -215,13 +196,82 @@
    "numero_real": "BTC a US$ 45.915 às 3h27 de 21/12 (horário de Brasília), com mínima de 24 horas de US$ 45.358 (CoinGlass via Aktualita); acima da régua de US$ 44.823",
    "resultado": "erro",
    "conferido_em": "2026-12-21"
+  },
+  {
+   "origem": "Ed_18_12_26_TA",
+   "tipo": "gatilho_semana",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "PETR4",
+   "vies": "alta leve",
+   "regra": "PETR4 fecha 21/12/2026 acima de R$ 40,09 (fechamento de 17/12)",
+   "conferir_em": "2026-12-21",
+   "observacao": "Viés mantido na Ed_19, Ed_20 e Ed_21 (gatilho do dia em 21/12, data-com). PETR4 fechou 18/12 em R$ 40,69 (+1,50%).",
+   "numero_real": "PETR4 fechou 21/12 em R$ 41,57 (+2,16%), 3,69% acima da régua de R$ 40,09 (SpaceMoney, The Rio Times)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-22"
+  },
+  {
+   "origem": "Ed_21_12_26_TA",
+   "tipo": "palpite_vies",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "alta leve",
+   "regra": "Viés de alta: Ibovespa fecha 21/12/2026 acima de 165.061,41 (fechamento de 18/12)",
+   "conferir_em": "2026-12-21",
+   "numero_real": "Ibovespa fechou 21/12 em 167.388,41 (+1,41%) (Estadão Conteúdo via Paipee; SpaceMoney)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-22"
+  },
+  {
+   "origem": "Ed_21_12_26_TA",
+   "tipo": "palpite_faixa",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "alta leve",
+   "regra": "Ibovespa fecha 21/12/2026 entre 163.800 e 166.800 pontos",
+   "conferir_em": "2026-12-21",
+   "numero_real": "Ibovespa fechou 21/12 em 167.388,41 (+1,41%), 588 pontos acima do teto de 166.800 (Estadão Conteúdo via Paipee; SpaceMoney)",
+   "resultado": "erro",
+   "conferido_em": "2026-12-22"
+  },
+  {
+   "origem": "Ed_19_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 47.033 na leitura de terça-feira, 22/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-22",
+   "numero_real": "BTC a US$ 44.750 às 5h01 de 22/12 (horário de Brasília) (FX Leaders, 08:01 UTC); às 2h43, US$ 44.899,2 (CoinGlass)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-22"
+  },
+  {
+   "origem": "Ed_16_12_26_TA",
+   "tipo": "gatilho_semana",
+   "ativo": "BBAS3",
+   "vies": "alta leve",
+   "regra": "BBAS3 fecha 23/12/2026 acima de R$ 14,93 (fechamento de 15/12)",
+   "conferir_em": "2026-12-23",
+   "observacao": "Viés mantido na Ed_19, Ed_20 e Ed_21. BBAS3 fechou 18/12 em R$ 15,13 (−0,26%).",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "numero_real": "Viés virou neutro na Ed_22_12_26_TA; pendente encerrado antes do prazo pelo último fechamento: BBAS3 fechou 21/12 em R$ 14,93 (−1,32%), igual à régua, sem ficar acima dela (SpaceMoney)",
+   "resultado": "erro",
+   "conferido_em": "2026-12-22",
+   "encerrado_antes": "virada de viés para neutro"
   }
  ],
  "historico": [],
- "aproveitamento_mes": "50%",
- "ultimo_resultado": "Bitcoin de 21/12: errou",
- "comentario": "Empatei em 5 a 5. Nem o VAR teria coragem de revisar esse placar.",
+ "aproveitamento_mes": "53%",
+ "ultimo_resultado": "Direção do Ibovespa de 21/12: acertou",
+ "comentario": "Acertei a direção e errei a faixa por 588 pontos: sei para onde vai o ônibus, só não sei em que ponto ele para.",
  "erratas": [
-  "Ed_19_12_26_TA: dólar de 18/12 fechou a R$ 5,659 (−0,32%), não R$ 5,660 (−0,31%); máxima do Ibovespa em 18/12 foi 165.225, não 165.255 (InfoMoney e B3). Publicada na Ed_20_12_26_TA."
+  "Ed_19_12_26_TA: dólar de 18/12 fechou a R$ 5,659 (−0,32%), não R$ 5,660 (−0,31%); máxima do Ibovespa em 18/12 foi 165.225, não 165.255 (InfoMoney e B3). Publicada na Ed_20_12_26_TA.",
+  "Ed_21_12_26_TA: o Nikkei de 21/12 fechou em 61.438,76 (+1,58%), não em 60.993 (+0,84%), leitura anterior ao fechamento (Ad-hoc News, HK MoneyClub). Publicada na Ed_22_12_26_TA."
  ]
 }
