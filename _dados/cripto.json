@@ -1,111 +1,111 @@
 {
- "gerado": "2026-12-21T06:50-03:00",
- "fonte_precos": "Coinpaprika, 21/12 às 4h57 (Brasília)",
- "fonte_medo": "alternative.me (valor de 21/12 conferido em FinanceFeeds e TokenPost)",
+ "gerado": "2026-12-22T06:45-03:00",
+ "fonte_precos": "Coinpaprika, 22/12 às 6h09 (Brasília)",
+ "fonte_medo": "alternative.me (valor de 22/12 conferido em FinanceFeeds e KuCoin)",
  "medo_ganancia": {
-  "valor": 14,
+  "valor": 12,
   "rotulo": "Medo extremo",
-  "data": "21/12/2026",
+  "data": "22/12/2026",
   "serie": [
-   5,
    6,
    5,
    8,
    10,
    12,
    13,
-   14
+   14,
+   12
   ]
  },
  "top10": [
   {
    "s": "BTC",
    "n": "Bitcoin",
-   "p": 45948.04,
-   "mc": 924680000000,
-   "d24": -1.3,
-   "d7": -2.29,
+   "p": 45502.08,
+   "mc": 915700000000,
+   "d24": 0.47,
+   "d7": 1.22,
    "stable": false
   },
   {
    "s": "ETH",
    "n": "Ethereum",
-   "p": 1522.59,
-   "mc": 186250000000,
-   "d24": -1.84,
-   "d7": 3.31,
+   "p": 1473.5,
+   "mc": 180250000000,
+   "d24": -1.47,
+   "d7": 7.12,
    "stable": false
   },
   {
    "s": "BNB",
    "n": "BNB",
-   "p": 447.32,
-   "mc": 58830000000,
-   "d24": -0.9,
-   "d7": 0.38,
+   "p": 443.57,
+   "mc": 58330000000,
+   "d24": 0.08,
+   "d7": 4.14,
    "stable": false
   },
   {
    "s": "XRP",
    "n": "XRP",
-   "p": 0.7704,
-   "mc": 49110000000,
-   "d24": -1.56,
-   "d7": -1.03,
+   "p": 0.7472,
+   "mc": 47630000000,
+   "d24": -1.9,
+   "d7": 0.6,
    "stable": false
   },
   {
    "s": "SOL",
    "n": "Solana",
-   "p": 59.06,
-   "mc": 35190000000,
-   "d24": -1.12,
-   "d7": 2.86,
+   "p": 57.48,
+   "mc": 34260000000,
+   "d24": -0.95,
+   "d7": 3.74,
    "stable": false
   },
   {
    "s": "TRX",
    "n": "TRON",
-   "p": 0.28,
-   "mc": 26630000000,
-   "d24": -1.1,
-   "d7": 0.78,
+   "p": 0.2777,
+   "mc": 26410000000,
+   "d24": -0.26,
+   "d7": 0.14,
    "stable": false
   },
   {
    "s": "HYPE",
    "n": "Hyperliquid",
-   "p": 66.75,
-   "mc": 15710000000,
-   "d24": 0.58,
-   "d7": 8.53,
+   "p": 64.74,
+   "mc": 15230000000,
+   "d24": -2.21,
+   "d7": 7.48,
    "stable": false
   },
   {
    "s": "ZEC",
    "n": "Zcash",
-   "p": 652.19,
-   "mc": 10650000000,
-   "d24": -2.65,
-   "d7": -7.86,
+   "p": 610.21,
+   "mc": 10440000000,
+   "d24": -5.88,
+   "d7": -1.43,
    "stable": false
   },
   {
    "s": "LEO",
    "n": "LEO Token",
-   "p": 8.9,
-   "mc": 8190000000,
-   "d24": 0.01,
-   "d7": -6.65,
+   "p": 9.18,
+   "mc": 8450000000,
+   "d24": 3.19,
+   "d7": -3.45,
    "stable": false
   },
   {
    "s": "DOGE",
    "n": "Dogecoin",
-   "p": 0.04848,
-   "mc": 7620000000,
-   "d24": -3.23,
-   "d7": 1.99,
+   "p": 0.04763,
+   "mc": 7490000000,
+   "d24": -0.62,
+   "d7": 6.47,
    "stable": false
   }
  ],
@@ -116,25 +116,25 @@
  },
  "analise": [
   {
-   "titulo": "Repique do fim de semana some e o bitcoin volta aos US$ 45 mil",
+   "titulo": "Bitcoin volta aos US$ 45,5 mil, mas cada repique para mais baixo",
    "texto": [
-    "Às 4h57 de Brasília desta segunda (21), o bitcoin valia US$ 45.948, queda de 1,30% em 24 horas e de 2,29% em sete dias. No domingo (20) ele chegou a US$ 47.450 e, em 50 minutos, voltou a US$ 45.900. Na madrugada de hoje, na Ásia, bateu US$ 45.391 na Binance. O fechamento semanal de domingo, US$ 46.443, ficou só US$ 14 acima do pior fechamento semanal do ano (US$ 46.429, em 6/12).",
-    "A alta de sexta e sábado veio de vendidos obrigados a recomprar, não de dinheiro novo. Agora a conta virou para o outro lado: em 24 horas, a CoinGlass somou US$ 140,6 milhões em liquidações de contratos de bitcoin, US$ 97,1 milhões de quem apostava na alta. Foi a décima semana de queda em onze. No ano, o bitcoin cai cerca de 48% e está 63,6% abaixo do recorde de US$ 126.173 (06/10/2025)."
+    "Às 6h09 de Brasília desta terça (22), o bitcoin valia US$ 45.502, alta de 0,47% em 24 horas e de 1,22% em sete dias (Coinpaprika). A segunda foi ruim: abriu a US$ 46.443 e fechou o dia (horário de Londres) a US$ 45.048, queda de 3%, o pior fechamento diário desde 17/12 (Binance, via FinanceFeeds). Na madrugada, a mínima de 24 horas foi US$ 44.414 (CoinGlass).",
+    "O desenho preocupa mais que o preço. Cada repique de dezembro parou num ponto mais baixo que o anterior: US$ 47.450 no domingo (20) não segurou nem um dia. Alex Kuptsikevich, da FxPro, contou o \"terceiro topo local mais baixo desde 9 de dezembro\" (CoinDesk). O índice de medo e ganância caiu de 14 para 12, medo extremo. Medo extremo há semanas e o preço sem reagir: ninguém está com pressa de comprar o desconto."
    ]
   },
   {
-   "titulo": "ETFs, juro e computação quântica seguram o preço",
+   "titulo": "ETF vendendo, Strategy comprando e o PCE na porta",
    "texto": [
-    "Nos ETFs de bitcoin à vista dos EUA, a sexta (18) trouxe entrada de US$ 12,6 milhões, a primeira em sete pregões. Pouco: a semana fechou com saída de US$ 902 milhões, e dezembro já soma US$ 1,71 bilhão de saída (Farside). O juro não ajuda. Os contratos futuros dão 84% de chance de o Fed subir a taxa em janeiro (CME FedWatch), e o PCE sai na quarta (23).",
-    "Há ainda um tema novo na mesa: computação quântica. A VanEck estima que 6,6 milhões de bitcoins, cerca de um terço da oferta, estão em endereços com a chave pública já exposta, e nove desenvolvedores prometeram propostas de assinatura resistente a esse tipo de máquina até o fim de janeiro. Ninguém apontou um ataque concreto, mas o assunto virou mais um motivo para o investidor grande esperar. Na sexta (25), às 5h, vencem US$ 12,37 bilhões em opções de bitcoin: Natal com pouca gente na mesa e preço solto para os dois lados."
+    "Os ETFs de bitcoin à vista dos EUA perderam US$ 216,6 milhões na segunda (21), com IBIT (−US$ 102 milhões) e FBTC (−US$ 100,8 milhões) à frente. Foram sete saídas em oito pregões, cerca de US$ 1,36 bilhão desde 10/12 (Farside, via The Crypto Basic). Do outro lado, a Strategy informou em 21/12 a compra de 1.500 BTC entre 14 e 20/12, a US$ 45.551 em média. É compra de uma empresa só; o fluxo dos fundos pesa mais.",
+    "O pano de fundo também não ajuda. O juro de 10 anos dos EUA passou de 5% (5,013% em 21/12) e o Congresso americano aprovou novas restrições à venda de chips para a China, o que derrubou as fabricantes de chips na Ásia nesta madrugada (CoinDesk). Na quarta (23), às 10h30 de Brasília, saem o PCE de novembro e o PIB do 3º trimestre. E na sexta (25) vencem cerca de US$ 9,9 bilhões em opções de bitcoin, com a maior aposta de baixa concentrada em US$ 40 mil (CoinDesk). Com feriado e pouco volume, qualquer número fora do esperado mexe forte."
    ]
   }
  ],
  "observar": [
-  "US$ 45.391: mínima de hoje (21/12, Binance). Abaixo dela, US$ 43.818 (mínima de 18/12) e US$ 42.507 (mínima da semana passada).",
-  "US$ 47.450: máxima de domingo (20/12). Acima dela, US$ 47.601, a abertura da semana passada.",
-  "Segunda (21/12): fluxo dos ETFs e relatório semanal da Strategy.",
-  "Quarta (23/12, 10h30 de Brasília): PCE e PIB dos EUA. Sexta (25/12, 5h): vencimento de US$ 12,37 bilhões em opções."
+  "US$ 44.414, mínima das últimas 24 horas (CoinGlass, 22/12), e US$ 43.818, mínima de 18/12: os suportes.",
+  "US$ 46.066, máxima de 24 horas, e US$ 47.450, máxima de 20/12: as resistências.",
+  "ETFs de bitcoin à vista: saída de US$ 216,6 milhões em 21/12, a sétima em oito pregões.",
+  "PCE e PIB dos EUA na quarta (23/12), às 10h30; juro de 10 anos acima de 5%."
  ],
- "fontes": "Coinpaprika (preços, 21/12 às 4h57), CoinGlass via Aktualita (máxima, mínima e liquidações, 21/12), FinanceFeeds com dados da Binance, Farside e CME FedWatch (21/12), Bitcoin.com News (fechamento semanal, 21/12), VanEck ChainCheck (computação quântica, 17/12), CoinDesk via BitcoinWorld (vencimento de opções), alternative.me via FinanceFeeds e TokenPost (medo e ganância, 21/12). Texto do Araque."
+ "fontes": "Coinpaprika (22/12, 6h09); alternative.me via FinanceFeeds e KuCoin (22/12); Farside via The Crypto Basic (fluxo de 21/12); CoinDesk (22/12); FinanceFeeds com dados da Binance e registro da Strategy (21–22/12); CoinGlass (22/12, 2h43). Texto do Araque."
 }

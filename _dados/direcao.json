@@ -1,8 +1,8 @@
 {
  "titulo": "Análise de resultados 4T26 — direção estimada para o dia seguinte ao balanço",
- "conferido_em": "18/12/2026",
- "versao": "1.2",
- "base": "Banco de dados 4T26 v14.2 (18/12/2026), lido só para consulta; pesquisas próprias de 18/12/2026.",
+ "conferido_em": "21/12/2026",
+ "versao": "1.3",
+ "base": "Banco de dados 4T26 v14.3 (dados_21-12-2026.json, 21/12/2026), lido só para consulta; pesquisas próprias de 21/12/2026.",
  "metodo": {
   "blocos": {
    "A": "Resultado esperado (vs 3T26 e 4T25)",
@@ -79,23 +79,24 @@
   "vespera": "Na véspera entram: consenso publicado, horário da divulgação (se sair durante o pregão, a janela da operação muda), alta ou queda da ação nos 5 pregões anteriores (subida forte aumenta o risco de queda no fato), reação do ADR em Nova York quando houver e movimento esperado pelo preço das opções no vencimento mais próximo (quando a opção tiver liquidez).",
   "gaps": "Histórico de gaps: nos últimos 6 a 8 balanços, quantas vezes a ação abriu em alta e em baixa e o tamanho médio do gap. Montado aos poucos pela tarefa, começando pelas ações com balanço mais próximo.",
   "eventos": "Fato já anunciado antes do balanço (provento, recompra, capex, venda de ativo) vale • porque tende a estar no preço; contam os eventos que saem junto com o balanço: guidance, proventos do período, provisões e baixas contábeis.",
-  "pesos_motivo": "Versão 1.2: o que mais move a ação no dia do balanço é a surpresa contra o que o mercado esperava (lucro e receita) e o guidance; dívida e valuation pesam pouco no gap. Por isso A (resultado), E (expectativa) e F (eventos) ganharam peso e C e D perderam."
+  "pesos_motivo": "Versão 1.2: o que mais move a ação no dia do balanço é a surpresa contra o que o mercado esperava (lucro e receita) e o guidance; dívida e valuation pesam pouco no gap. Por isso A (resultado), E (expectativa) e F (eventos) ganharam peso e C e D perderam.",
+  "arredondamento": "Médias dos blocos sem arredondar; nota = soma × 5 com uma casa decimal; meia casa exata (ex.: 3,25) arredonda para longe do zero."
  },
  "macro": [
   {
    "tema": "Dólar médio",
-   "fato": "4T26 ≈ R$ 5,45–5,55 (out ≈R$ 5,0–5,4; nov R$ 5,68; dez ≈R$ 5,6–5,8) contra R$ 5,14 no 3T26 (+6% a +8%) e ≈R$ 5,40 no 4T25 (+1% a +3%).",
-   "fonte": "Release 3T26 da WEG (R$ 5,14); BCB/Banco de dados (nov e dez)"
+   "fato": "4T26 ≈ R$ 5,45–5,55 (out ≈R$ 5,0–5,4; nov R$ 5,68; dez entre R$ 5,57 e R$ 5,78, com R$ 5,659 em 18/12 e ≈R$ 5,68 em 21/12) contra R$ 5,14 no 3T26 (+6% a +8%) e ≈R$ 5,40 no 4T25 (+1% a +3%).",
+   "fonte": "Release 3T26 da WEG (R$ 5,14); BCB/Banco de dados v14.3 (21/12)"
   },
   {
    "tema": "Brent",
-   "fato": "Média do 4T26 ≈ US$ 92–95 (out muito alto, nov ≈90, dez 83–90) contra ≈US$ 97 no 3T26 (−2% a −5%) e ≈US$ 63 no 4T25 (+45% a +50%). Em reais, o barril fica estável ou um pouco acima do 3T26.",
-   "fonte": "Banco de dados; InfoMoney; Investing"
+   "fato": "Média do 4T26 ≈ US$ 92–95 (out muito alto, nov ≈90, dez 83–90) contra ≈US$ 97 no 3T26 (−2% a −5%) e ≈US$ 63 no 4T25 (+45% a +50%). US$ 90,02 em 18/12 (semana +6,2%) e ≈US$ 90 em 21/12, com novos ataques em Ormuz e ao porto saudita de Jazan (20/12).",
+   "fonte": "Banco de dados v14.3 (21/12); InfoMoney; Investing"
   },
   {
    "tema": "Minério de ferro",
-   "fato": "≈US$ 87–90/t no 4T26, mínima de 4–5 anos (Dalian 622,5 iuanes em 15/12) contra US$ 96,9 no 3T26 (−8% a −10%). A Vale realizou US$ 85,1 no 3T26 e US$ 95,4 no 4T25.",
-   "fonte": "Release 3T26 da Vale; Banco de dados"
+   "fato": "Dalian a 614,5 iuanes em 21/12, menor nível desde novembro de 2022; ≈US$ 85–90/t no 4T26 contra US$ 96,9 no 3T26 (−8% a −10%). Ferro-gusa na China na menor produção em 9 meses e estoques nos portos em alta. A Vale realizou US$ 85,1 no 3T26 e US$ 95,4 no 4T25.",
+   "fonte": "Release 3T26 da Vale; InfoMoney, Reuters/Kitco via Banco de dados v14.3"
   },
   {
    "tema": "Celulose (fibra curta, China)",
@@ -103,9 +104,14 @@
    "fonte": "Suzano 3T26; Banco de dados"
   },
   {
-   "tema": "Selic",
-   "fato": "13,75% o trimestre inteiro (corte em 16/09; manutenção em 04/11 e 09/12). Média do 3T26 ≈14%; 4T25 em 15%. O Relatório de Política Monetária (17/12) vê 13,75% até ago/2027 e corta o PIB de 2027 para 0,7%.",
-   "fonte": "Copom; Metrópoles 04/11; Banco de dados"
+   "tema": "Aço nos EUA",
+   "fato": "Nucor (17/12) e Steel Dynamics (16/12) projetam lucro do 4T26 acima do 3T26 (+16% e +5%), com preço médio do aço em alta e carteira de pedidos forte.",
+   "fonte": "Nucor e Steel Dynamics (PR Newswire)"
+  },
+  {
+   "tema": "Selic e juros futuros",
+   "fato": "Selic de 13,75% o trimestre inteiro (média do 3T26 ≈14%; 4T25 em 15%). Juros futuros (DI jan/31) a 13,66% em 18/12 e ≈13,76% em 21/12. Focus de 21/12: Selic de 12,75% no fim de 2027 (era 13%), IPCA 2027 de 5,38% e PIB 2027 de 0,60%. Próximo Copom em 26–27/01.",
+   "fonte": "Copom; Focus (21/12); Banco de dados v14.3"
   },
   {
    "tema": "Volume da B3",
@@ -114,34 +120,34 @@
   },
   {
    "tema": "Ibovespa",
-   "fato": "165.026 em 17/12: −7,5% em dezembro (178.348 em 30/11) e +2,4% em 2026. Muitas ações do estudo caíram 10% a 20% em dezembro, o que baixa a barra para o balanço.",
-   "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+   "fato": "165.061 em 18/12: −7,45% em dezembro (178.348 em 30/11) e +2,44% em 2026; 166.466 (+0,85%) às 11h de 21/12. Muitas ações do estudo caíram 10% a 20% em dezembro, o que baixa a barra para o balanço.",
+   "fonte": "Banco de dados v14.3 (21/12)"
   },
   {
    "tema": "Fed e fluxo",
-   "fato": "Fed subiu os juros em 09/12 (4,00–4,25%) e o mercado vê 85% de nova alta em 27/01. Treasury de 10 anos perto de 5%. Pesa no fluxo estrangeiro para o Brasil.",
-   "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+   "fato": "Fed subiu os juros em 09/12 (4,00–4,25%) e o mercado vê ≈83% de nova alta em 27/01; Treasury de 10 anos de volta a ≈5,0% em 21/12; PCE de novembro sai em 23/12. Estrangeiros tiraram R$ 16,6 bi da B3 em dezembro até 14/12 (saldo do ano caiu para R$ 6,3 bi).",
+   "fonte": "Banco de dados v14.3; JPMorgan via InfoMoney/brapi.dev (18/12)"
   }
  ],
  "ranking": [
   {
    "pos": 1,
    "ticker": "GGBR4",
-   "nota": 3.5,
+   "nota": 3.6,
    "direcao": "alta",
    "conviccao": "média"
   },
   {
    "pos": 2,
    "ticker": "PRIO3",
-   "nota": 3.2,
+   "nota": 3.3,
    "direcao": "alta",
    "conviccao": "média"
   },
   {
    "pos": 3,
    "ticker": "SUZB3",
-   "nota": 3.2,
+   "nota": 3.3,
    "direcao": "alta",
    "conviccao": "média"
   },
@@ -155,7 +161,7 @@
   {
    "pos": 5,
    "ticker": "B3SA3",
-   "nota": 1.8,
+   "nota": 1.7,
    "direcao": "neutro",
    "conviccao": "—"
   },
@@ -182,15 +188,15 @@
   },
   {
    "pos": 9,
-   "ticker": "BBDC4",
+   "ticker": "CEAB3",
    "nota": 1.0,
    "direcao": "neutro",
    "conviccao": "—"
   },
   {
    "pos": 10,
-   "ticker": "CEAB3",
-   "nota": 1.0,
+   "ticker": "ITUB4",
+   "nota": 0.9,
    "direcao": "neutro",
    "conviccao": "—"
   },
@@ -203,15 +209,15 @@
   },
   {
    "pos": 12,
-   "ticker": "LREN3",
-   "nota": 0.6,
+   "ticker": "BBDC4",
+   "nota": 0.7,
    "direcao": "neutro",
    "conviccao": "—"
   },
   {
    "pos": 13,
-   "ticker": "ITUB4",
-   "nota": 0.5,
+   "ticker": "LREN3",
+   "nota": 0.6,
    "direcao": "neutro",
    "conviccao": "—"
   },
@@ -246,7 +252,7 @@
   {
    "pos": 18,
    "ticker": "MDNE3",
-   "nota": -0.2,
+   "nota": -0.3,
    "direcao": "neutro",
    "conviccao": "—"
   },
@@ -280,22 +286,22 @@
   },
   {
    "pos": 23,
-   "ticker": "BBAS3",
-   "nota": -0.8,
-   "direcao": "neutro",
-   "conviccao": "—"
-  },
-  {
-   "pos": 24,
    "ticker": "ABEV3",
    "nota": -0.8,
    "direcao": "neutro",
    "conviccao": "—"
   },
   {
-   "pos": 25,
+   "pos": 24,
    "ticker": "RAPT4",
-   "nota": -1.2,
+   "nota": -0.9,
+   "direcao": "neutro",
+   "conviccao": "—"
+  },
+  {
+   "pos": 25,
+   "ticker": "BBAS3",
+   "nota": -1.4,
    "direcao": "neutro",
    "conviccao": "—"
   },
@@ -342,23 +348,28 @@
    "setor": "Siderurgia (Brasil e EUA)",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ fev–mar/2027 (a confirmar)",
-   "preco_referencia": 24.02,
-   "preco_data": "17/12 (fech.)",
-   "nota": 3.5,
+   "preco_referencia": 24.31,
+   "preco_data": "18/12 (fech.)",
+   "nota": 3.6,
    "direcao": "alta",
    "conviccao": "média",
    "cobertura": "boa",
-   "resumo": "A Nucor, maior siderúrgica dos EUA, prevê lucro do 4T26 16% acima do 3T26 com preço do aço mais alto: bom sinal para a Gerdau América do Norte (76% do EBITDA), que ainda ganha com o dólar mais alto.",
+   "resumo": "Duas prévias americanas positivas: Nucor (+16%) e Steel Dynamics (+5%) projetam lucro do 4T26 acima do 3T26 com aço mais caro; bom sinal para a Gerdau América do Norte (76% do EBITDA), que ainda ganha com o dólar mais alto.",
    "blocos": {
     "A": {
      "nome": "Resultado esperado (vs 3T26 e 4T25)",
      "peso": 0.3,
-     "media": 0.67,
+     "media": 0.75,
      "itens": [
       {
        "sinal": "✔",
        "fato": "Nucor projetou em 17/12 lucro de US$ 6,70–6,80 por ação no 4T26, contra US$ 5,80 no 3T26 (+16%), com preços mais altos nas usinas: sinal para a operação da Gerdau na América do Norte (76% do EBITDA).",
        "fonte": "Nucor (PR Newswire, 17/12)"
+      },
+      {
+       "sinal": "✔",
+       "fato": "Steel Dynamics projetou em 16/12 lucro de US$ 5,51–5,55 por ação no 4T26, contra US$ 5,26 no 3T26 (+5%), com preço médio do aço em alta e margens maiores: segunda prévia americana positiva, depois da Nucor.",
+       "fonte": "Steel Dynamics (PR Newswire, 16/12)"
       },
       {
        "sinal": "•",
@@ -420,8 +431,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−8,7% em dezembro: barra mais baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−8% em dezembro: barra mais baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -438,8 +449,8 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
-   "motivo": "A Nucor, maior siderúrgica dos EUA, prevê lucro do 4T26 16% acima do 3T26 com preço do aço mais alto: bom sinal para a Gerdau América do Norte (76% do EBITDA), que ainda ganha com o dólar mais alto.",
+   "conferido_em": "21/12/2026",
+   "motivo": "Duas prévias americanas positivas: Nucor (+16%) e Steel Dynamics (+5%) projetam lucro do 4T26 acima do 3T26 com aço mais caro; bom sinal para a Gerdau América do Norte (76% do EBITDA), que ainda ganha com o dólar mais alto.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": "GGB (NYSE)",
@@ -454,9 +465,9 @@
    "setor": "Petróleo",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 56.15,
-   "preco_data": "17/12 (fech.)",
-   "nota": 3.2,
+   "preco_referencia": 55.35,
+   "preco_data": "18/12 (fech.)",
+   "nota": 3.3,
    "direcao": "alta",
    "conviccao": "média",
    "cobertura": "boa",
@@ -532,8 +543,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−11% em dezembro: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−12% em dezembro: barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -550,7 +561,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Produção e vendas acima do 3T26 com o barril estável em reais; contra o 4T25, o salto é grande.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -566,9 +577,9 @@
    "setor": "Celulose (exportadora)",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ fev/2027 (a confirmar)",
-   "preco_referencia": 46.67,
-   "preco_data": "17/12 (fech.)",
-   "nota": 3.2,
+   "preco_referencia": 47.5,
+   "preco_data": "18/12 (fech.)",
+   "nota": 3.3,
    "direcao": "alta",
    "conviccao": "média",
    "cobertura": "boa",
@@ -639,8 +650,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−12% em dezembro: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−10% em dezembro: barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -657,7 +668,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "A própria Suzano disse que o 4T26 é o trimestre mais forte do ano: preço, volume e câmbio juntos.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -673,8 +684,8 @@
    "setor": "Construção (econômico)",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 26.98,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 26.52,
+   "preco_data": "18/12 (fech.)",
    "nota": 2.9,
    "direcao": "alta",
    "conviccao": "baixa",
@@ -758,8 +769,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "FGTS subiu os tetos das Faixas 1 e 2 do MCMV (+7%) e cortou os juros da Faixa 3 (17/12).",
-       "fonte": "InfoMoney (17/12)"
+       "fato": "FGTS cortou os juros do MCMV (Faixa 3 de 8,16% para 7,5% a.a.; parte da Faixa 4 de 10% para 9%) e subiu o teto das Faixas 1 e 2 para R$ 290 mil (17/12); Cury citada entre as beneficiadas.",
+       "fonte": "InfoMoney (17/12 e 21/12)"
       },
       {
        "sinal": "•",
@@ -769,7 +780,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Lucro recorde, caixa líquido e mudanças no MCMV a favor; a prévia operacional de janeiro antecipa o balanço.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -785,13 +796,13 @@
    "setor": "Bolsa",
    "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fim de fev/2027 (a confirmar)",
-   "preco_referencia": 15.08,
-   "preco_data": "17/12 (fech.)",
-   "nota": 1.8,
+   "preco_referencia": 15.23,
+   "preco_data": "18/12 (fech.)",
+   "nota": 1.7,
    "direcao": "neutro",
    "conviccao": "—",
    "cobertura": "boa",
-   "resumo": "Volume de outubro e novembro muito acima do 3T26 e do 4T25: a receita do 4T26 tende a surpreender para cima.",
+   "resumo": "Volume de outubro e novembro muito acima do 3T26 e do 4T25 puxa a receita; o JCP extraordinário já anunciado tira parte da surpresa de proventos.",
    "blocos": {
     "A": {
      "nome": "Resultado esperado (vs 3T26 e 4T25)",
@@ -858,8 +869,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "Caiu ≈12,6% em dezembro mesmo com volume forte: o mercado não está pagando o trimestre.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "Caiu 12% em dezembro mesmo com volume forte: o mercado não está pagando o trimestre.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       },
       {
        "sinal": "✘",
@@ -871,7 +882,7 @@
     "F": {
      "nome": "Eventos",
      "peso": 0.2,
-     "media": 0.5,
+     "media": 0.33,
      "itens": [
       {
        "sinal": "•",
@@ -882,12 +893,17 @@
        "sinal": "✔",
        "fato": "Payout de 90% a 110% do lucro: resultado maior vira provento maior.",
        "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      },
+      {
+       "sinal": "•",
+       "fato": "JCP de R$ 925 mi (R$ 0,186 por ação, com R$ 500 mi extraordinários; data-com 30/12, pagamento 13/01). Já anunciado antes do balanço: tende a estar no preço.",
+       "fonte": "Sago Investimentos via Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     }
    },
-   "conferido_em": "18/12/2026",
-   "motivo": "Volume de outubro e novembro muito acima do 3T26 e do 4T25: a receita do 4T26 tende a surpreender para cima.",
+   "conferido_em": "21/12/2026",
+   "motivo": "Volume de outubro e novembro muito acima do 3T26 e do 4T25 puxa a receita; o JCP extraordinário já anunciado tira parte da surpresa de proventos.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
@@ -902,8 +918,8 @@
    "setor": "Petróleo (estatal)",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 40.09,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 40.69,
+   "preco_data": "18/12 (fech.; brapi.dev / Visno Invest)",
    "nota": 1.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -985,8 +1001,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−4% em dezembro; segue o Brent.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−3% em dezembro; segue o Brent.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -1002,13 +1018,13 @@
       },
       {
        "sinal": "✘",
-       "fato": "Risco político na política de preços e no plano 2027–31.",
+       "fato": "Risco político na política de preços e no plano 2027–31. Em 18/12 saiu a 3ª sentença arbitral favorável na CAM (ação de minoritários).",
        "fonte": "Banco de dados 4T26 v14.2 (18/12)"
       }
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Produção recorde e exportações empurradas para o 4T26 com o barril estável em reais; o risco é o diesel sem reajuste e a variação cambial da dívida.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -1024,8 +1040,8 @@
    "setor": "Imobiliário de alta renda",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fim de mar/2027 (a confirmar)",
-   "preco_referencia": 9.74,
-   "preco_data": "17/12 (fech.; lista do Dados de Mercado)",
+   "preco_referencia": 9.49,
+   "preco_data": "18/12 (fech.)",
    "nota": 1.2,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1102,8 +1118,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−10% em dezembro: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−13% em dezembro: barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       },
       {
        "sinal": "✘",
@@ -1125,7 +1141,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Trimestre sazonalmente forte para shoppings e hotelaria e caixa reforçado pela 2ª parcela da venda ao FII; a contabilização dessa venda é a dúvida.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -1141,8 +1157,8 @@
    "setor": "Holding (Itaú)",
    "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "fev/2027 (depois do Itaú)",
-   "preco_referencia": 12.67,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 12.68,
+   "preco_data": "18/12 (fech.)",
    "nota": 1.1,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1209,8 +1225,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "Caiu ≈12% em dezembro: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "Caiu 12% em dezembro: barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       },
       {
        "sinal": "•",
@@ -1242,128 +1258,11 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Espelha o Itaú com uma semana de atraso; o balanço do Itaú já terá sido precificado.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
-    "gaps_historicos": null,
-    "variacao_5_pregoes_antes": null,
-    "movimento_esperado_opcoes": null
-   }
-  },
-  {
-   "ticker": "BBDC4",
-   "empresa": "Bradesco",
-   "setor": "Banco",
-   "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
-   "data_balanco_4t26": "≈ início de fev/2027 (a confirmar)",
-   "preco_referencia": 14.1,
-   "preco_data": "17/12 (fech.)",
-   "nota": 1.0,
-   "direcao": "neutro",
-   "conviccao": "—",
-   "cobertura": "boa",
-   "resumo": "Barato, na mínima e com efeito contábil positivo provável da CSLL nos créditos fiscais; o risco é a inadimplência e o aviso de 2027 difícil.",
-   "blocos": {
-    "A": {
-     "nome": "Resultado esperado (vs 3T26 e 4T25)",
-     "peso": 0.35,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Lucro recorrente do 3T26 de R$ 7,1 bi (+14,6%), 11º trimestre seguido de alta.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "✘",
-       "fato": "Inadimplência 90d de 4,6% e PDD de R$ 10,6 bi (+24,3%): custo do crédito subindo.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "B": {
-     "nome": "Preços, câmbio e custos",
-     "peso": 0.05,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "•",
-       "fato": "Não depende de commodities.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "C": {
-     "nome": "Saúde financeira e juros",
-     "peso": 0.1,
-     "media": -1.0,
-     "itens": [
-      {
-       "sinal": "✘",
-       "fato": "Crédito mais frágil que o do Itaú: sofre mais com juros altos e PIB de 2027 de 0,7%.",
-       "fonte": "RPM 17/12; Banco de dados"
-      }
-     ]
-    },
-    "D": {
-     "nome": "Valuation",
-     "peso": 0.05,
-     "media": 1.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "P/VP ≈0,8 e P/L ≈5,9: dos mais baratos do setor.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "E": {
-     "nome": "Expectativa e sentimento",
-     "peso": 0.25,
-     "media": 1.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Nova mínima de 52 semanas em 15/12 e −12% em dezembro: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "✔",
-       "fato": "Única alta forte entre os grandes bancos em 17/12 (+2,1%), após o JCP.",
-       "fonte": "InfoMoney via Banco de dados"
-      }
-     ]
-    },
-    "F": {
-     "nome": "Eventos",
-     "peso": 0.2,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "CSLL maior reavalia para cima os créditos fiscais diferidos (57,6% do capital regulatório); JPMorgan vê CET1 +1,6 a 2,1 p.p. A lei foi sancionada em 16/12, dentro do 4T26.",
-       "fonte": "Genial, JPMorgan via Banco de dados"
-      },
-      {
-       "sinal": "•",
-       "fato": "JCP complementar de R$ 3,9 bi (R$ 0,366 por PN; data-com 28/12). Já anunciado antes do balanço: tende a estar no preço.",
-       "fonte": "InfoMoney (16/12)"
-      },
-      {
-       "sinal": "✘",
-       "fato": "O próprio banco avisou que 2027 terá vento contrário; sucessão de Trabuco no conselho.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    }
-   },
-   "conferido_em": "18/12/2026",
-   "motivo": "Barato, na mínima e com efeito contábil positivo provável da CSLL nos créditos fiscais; o risco é a inadimplência e o aviso de 2027 difícil.",
-   "operacao": {
-    "horario_divulgacao": "a empresa ainda não informou o horário",
-    "adr": "BBD (NYSE)",
     "gaps_historicos": null,
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
@@ -1375,8 +1274,8 @@
    "setor": "Varejo de moda",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fim de fev/2027 (a confirmar)",
-   "preco_referencia": 7.7,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 7.84,
+   "preco_data": "18/12 (fech.)",
    "nota": 1.0,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1443,8 +1342,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−16% em dezembro: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−14% em dezembro: barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -1461,11 +1360,148 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Barata e com JCP surpresa, mas consumo seletivo e crédito caro; o Natal decide.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
+    "gaps_historicos": null,
+    "variacao_5_pregoes_antes": null,
+    "movimento_esperado_opcoes": null
+   }
+  },
+  {
+   "ticker": "ITUB4",
+   "empresa": "Itaú Unibanco",
+   "setor": "Banco",
+   "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
+   "data_balanco_4t26": "≈ início de fev/2027 (a confirmar)",
+   "preco_referencia": 38.39,
+   "preco_data": "18/12 (fech.)",
+   "nota": 0.9,
+   "direcao": "neutro",
+   "conviccao": "—",
+   "cobertura": "boa",
+   "resumo": "Resultado estável e previsível, papel preferido do setor e HSBC elevou para compra; o que decide o dia é o guidance de 2027, já com a CSLL de 25%.",
+   "blocos": {
+    "A": {
+     "nome": "Resultado esperado (vs 3T26 e 4T25)",
+     "peso": 0.35,
+     "media": 0.67,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Lucro recorrente do 3T26 de R$ 12,6 bi (+6,2%), ROE 23,6%; trajetória sem quebra e guidance de 2026 mantido.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      },
+      {
+       "sinal": "✔",
+       "fato": "Carteira de R$ 1,54 tri (+10,2%), acima do teto do guidance de crédito (+9,5%).",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      },
+      {
+       "sinal": "•",
+       "fato": "Inadimplência 90d estável em 2,0%; nada indica salto no 4T26.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "B": {
+     "nome": "Preços, câmbio e custos",
+     "peso": 0.05,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "•",
+       "fato": "Não depende de commodities; dólar só afeta via fluxo.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "C": {
+     "nome": "Saúde financeira e juros",
+     "peso": 0.1,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Selic de 13,75% o trimestre inteiro sustenta a margem financeira.",
+       "fonte": "Copom"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Banco Central cortou o PIB de 2027 para 0,7%: crédito mais fraco à frente.",
+       "fonte": "RPM 17/12 (Banco de dados)"
+      }
+     ]
+    },
+    "D": {
+     "nome": "Valuation",
+     "peso": 0.05,
+     "media": 1.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Ação a ≈2,7% da mínima de 52 semanas (R$ 37,30); P/L ≈8,9 e P/VP ≈1,9, abaixo da média histórica do banco.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "E": {
+     "nome": "Expectativa e sentimento",
+     "peso": 0.25,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Caiu 12% em dezembro: a barra para o balanço ficou baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Sem dividendo extraordinário anunciado em 2026 (em 2025 saiu em 27/11).",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Fed em alta e saída de estrangeiros pesam no papel mais líquido do setor.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      },
+      {
+       "sinal": "✔",
+       "fato": "HSBC elevou a recomendação de manter para compra em 18/12; XP, BTG e BofA citam o Itaú como preferido no setor (fato de fluxo).",
+       "fonte": "MarketBeat via Banco de dados 4T26 v14.3 (21/12); InfoMoney (18/12)"
+      },
+      {
+       "sinal": "•",
+       "fato": "Bradesco BBI cortou o lucro de 2027 em 3% (R$ 52,1 bi) e o BofA em ≈6%: revisões de 2027, não do 4T26.",
+       "fonte": "InfoMoney (18/12)"
+      }
+     ]
+    },
+    "F": {
+     "nome": "Eventos",
+     "peso": 0.2,
+     "media": -0.5,
+     "itens": [
+      {
+       "sinal": "✘",
+       "fato": "Guidance de 2027 virá com a CSLL de 25% (a partir de abril/2027); JPMorgan vê regras de crédito tributário menos favoráveis ao Itaú.",
+       "fonte": "JPMorgan via Banco de dados (10/12)"
+      },
+      {
+       "sinal": "•",
+       "fato": "JCP mensal mantido em 2027 (R$ 0,015 líquido).",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    }
+   },
+   "conferido_em": "21/12/2026",
+   "motivo": "Resultado estável e previsível, papel preferido do setor e HSBC elevou para compra; o que decide o dia é o guidance de 2027, já com a CSLL de 25%.",
+   "operacao": {
+    "horario_divulgacao": "a empresa ainda não informou o horário",
+    "adr": "ITUB (NYSE)",
     "gaps_historicos": null,
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
@@ -1477,8 +1513,8 @@
    "setor": "Locação de veículos",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fim de fev/2027 (a confirmar)",
-   "preco_referencia": 28.57,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 28.52,
+   "preco_data": "18/12 (fech.)",
    "nota": 0.8,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1511,6 +1547,11 @@
        "sinal": "✘",
        "fato": "Tabela Fipe: depreciação de 20,4% no 1º ano do carro novo em dezembro (média de 15,1%).",
        "fonte": "InfoMoney/Exame (01/12)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Preços anunciados de seminovos caíram 1,4% em dezembro (−0,9% em novembro), queda média de 1,0% ao mês no 2º semestre: pressiona a depreciação da frota.",
+       "fonte": "Bradesco BBI via brapi.dev (21/12)"
       }
      ]
     },
@@ -1546,7 +1587,7 @@
       {
        "sinal": "✔",
        "fato": "−18% em dezembro, perto da mínima de 52 semanas: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -1563,11 +1604,138 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Operação forte no 3T26, mas a depreciação recorde do carro novo pode forçar revisão de depreciação no 4T26.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
+    "gaps_historicos": null,
+    "variacao_5_pregoes_antes": null,
+    "movimento_esperado_opcoes": null
+   }
+  },
+  {
+   "ticker": "BBDC4",
+   "empresa": "Bradesco",
+   "setor": "Banco",
+   "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
+   "data_balanco_4t26": "≈ início de fev/2027 (a confirmar)",
+   "preco_referencia": 14.2,
+   "preco_data": "18/12 (fech.)",
+   "nota": 0.7,
+   "direcao": "neutro",
+   "conviccao": "—",
+   "cobertura": "boa",
+   "resumo": "Barato, perto da mínima e com efeito contábil provável da CSLL nos créditos fiscais; HSBC elevou para compra, mas a inadimplência e o aviso de 2027 difícil seguram a nota.",
+   "blocos": {
+    "A": {
+     "nome": "Resultado esperado (vs 3T26 e 4T25)",
+     "peso": 0.35,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Lucro recorrente do 3T26 de R$ 7,1 bi (+14,6%), 11º trimestre seguido de alta.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Inadimplência 90d de 4,6% e PDD de R$ 10,6 bi (+24,3%): custo do crédito subindo.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "B": {
+     "nome": "Preços, câmbio e custos",
+     "peso": 0.05,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "•",
+       "fato": "Não depende de commodities.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "C": {
+     "nome": "Saúde financeira e juros",
+     "peso": 0.1,
+     "media": -1.0,
+     "itens": [
+      {
+       "sinal": "✘",
+       "fato": "Crédito mais frágil que o do Itaú: sofre mais com juros altos e PIB de 2027 de 0,7%.",
+       "fonte": "RPM 17/12; Banco de dados"
+      }
+     ]
+    },
+    "D": {
+     "nome": "Valuation",
+     "peso": 0.05,
+     "media": 1.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "P/VP ≈0,8 e P/L ≈5,9: dos mais baratos do setor.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "E": {
+     "nome": "Expectativa e sentimento",
+     "peso": 0.25,
+     "media": 0.75,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Nova mínima de 52 semanas em 15/12 e −12% em dezembro: barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
+      },
+      {
+       "sinal": "✔",
+       "fato": "Única alta forte entre os grandes bancos em 17/12 (+2,1%), após o JCP.",
+       "fonte": "InfoMoney via Banco de dados"
+      },
+      {
+       "sinal": "✔",
+       "fato": "HSBC elevou a recomendação de manter para compra em 18/12 (fato de fluxo).",
+       "fonte": "MarketBeat via Banco de dados 4T26 v14.3 (21/12)"
+      },
+      {
+       "sinal": "•",
+       "fato": "Itaú BBA rebaixou para neutro (lucro de 2027 de R$ 28,5 bi, +1%) e o BofA cortou estimativas em ≈6%, mas mantém compra: revisões são de 2027, não do 4T26.",
+       "fonte": "InfoMoney (18/12)"
+      }
+     ]
+    },
+    "F": {
+     "nome": "Eventos",
+     "peso": 0.2,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "CSLL maior reavalia para cima os créditos fiscais diferidos (57,6% do capital regulatório); JPMorgan vê CET1 +1,6 a 2,1 p.p. A lei foi sancionada em 16/12, dentro do 4T26.",
+       "fonte": "Genial, JPMorgan via Banco de dados"
+      },
+      {
+       "sinal": "•",
+       "fato": "JCP complementar de R$ 3,9 bi (R$ 0,366 por PN; data-com 28/12). Já anunciado antes do balanço: tende a estar no preço.",
+       "fonte": "InfoMoney (16/12)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "O próprio banco avisou que 2027 terá vento contrário: risco no guidance que sai com o balanço. A sucessão de Trabuco no conselho já foi definida em 18/12 (Alexandre Glüher na presidência).",
+       "fonte": "InfoMoney, TradeMap (18/12); Banco de dados 4T26 v14.3 (21/12)"
+      }
+     ]
+    }
+   },
+   "conferido_em": "21/12/2026",
+   "motivo": "Barato, perto da mínima e com efeito contábil provável da CSLL nos créditos fiscais; HSBC elevou para compra, mas a inadimplência e o aviso de 2027 difícil seguram a nota.",
+   "operacao": {
+    "horario_divulgacao": "a empresa ainda não informou o horário",
+    "adr": "BBD (NYSE)",
     "gaps_historicos": null,
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
@@ -1579,8 +1747,8 @@
    "setor": "Varejo de moda",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fev–mar/2027 (a confirmar)",
-   "preco_referencia": 8.75,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 8.95,
+   "preco_data": "18/12 (fech.)",
    "nota": 0.6,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1652,8 +1820,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−15% em dezembro: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−13% em dezembro: barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -1670,138 +1838,11 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Natal é o trimestre mais importante, mas vendas em mesmas lojas negativas e sem guidance; preço já na mínima.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
-    "gaps_historicos": null,
-    "variacao_5_pregoes_antes": null,
-    "movimento_esperado_opcoes": null
-   }
-  },
-  {
-   "ticker": "ITUB4",
-   "empresa": "Itaú Unibanco",
-   "setor": "Banco",
-   "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
-   "data_balanco_4t26": "≈ início de fev/2027 (a confirmar)",
-   "preco_referencia": 38.31,
-   "preco_data": "17/12 (fech.)",
-   "nota": 0.5,
-   "direcao": "neutro",
-   "conviccao": "—",
-   "cobertura": "boa",
-   "resumo": "Resultado deve seguir estável e previsível; o que decide o dia é o guidance de 2027, já com a CSLL de 25%.",
-   "blocos": {
-    "A": {
-     "nome": "Resultado esperado (vs 3T26 e 4T25)",
-     "peso": 0.35,
-     "media": 0.67,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Lucro recorrente do 3T26 de R$ 12,6 bi (+6,2%), ROE 23,6%; trajetória sem quebra e guidance de 2026 mantido.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "✔",
-       "fato": "Carteira de R$ 1,54 tri (+10,2%), acima do teto do guidance de crédito (+9,5%).",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "•",
-       "fato": "Inadimplência 90d estável em 2,0%; nada indica salto no 4T26.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "B": {
-     "nome": "Preços, câmbio e custos",
-     "peso": 0.05,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "•",
-       "fato": "Não depende de commodities; dólar só afeta via fluxo.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "C": {
-     "nome": "Saúde financeira e juros",
-     "peso": 0.1,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Selic de 13,75% o trimestre inteiro sustenta a margem financeira.",
-       "fonte": "Copom"
-      },
-      {
-       "sinal": "✘",
-       "fato": "Banco Central cortou o PIB de 2027 para 0,7%: crédito mais fraco à frente.",
-       "fonte": "RPM 17/12 (Banco de dados)"
-      }
-     ]
-    },
-    "D": {
-     "nome": "Valuation",
-     "peso": 0.05,
-     "media": 1.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Ação a ≈2,7% da mínima de 52 semanas (R$ 37,30); P/L ≈8,9 e P/VP ≈1,9, abaixo da média histórica do banco.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "E": {
-     "nome": "Expectativa e sentimento",
-     "peso": 0.25,
-     "media": -0.33,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Caiu ≈12,6% em dezembro: a barra para o balanço ficou baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "✘",
-       "fato": "Sem dividendo extraordinário anunciado em 2026 (em 2025 saiu em 27/11).",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "✘",
-       "fato": "Fed em alta e saída de estrangeiros pesam no papel mais líquido do setor.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "F": {
-     "nome": "Eventos",
-     "peso": 0.2,
-     "media": -0.5,
-     "itens": [
-      {
-       "sinal": "✘",
-       "fato": "Guidance de 2027 virá com a CSLL de 25% (a partir de abril/2027); JPMorgan vê regras de crédito tributário menos favoráveis ao Itaú.",
-       "fonte": "JPMorgan via Banco de dados (10/12)"
-      },
-      {
-       "sinal": "•",
-       "fato": "JCP mensal mantido em 2027 (R$ 0,015 líquido).",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    }
-   },
-   "conferido_em": "18/12/2026",
-   "motivo": "Resultado deve seguir estável e previsível; o que decide o dia é o guidance de 2027, já com a CSLL de 25%.",
-   "operacao": {
-    "horario_divulgacao": "a empresa ainda não informou o horário",
-    "adr": "ITUB (NYSE)",
     "gaps_historicos": null,
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
@@ -1813,8 +1854,8 @@
    "setor": "Alimentos",
    "grupo_pesos": "Consumo e alimentos: resultado 35%, expectativa 20%, eventos 20%, custos 15%",
    "data_balanco_4t26": "≈ fim de fev/2027 (a confirmar)",
-   "preco_referencia": 15.39,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 15.36,
+   "preco_data": "18/12 (fech.)",
    "nota": 0.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1903,13 +1944,13 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "Dividendo mensal de R$ 0,03.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "Dividendo mensal de R$ 0,03; os 12 pagamentos de 2027 (R$ 0,36) foram aprovados em 18/12. Já anunciado antes do balanço: tende a estar no preço.",
+       "fonte": "Visno Invest via Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Trigo mais barato ajuda, mas com defasagem; preço médio em queda e rebaixamento recente pesam.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -1925,8 +1966,8 @@
    "setor": "Transmissão de energia",
    "grupo_pesos": "Utilidades: resultado 35%, eventos regulatórios 25%, expectativa 20%",
    "data_balanco_4t26": "≈ mar/2027 (a confirmar)",
-   "preco_referencia": 38.97,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 38.35,
+   "preco_data": "18/12 (fech.)",
    "nota": 0.4,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1993,8 +2034,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−6% em dezembro.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−8% em dezembro.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -2011,7 +2052,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Receita regulada e previsível; alavancagem em alta e juros altos. Pouco espaço para surpresa.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2027,8 +2068,8 @@
    "setor": "Siderurgia e mineração",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ meados de fev/2027 (a confirmar)",
-   "preco_referencia": 4.62,
-   "preco_data": "17/12 (fech.; lista do Dados de Mercado)",
+   "preco_referencia": 4.49,
+   "preco_data": "18/12 (fech.)",
    "nota": 0.0,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2118,7 +2159,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "A própria empresa avisou redução moderada no 4T26; preço muito descontado e antidumping seguram o pior.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2134,8 +2175,8 @@
    "setor": "Bens de capital (exportadora)",
    "grupo_pesos": "Exportadoras industriais: resultado 35%, expectativa 20%, eventos 20%, câmbio 15%",
    "data_balanco_4t26": "≈ fev–mar/2027 (a confirmar)",
-   "preco_referencia": 46.93,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 47.24,
+   "preco_data": "18/12 (fech.)",
    "nota": -0.1,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2202,8 +2243,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−7% em dezembro.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−6% em dezembro.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -2220,7 +2261,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Dólar ajuda a receita externa (62,5%), mas o 3T26 já veio abaixo do consenso e o múltiplo é alto.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2236,9 +2277,9 @@
    "setor": "Construção (Nordeste)",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ meados de mar/2027 (a confirmar)",
-   "preco_referencia": 16.69,
-   "preco_data": "17/12 (fech.)",
-   "nota": -0.2,
+   "preco_referencia": 16.16,
+   "preco_data": "18/12 (fech.)",
+   "nota": -0.3,
    "direcao": "neutro",
    "conviccao": "—",
    "cobertura": "baixa",
@@ -2304,8 +2345,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−18% em dezembro: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−21% em dezembro: barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       },
       {
        "sinal": "✘",
@@ -2327,7 +2368,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Barata, mas com vendas perdendo ritmo e alavancagem subindo; liquidez baixa reduz a confiança.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2343,8 +2384,8 @@
    "setor": "Aeronaves (exportadora)",
    "grupo_pesos": "Exportadoras industriais: resultado 35%, expectativa 20%, eventos 20%, câmbio 15%",
    "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 110.93,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 111.65,
+   "preco_data": "18/12 (fech.; brapi.dev)",
    "nota": -0.3,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2411,8 +2452,8 @@
      "itens": [
       {
        "sinal": "✘",
-       "fato": "A ≈5% da máxima de 52 semanas e +3,7% em dezembro: expectativa alta.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "A ≈5% da máxima de 52 semanas e +4% em dezembro: expectativa alta.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -2434,7 +2475,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Trimestre forte de entregas e dólar a favor, mas a ação está perto da máxima e cara; a tarifa dos EUA pesa no guidance.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2450,8 +2491,8 @@
    "setor": "Distribuição de combustíveis",
    "grupo_pesos": "Distribuição de combustíveis: resultado 35%, expectativa 20%, eventos 20%, petróleo 15%",
    "data_balanco_4t26": "≈ meados de mar/2027 (a confirmar)",
-   "preco_referencia": 33.0,
-   "preco_data": "17/12 (fech.; lista do Dados de Mercado)",
+   "preco_referencia": 31.93,
+   "preco_data": "18/12 (fech.)",
    "nota": -0.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2541,7 +2582,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "O 3T26 foi excepcional; a queda do petróleo de outubro a dezembro tende a gerar perda de estoque e margem menor no trimestre.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2557,8 +2598,8 @@
    "setor": "Siderurgia e mineração",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ meados de mar/2027 (a confirmar)",
-   "preco_referencia": 2.68,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 2.77,
+   "preco_data": "18/12 (fech.)",
    "nota": -0.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2630,8 +2671,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−33% em dezembro e 11 quedas seguidas até 15/12: barra muito baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−31% em dezembro e 11 quedas seguidas até 15/12: barra muito baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -2648,7 +2689,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Alavancagem de 4,2x, minério fraco e prejuízo recorrente; a queda de 33% em dezembro já embute muito, mas não há resultado para virar o jogo.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2664,8 +2705,8 @@
    "setor": "Saneamento",
    "grupo_pesos": "Utilidades: resultado 35%, eventos regulatórios 25%, expectativa 20%",
    "data_balanco_4t26": "≈ fev–mar/2027 (a confirmar)",
-   "preco_referencia": 27.8,
-   "preco_data": "17/12 (fech.; dia 0,00% no Dados de Mercado: conferir)",
+   "preco_referencia": 27.67,
+   "preco_data": "18/12 (fech.)",
    "nota": -0.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2755,128 +2796,11 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "EBITDA crescendo e reajuste de 2027 aprovado; o lucro segue pressionado pelo resultado financeiro.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": "SBS (NYSE)",
-    "gaps_historicos": null,
-    "variacao_5_pregoes_antes": null,
-    "movimento_esperado_opcoes": null
-   }
-  },
-  {
-   "ticker": "BBAS3",
-   "empresa": "Banco do Brasil",
-   "setor": "Banco (estatal)",
-   "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
-   "data_balanco_4t26": "≈ meados de fev/2027 (a confirmar)",
-   "preco_referencia": 15.17,
-   "preco_data": "17/12 (fech.)",
-   "nota": -0.8,
-   "direcao": "neutro",
-   "conviccao": "—",
-   "cobertura": "boa",
-   "resumo": "Lucro do 4T26 continua muito abaixo do 4T25 e o agro segue pressionando; o preço já desconta muito, mas falta gatilho de resultado.",
-   "blocos": {
-    "A": {
-     "nome": "Resultado esperado (vs 3T26 e 4T25)",
-     "peso": 0.35,
-     "media": -0.67,
-     "itens": [
-      {
-       "sinal": "✘",
-       "fato": "Guidance de lucro de 2026 cortado para R$ 9–11 bi: implica 4T26 de R$ 0,4 a 2,4 bi, muito abaixo do 4T25.",
-       "fonte": "CFO do BB (09/12) via Banco de dados"
-      },
-      {
-       "sinal": "✘",
-       "fato": "Inadimplência de 6,08% no 3T26, puxada pelo agro.",
-       "fonte": "Release 3T26"
-      },
-      {
-       "sinal": "•",
-       "fato": "Lucro ajustado do 3T26 de R$ 1,27 bi: o 4T26 deve ficar na mesma faixa.",
-       "fonte": "Release 3T26"
-      }
-     ]
-    },
-    "B": {
-     "nome": "Preços, câmbio e custos",
-     "peso": 0.05,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "•",
-       "fato": "Não depende de commodities diretamente (o agro entra pela inadimplência).",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "C": {
-     "nome": "Saúde financeira e juros",
-     "peso": 0.1,
-     "media": -1.0,
-     "itens": [
-      {
-       "sinal": "✘",
-       "fato": "Selic de 13,75% e PIB fraco seguem pesando no crédito rural.",
-       "fonte": "Copom; RPM 17/12"
-      }
-     ]
-    },
-    "D": {
-     "nome": "Valuation",
-     "peso": 0.05,
-     "media": 1.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "P/VP ≈0,47: desconto extremo.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "E": {
-     "nome": "Expectativa e sentimento",
-     "peso": 0.25,
-     "media": 0.5,
-     "itens": [
-      {
-       "sinal": "•",
-       "fato": "−9% em dezembro, mas só −1% em 30 dias; ação caiu na contramão dos bancos em 17/12 sem motivo citado.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "✔",
-       "fato": "Rumor de troca no comando (Rossano Maranhão) animou o papel em 08/12; sem confirmação oficial.",
-       "fonte": "Lauro Jardim via Banco de dados"
-      }
-     ]
-    },
-    "F": {
-     "nome": "Eventos",
-     "peso": 0.2,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Lei sancionada permite converter perdas com crédito inadimplido em crédito compensável; CSLL maior reavalia créditos fiscais (cálculo a confirmar).",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "✘",
-       "fato": "Payout de 25% e meta de 2027 apenas de 'estabilização'.",
-       "fonte": "CFO do BB (09/12)"
-      }
-     ]
-    }
-   },
-   "conferido_em": "18/12/2026",
-   "motivo": "Lucro do 4T26 continua muito abaixo do 4T25 e o agro segue pressionando; o preço já desconta muito, mas falta gatilho de resultado.",
-   "operacao": {
-    "horario_divulgacao": "a empresa ainda não informou o horário",
-    "adr": null,
     "gaps_historicos": null,
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
@@ -2888,8 +2812,8 @@
    "setor": "Bebidas",
    "grupo_pesos": "Consumo e alimentos: resultado 35%, expectativa 20%, eventos 20%, custos 15%",
    "data_balanco_4t26": "≈ meados de fev/2027 (a confirmar)",
-   "preco_referencia": 14.95,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 14.88,
+   "preco_data": "18/12 (fech.; ex-proventos de R$ 0,4151 neste dia)",
    "nota": -0.8,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2974,7 +2898,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Defensiva e com caixa, mas o volume de cerveja no Brasil anda de lado; proventos abaixo do esperado esfriaram o papel.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2990,33 +2914,28 @@
    "setor": "Implementos e autopeças",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "25/02/2027 (CONFIRMADA; videoconferência 26/02)",
-   "preco_referencia": 3.69,
-   "preco_data": "17/12 (fech.)",
-   "nota": -1.2,
+   "preco_referencia": 3.61,
+   "preco_data": "18/12 (fech.)",
+   "nota": -0.9,
    "direcao": "neutro",
    "conviccao": "—",
    "cobertura": "boa",
-   "resumo": "Receita mensal caindo, fim do Move Brasil, dívida alta com Selic de 13,75%; preço muito descontado.",
+   "resumo": "Receita de novembro subiu 4,1% e deixou o trimestre estável até aqui, mas o setor de implementos segue fraco e a dívida pesa com Selic de 13,75%; preço muito descontado.",
    "blocos": {
     "A": {
      "nome": "Resultado esperado (vs 3T26 e 4T25)",
      "peso": 0.35,
-     "media": -0.67,
+     "media": -0.5,
      "itens": [
       {
-       "sinal": "✘",
-       "fato": "Receita de outubro de R$ 1,19 bi (−2,7% a/a).",
-       "fonte": "InfoMoney (23/11)"
+       "sinal": "•",
+       "fato": "Receita de outubro e novembro: R$ 1,19 bi (−2,7% a/a) e R$ 1,118 bi (+4,1% a/a); somados, o 4T26 está estável sobre o 4T25 até aqui. Jan–nov +0,7%. Foi o último informe mensal: a empresa deixa de divulgar a receita mensal em 2027.",
+       "fonte": "InfoMoney (23/11); Acionista e Visno Invest (21/12)"
       },
       {
        "sinal": "✘",
        "fato": "Implementos −2,7% no ano até novembro; pesados −5%; Move Brasil acabou.",
        "fonte": "Anfir; Anfavea"
-      },
-      {
-       "sinal": "•",
-       "fato": "Receita de novembro sai em 21/12: dado-chave para revisar.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
       }
      ]
     },
@@ -3063,8 +2982,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−19% em dezembro, perto da mínima de 52 semanas: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−20% em dezembro, perto da mínima de 52 semanas: barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -3081,8 +3000,130 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
-   "motivo": "Receita mensal caindo, fim do Move Brasil, dívida alta com Selic de 13,75%; preço muito descontado.",
+   "conferido_em": "21/12/2026",
+   "motivo": "Receita de novembro subiu 4,1% e deixou o trimestre estável até aqui, mas o setor de implementos segue fraco e a dívida pesa com Selic de 13,75%; preço muito descontado.",
+   "operacao": {
+    "horario_divulgacao": "a empresa ainda não informou o horário",
+    "adr": null,
+    "gaps_historicos": null,
+    "variacao_5_pregoes_antes": null,
+    "movimento_esperado_opcoes": null
+   }
+  },
+  {
+   "ticker": "BBAS3",
+   "empresa": "Banco do Brasil",
+   "setor": "Banco (estatal)",
+   "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
+   "data_balanco_4t26": "≈ meados de fev/2027 (a confirmar)",
+   "preco_referencia": 15.13,
+   "preco_data": "18/12 (fech.)",
+   "nota": -1.4,
+   "direcao": "neutro",
+   "conviccao": "—",
+   "cobertura": "boa",
+   "resumo": "Lucro do 4T26 bem abaixo do 4T25, agro pressionando e onda de cortes de estimativa (JPMorgan, BofA, Goldman); o preço já desconta muito, mas falta gatilho.",
+   "blocos": {
+    "A": {
+     "nome": "Resultado esperado (vs 3T26 e 4T25)",
+     "peso": 0.35,
+     "media": -0.67,
+     "itens": [
+      {
+       "sinal": "✘",
+       "fato": "Guidance de lucro de 2026 cortado para R$ 9–11 bi: implica 4T26 de R$ 0,4 a 2,4 bi, muito abaixo do 4T25.",
+       "fonte": "CFO do BB (09/12) via Banco de dados"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Inadimplência de 6,08% no 3T26, puxada pelo agro.",
+       "fonte": "Release 3T26"
+      },
+      {
+       "sinal": "•",
+       "fato": "Lucro ajustado do 3T26 de R$ 1,27 bi: o 4T26 deve ficar na mesma faixa.",
+       "fonte": "Release 3T26"
+      }
+     ]
+    },
+    "B": {
+     "nome": "Preços, câmbio e custos",
+     "peso": 0.05,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "•",
+       "fato": "Não depende de commodities diretamente (o agro entra pela inadimplência).",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "C": {
+     "nome": "Saúde financeira e juros",
+     "peso": 0.1,
+     "media": -1.0,
+     "itens": [
+      {
+       "sinal": "✘",
+       "fato": "Selic de 13,75% e PIB fraco seguem pesando no crédito rural.",
+       "fonte": "Copom; RPM 17/12"
+      }
+     ]
+    },
+    "D": {
+     "nome": "Valuation",
+     "peso": 0.05,
+     "media": 1.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "P/VP ≈0,47: desconto extremo.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "E": {
+     "nome": "Expectativa e sentimento",
+     "peso": 0.25,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "•",
+       "fato": "−9% em dezembro, mas só −1% em 30 dias; ação caiu na contramão dos bancos em 17/12 sem motivo citado.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
+      },
+      {
+       "sinal": "✔",
+       "fato": "Rumor de troca no comando (Rossano Maranhão) animou o papel em 08/12; sem confirmação oficial.",
+       "fonte": "Lauro Jardim via Banco de dados"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Onda de cortes depois do novo guidance: JPMorgan reduziu o lucro de 2027 pela metade (R$ 11,4 bi), BofA cortou 56% (35% abaixo do consenso; underperform) e o Goldman tem recomendação negativa, com alvo de R$ 13.",
+       "fonte": "InfoMoney (18/12)"
+      }
+     ]
+    },
+    "F": {
+     "nome": "Eventos",
+     "peso": 0.2,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Lei sancionada permite converter perdas com crédito inadimplido em crédito compensável; CSLL maior reavalia créditos fiscais (cálculo a confirmar).",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Payout de 25% e meta de 2027 apenas de 'estabilização'.",
+       "fonte": "CFO do BB (09/12)"
+      }
+     ]
+    }
+   },
+   "conferido_em": "21/12/2026",
+   "motivo": "Lucro do 4T26 bem abaixo do 4T25, agro pressionando e onda de cortes de estimativa (JPMorgan, BofA, Goldman); o preço já desconta muito, mas falta gatilho.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
@@ -3096,9 +3137,9 @@
    "empresa": "BB Seguridade",
    "setor": "Seguros",
    "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
-   "data_balanco_4t26": "≈ fev/2027 (a confirmar)",
-   "preco_referencia": 35.54,
-   "preco_data": "17/12 (fech.)",
+   "data_balanco_4t26": "15/02/2027 (CONFIRMADA no fato relevante de 18/12, que usa \"prevista\"; horário não informado)",
+   "preco_referencia": 35.85,
+   "preco_data": "18/12 (fech.)",
    "nota": -1.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3180,8 +3221,8 @@
       },
       {
        "sinal": "•",
-       "fato": "−7% em dezembro, sem fato da empresa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−6% em dezembro, sem fato da empresa.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -3192,13 +3233,13 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "BB disse que não discute vender a fatia; dividendos do 2º semestre virão com o balanço.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "Conselho aprovou em 18/12 distribuir 100% do lucro de 2026 (menos os intercalares do 1º semestre); o valor por ação sai com o balanço. Já anunciado antes do balanço: tende a estar no preço. BB disse que não discute vender a fatia.",
+       "fonte": "Fato relevante de 18/12 (AVNews) via Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Guidance de prêmios cortado e juros menores que um ano atrás: o 4T26 tende a vir fraco contra o 4T25.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3214,8 +3255,8 @@
    "setor": "Combustíveis, gás e logística",
    "grupo_pesos": "Distribuição de combustíveis: resultado 35%, expectativa 20%, eventos 20%, petróleo 15%",
    "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 32.13,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 31.55,
+   "preco_data": "18/12 (fech.)",
    "nota": -1.8,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3310,7 +3351,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Maior alta do Ibovespa em 2026: expectativa alta, petróleo em queda e venda da Ipiranga esfriada.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3326,8 +3367,8 @@
    "setor": "Mineração",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "18/02/2027 (CONFIRMADA; webcast 19/02)",
-   "preco_referencia": 55.1,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 55.02,
+   "preco_data": "18/12 (fech.)",
    "nota": -1.8,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3363,8 +3404,8 @@
      "itens": [
       {
        "sinal": "✘",
-       "fato": "Minério na mínima de 4–5 anos (Dalian 622,5 iuanes) com Simandou acelerando.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "Minério em Dalian a 614,5 iuanes em 21/12 (−1,7%), menor nível desde novembro de 2022; produção de ferro-gusa na China na menor em 9 meses e estoques nos portos em alta. Simandou acelerando.",
+       "fonte": "InfoMoney, Reuters/Kitco via Banco de dados 4T26 v14.3 (21/12)"
       },
       {
        "sinal": "•",
@@ -3427,7 +3468,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Minério na mínima de 4–5 anos derruba o preço realizado contra o 3T26 e o 4T25; dólar e sazonalidade de volume não compensam.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3443,8 +3484,8 @@
    "setor": "Proteínas",
    "grupo_pesos": "Consumo e alimentos: resultado 35%, expectativa 20%, eventos 20%, custos 15%",
    "data_balanco_4t26": "≈ mar/2027 (a confirmar)",
-   "preco_referencia": 18.73,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 18.92,
+   "preco_data": "18/12 (fech.)",
    "nota": -1.8,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3511,8 +3552,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−1,7% em dezembro.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−1% em dezembro.",
+       "fonte": "Banco de dados 4T26 v14.3 (21/12)"
       }
      ]
     },
@@ -3534,7 +3575,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Alavancagem alta, lucro do 3T26 sustentado por benefício fiscal e revisão antitruste nos EUA.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3550,8 +3591,8 @@
    "setor": "Minério de ferro",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ meados de mar/2027 (a confirmar)",
-   "preco_referencia": 5.01,
-   "preco_data": "17/12 (fech.)",
+   "preco_referencia": 4.9,
+   "preco_data": "18/12 (fech.)",
    "nota": -2.5,
    "direcao": "baixa",
    "conviccao": "baixa",
@@ -3636,7 +3677,7 @@
      ]
     }
    },
-   "conferido_em": "18/12/2026",
+   "conferido_em": "21/12/2026",
    "motivo": "Pura exposição ao minério na mínima e meta de produção cortada.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3647,14 +3688,16 @@
    }
   }
  ],
- "nota_rodada": "Versão 1.2 (18/12/2026): pesos voltados ao gap de abertura e prévia da Nucor na Gerdau. Os balanços do 4T26 saem entre fevereiro e março de 2027; a revisão que mais pesa é a de véspera, com o consenso.",
+ "nota_rodada": "Rodada de 21/12/2026: semana curta de Natal, com poucas notícias de empresa. Entraram a prévia da Steel Dynamics (Gerdau), a receita de novembro da Randoncorp, a mudança de recomendação do HSBC nos bancos, os cortes de estimativa no Banco do Brasil e a data confirmada da BB Seguridade (15/02/2027). Nenhuma ação mudou de direção; nenhum balanço confirmado nos próximos dias, então não houve revisão de véspera nem conferência.",
  "mudancas": [
-  "Pesos voltados ao gap (A, E e F sobem; C e D descem); fatos já anunciados passam a valer •; GGBR4: entra a prévia da Nucor de 17/12 (4T26 +16% sobre o 3T26).",
-  "B3SA3: +2,5 (alta) → +1,8 (neutro)",
-  "JHSF3: +2,6 (alta) → +1,2 (neutro)",
-  "ITSA4: +2,0 (alta) → +1,1 (neutro)",
-  "VBBR3: +1,0 (neutro) → -0,5 (neutro)",
-  "ABEV3: +0,5 (neutro) → -0,8 (neutro)",
-  "MBRF3: -0,8 (neutro) → -1,8 (neutro)"
+  "GGBR4: +3,5 → +3,6 (alta): entra a prévia da Steel Dynamics de 16/12 (lucro do 4T26 +5% sobre o 3T26).",
+  "ITUB4: +0,5 → +0,9 (neutro): HSBC eleva para compra (18/12); Itaú preferido do setor.",
+  "RAPT4: −1,2 → −0,9 (neutro): receita de novembro +4,1% a/a deixa outubro e novembro estáveis sobre o 4T25.",
+  "BBDC4: +1,0 → +0,7 (neutro): HSBC eleva para compra, mas entram as revisões de 2027 (Itaú BBA neutro, BofA −6%).",
+  "BBAS3: −0,8 → −1,4 (neutro): cortes de estimativa de 2027 e recomendações negativas (JPMorgan, BofA, Goldman).",
+  "B3SA3: +1,8 → +1,7 (neutro): JCP extraordinário de R$ 925 mi já anunciado entra como • no bloco F.",
+  "PRIO3 e SUZB3: +3,2 → +3,3 e MDNE3: −0,2 → −0,3, sem fato novo: a conta exata dá 3,25 e −0,25, e a meia casa passa a ser arredondada sempre para longe do zero (regra única para todas as ações).",
+  "BBSE3: data do balanço confirmada em 15/02/2027 (horário não informado); nota mantida em −1,5.",
+  "Preços de referência passam ao fechamento de 18/12 e a variação de dezembro no bloco E foi atualizada (nenhum sinal mudou)."
  ]
 }
