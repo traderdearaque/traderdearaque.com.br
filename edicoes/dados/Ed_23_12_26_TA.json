@@ -1,0 +1,142 @@
+{
+ "versao": 1,
+ "codigo": "Ed_23_12_26_TA",
+ "manchete": "Ibovespa interrompe quatro altas com os chips em Nova York e a reforma tributária no plenário do STF; no último pregão antes do Natal, IPCA-15 às 9h e PCE às 10h30, com o petróleo em guerra",
+ "linha_fina": "O Ibovespa caiu 0,86% na terça (22), a 165.945 pontos, e interrompeu quatro altas seguidas, com os chips derrubando o Nasdaq e o pedido de Flávio Dino que levou ao plenário físico do STF o adiamento da reforma tributária.",
+ "bom_dia": "Último pregão antes do Natal: o jornal chegou às 6h, o IPCA-15 chega às 9h e o panetone já está na mesa.",
+ "nota_editor": "números de fechamento de terça (22/12); Ásia, Europa, futuros, petróleo e minério lidos na madrugada e no começo da manhã de hoje; Bitcoin às 5h39 (horário de Brasília). O pregão de hoje ainda não começou.",
+ "ligado": [
+  "<b>Petroleiros atacados em Ormuz:</b> o Brent subiu 3,63% na terça, a US$ 93,90, depois de o Irã relatar quatro petroleiros atingidos no estreito e de um navio ser alvejado no porto de Basra, no Iraque. Às 4h30, devolvia 1,7% (US$ 92,29), com Trump dizendo não ter plano imediato de atacar o Irã. O que observar: Petrobras e PRIO na abertura e os US$ 90 do Brent como piso.",
+  "<b>Bitcoin sobe 5,51% em 24 horas:</b> US$ 47.214 às 5h39, depois de bater US$ 49.271, com US$ 404,9 milhões em posições vendidas liquidadas (CoinGlass) e os ETFs ainda vendendo. O que observar: os US$ 48.080 da madrugada como resistência e os US$ 46.678 como primeiro suporte."
+ ],
+ "ligado_curto": [
+  "Petroleiros atacados em Ormuz",
+  "Bitcoin sobe 5,51% em 24 horas"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "165.945",
+   "var": "▼ 0,86% (fech. 22/12)",
+   "cls": "dn",
+   "obs": "Dezembro: −6,95%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,655",
+   "var": "▼ 0,02% (fech. 22/12)",
+   "cls": "up",
+   "obs": "Focus para 2026: R$ 5,68"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,540%",
+   "var": "▼ 0,034 p.p. (22/12)",
+   "cls": "up",
+   "obs": "jan/35: 13,765%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "IPCA-15 sai hoje às 9h"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "84% de chance de alta em 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.318",
+   "var": "▼ 0,42% (fech. 22/12)",
+   "cls": "dn",
+   "obs": "futuro às 4h15: −0,06%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "24.746",
+   "var": "▼ 1,08% (fech. 22/12)",
+   "cls": "dn",
+   "obs": "Nasdaq futuro: −0,23%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "49.781",
+   "var": "▼ 0,04% (fech. 22/12)",
+   "cls": "dn",
+   "obs": "futuro às 4h15: +0,14%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "5,016%",
+   "var": "▲ 0,003 p.p. (22/12)",
+   "cls": "dn",
+   "obs": "2 anos: 4,85%"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 93,90",
+   "var": "▲ 3,63% (fech. 22/12)",
+   "cls": "up",
+   "obs": "às 4h30: US$ 92,29 (−1,7%)"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 47.214",
+   "var": "▲ 5,51% (24h)",
+   "cls": "up",
+   "obs": "leitura 5h39 de hoje"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Inflação",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "IPCA-15 e PCE, quarta 23/12, às 9h e às 10h30",
+   "texto": "Inflação Viés: baixa leve IPCA-15 e PCE, quarta 23/12, às 9h e às 10h30 Gatilho: IPCA-15 de dezembro às 9h, uma hora antes da abertura; PCE de novembro, PIB do 3º trimestre e bens duráveis dos EUA às 10h30, com o pregão aberto. Esperado no Brasil: 0,67% no mês e 5,07% em 12 meses (anterior: 0,22% e 4,64%); nos EUA, núcleo do PCE em +0,2% no mês. Prévia da FGV: IPC-S de 0,76% na 2ª quadrissemana de dezembro, 4,85% em 12 meses. Energia: conta de luz +5,54% no IPC-S; energia e gasolina saem de queda para alta, dizem os economistas. Petróleo e dólar: Brent a US$ 93,90 (+3,63%) ontem e US$ 92,29 às 4h30; dólar a R$ 5,655 (−0,02%). Projeções: XP 0,72%, Bradesco 0,70%, ASA 0,66%; Focus de 5,20% para 2026 e 5,38% para 2027. Juros: DI de jan/28 caiu a 13,54% na véspera; T-Note de 10 anos a 5,016%. Viés do Araque (opinião): baixa leve para o Ibovespa no dia, convicção baixa: a prévia deve romper 5% em 12 meses, energia e petróleo apontam para cima e o Brent em queda de madrugada tira o apoio da Petrobras. Risco do contrário: o DI já caiu na véspera, boa parte da alta está no consenso, e um IPCA-15 abaixo de 0,67% com PCE calmo pode puxar bancos e varejo. Muda de ideia se: o IPCA-15 vier abaixo de 0,66%, a menor projeção, e o núcleo do PCE subir só 0,1%. Posição: fora. Conferência: acerta se o Ibovespa fechar hoje, 23/12, abaixo de 165.944,87 (fechamento de 22/12); é a régua do gatilho da semana registrada em 15/12, conferida pelo fechamento de hoje, o último pregão da semana. Tirada do Araque IPCA-15 às 9h e abertura às 10h. Se vier salgado, depois não chora: inflação de dezembro é parente na ceia, todo mundo sabe que vem e mesmo assim finge surpresa quando toca a campainha.",
+   "data_evento": "2026-12-23"
+  }
+ ],
+ "palpite": "Palpite do dia opinião Baixa leve, convicção baixa. Ibovespa faixa provável de 164.400 a 167.400 pontos Dólar R$ 5,60 a R$ 5,71 Gatilho de alta passar 167.336 (máxima de terça) Gatilho de queda perder 164.592 (mínima de terça) põe 163.722 na mira Régua de conferência: a faixa acerta se o Ibovespa fechar 23/12 entre 164.400 e 167.400 pontos; o viés de baixa acerta se fechar abaixo de 165.944,87 (fechamento de 22/12). Resultado no Placar de amanhã. Conferência do Araque (23/12): Direção do Ibovespa (baixa, abaixo de 167.388,41): fechou 22/12 em 165.944,87 (−0,86%), acertou . Faixa do Ibovespa (1",
+ "cripto": {
+  "titulo": "Bitcoin: vendidos recompram, preço vai a US$ 49 mil e devolve parte",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (5h39 de hoje)",
+    "US$ 47.214 · R$ 266.995"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "+5,51% · +6,8% · −22,8%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.173 · −62,58%"
+   ],
+   [
+    "ETFs à vista nos EUA (22/12)",
+    "saída de US$ 77,4 mi"
+   ]
+  ],
+  "texto": "O BTC passou a manhã de terça abaixo de US$ 45 mil e depois disparou até US$ 49.271, fechando o dia a US$ 47.978 (+6,6%). O estopim: a Anthropic publicou mais de 200 notas de pesquisa em criptografia e matemática, entre elas a análise de uma proposta para proteger o Bitcoin de computadores quânticos, e quem estava vendido alavancado correu para recomprar. Em 24 horas, US$ 621,3 milhões em posições foram liquidadas, US$ 404,9 milhões delas de vendidos. Finwire (CryptoQuant), AktienCheck, Invezz (CoinGlass)",
+  "leitura": "Leitura gráfica: suportes em US$ 46.678 (mínima da madrugada), 45.000 e 43.686; resistências em 48.080 (máxima da madrugada), 49.271 (máxima de 24 horas) e 50.000. Tendência de curto prazo: lateral, abaixo da média de 50 dias (US$ 56.265).",
+  "vies": "Viés do Araque (opinião): baixa leve, convicção baixa. Alta feita de liquidação de vendidos, ETFs ainda vendendo e juro americano acima de 5%. Risco do contrário: com 65% das liquidações em vendidos e medo extremo, nova rodada de recompra pode levar o preço aos US$ 50 mil antes do vencimento de sexta. Conferência: acerta se o BTC estiver abaixo de US$ 47.214 na leitura de sábado, 26/12, às 5h (horário de Brasília)."
+ }
+}

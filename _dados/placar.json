@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "mes": "2026-12",
- "acertos": 8,
- "erros": 7,
+ "acertos": 10,
+ "erros": 8,
  "regras": "Palpite: a faixa e o viés são conferidos pelo fechamento do Ibovespa no dia da edição. Gatilho e cripto: viés de alta acerta se o ativo subir na janela definida; viés de baixa acerta se cair; neutro/fora não pontua. Placar zera no 1º dia útil de cada mês e guarda o histórico em 'historico'.",
  "pendentes": [
   {
@@ -10,22 +10,11 @@
    "tipo": "gatilho_semana",
    "ativo": "Ibovespa (IPCA-15)",
    "vies": "baixa leve",
-   "regra": "Ibovespa fecha 23/12/2026 abaixo do fechamento de 22/12/2026",
+   "regra": "Ibovespa fecha 23/12/2026 abaixo do fechamento de 22/12/2026 (165.944,87)",
    "conferir_em": "2026-12-23",
    "categoria": "gatilho",
    "pagina": 7,
-   "observacao": "Viés de baixa leve reafirmado na Ed_19, Ed_20, Ed_21 e Ed_22 (gatilho da semana de 21 a 23/12)."
-  },
-  {
-   "origem": "Ed_20_12_26_TA",
-   "tipo": "cripto",
-   "categoria": "cripto",
-   "pagina": 6,
-   "ativo": "BTC",
-   "vies": "baixa leve",
-   "regra": "BTC abaixo de US$ 46.438 na leitura de quarta-feira, 23/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
-   "conferir_em": "2026-12-23",
-   "observacao": "BTC a US$ 46.438 às 4h13 de 20/12 (Coinpaprika)."
+   "observacao": "Viés de baixa leve reafirmado na Ed_19, Ed_20, Ed_21, Ed_22 e Ed_23 (na Ed_23, cartão do dia com a mesma régua; não abriu novo pendente). Fechamento de 22/12: 165.944,87."
   },
   {
    "origem": "Ed_21_12_26_TA",
@@ -40,26 +29,6 @@
   },
   {
    "origem": "Ed_22_12_26_TA",
-   "tipo": "palpite_vies",
-   "categoria": "palpite",
-   "pagina": 2,
-   "ativo": "Ibovespa",
-   "vies": "baixa leve",
-   "regra": "Viés de baixa: Ibovespa fecha 22/12/2026 abaixo de 167.388,41 (fechamento de 21/12)",
-   "conferir_em": "2026-12-22"
-  },
-  {
-   "origem": "Ed_22_12_26_TA",
-   "tipo": "palpite_faixa",
-   "categoria": "palpite",
-   "pagina": 2,
-   "ativo": "Ibovespa",
-   "vies": "baixa leve",
-   "regra": "Ibovespa fecha 22/12/2026 entre 165.700 e 168.700 pontos",
-   "conferir_em": "2026-12-22"
-  },
-  {
-   "origem": "Ed_22_12_26_TA",
    "tipo": "cripto",
    "categoria": "cripto",
    "pagina": 6,
@@ -68,6 +37,37 @@
    "regra": "BTC abaixo de US$ 44.899 na leitura de sexta-feira, 25/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
    "conferir_em": "2026-12-25",
    "observacao": "BTC a US$ 44.899 às 2h43 de 22/12 (CoinGlass)."
+  },
+  {
+   "origem": "Ed_23_12_26_TA",
+   "tipo": "palpite_vies",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Viés de baixa: Ibovespa fecha 23/12/2026 abaixo de 165.944,87 (fechamento de 22/12)",
+   "conferir_em": "2026-12-23"
+  },
+  {
+   "origem": "Ed_23_12_26_TA",
+   "tipo": "palpite_faixa",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Ibovespa fecha 23/12/2026 entre 164.400 e 167.400 pontos",
+   "conferir_em": "2026-12-23"
+  },
+  {
+   "origem": "Ed_23_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 47.214 na leitura de sábado, 26/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-26",
+   "observacao": "BTC a US$ 47.214 às 5h39 de 23/12 (BTC-Echo)."
   }
  ],
  "nao_pontuam": [
@@ -77,7 +77,8 @@
   "LPR da China, Focus e confiança do consumidor (21 e 22/12): sem direção, só na agenda (Ed_20)",
   "Focus, votações da Câmara e confiança do consumidor (21 e 22/12): sem direção, só na agenda (Ed_21)",
   "Conference Board, confiança do consumidor da FGV, plenário do STF sobre a reforma tributária e promessa da Guarda Revolucionária (22/12): sem direção ou sem data, só na agenda e no radar (Ed_22)",
-  "PETR4 negociando ex-proventos em 22/12: desconto contábil, não virou gatilho (Ed_22)"
+  "PETR4 negociando ex-proventos em 22/12: desconto contábil, não virou gatilho (Ed_22)",
+  "Equipe da Fazenda, fato relevante da Petrobras (estratégia de preços), lei dos chips e ataques em Ormuz (23/12): sem direção ou sem data, só no radar (Ed_23)"
  ],
  "conferidos": [
   {
@@ -264,12 +265,52 @@
    "resultado": "erro",
    "conferido_em": "2026-12-22",
    "encerrado_antes": "virada de viés para neutro"
+  },
+  {
+   "origem": "Ed_22_12_26_TA",
+   "tipo": "palpite_vies",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Viés de baixa: Ibovespa fecha 22/12/2026 abaixo de 167.388,41 (fechamento de 21/12)",
+   "conferir_em": "2026-12-22",
+   "numero_real": "Ibovespa fechou 22/12 em 165.944,87 (−0,86%) (SpaceMoney, Gazeta Mercantil, TradeMap)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-23"
+  },
+  {
+   "origem": "Ed_22_12_26_TA",
+   "tipo": "palpite_faixa",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Ibovespa fecha 22/12/2026 entre 165.700 e 168.700 pontos",
+   "conferir_em": "2026-12-22",
+   "numero_real": "Ibovespa fechou 22/12 em 165.944,87 (−0,86%), dentro da faixa, 245 pontos acima do piso (SpaceMoney, Gazeta Mercantil)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-23"
+  },
+  {
+   "origem": "Ed_20_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 46.438 na leitura de quarta-feira, 23/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-23",
+   "observacao": "BTC a US$ 46.438 às 4h13 de 20/12 (Coinpaprika).",
+   "numero_real": "BTC a US$ 47.248 às 4h14 de 23/12 (Bitstamp, via AktienCheck) e a US$ 47.214 às 5h39 (BTC-Echo), acima da régua de US$ 46.438",
+   "resultado": "erro",
+   "conferido_em": "2026-12-23"
   }
  ],
  "historico": [],
- "aproveitamento_mes": "53%",
- "ultimo_resultado": "Direção do Ibovespa de 21/12: acertou",
- "comentario": "Acertei a direção e errei a faixa por 588 pontos: sei para onde vai o ônibus, só não sei em que ponto ele para.",
+ "aproveitamento_mes": "56%",
+ "ultimo_resultado": "Direção do Ibovespa de 22/12: acertou",
+ "comentario": "Acertei a bolsa duas vezes e errei o Bitcoin: amigo-secreto de firma, dois gostaram do presente e um vai trocar na loja.",
  "erratas": [
   "Ed_19_12_26_TA: dólar de 18/12 fechou a R$ 5,659 (−0,32%), não R$ 5,660 (−0,31%); máxima do Ibovespa em 18/12 foi 165.225, não 165.255 (InfoMoney e B3). Publicada na Ed_20_12_26_TA.",
   "Ed_21_12_26_TA: o Nikkei de 21/12 fechou em 61.438,76 (+1,58%), não em 60.993 (+0,84%), leitura anterior ao fechamento (Ad-hoc News, HK MoneyClub). Publicada na Ed_22_12_26_TA."
