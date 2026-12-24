@@ -1,0 +1,142 @@
+{
+ "versao": 1,
+ "codigo": "Ed_24_12_26_TA",
+ "manchete": "Equipe de Trabuco leva o Ibovespa para perto dos 167 mil antes do Natal; com a B3 fechada até segunda, Nova York tem meio pregão e o petróleo fica nos US$ 90",
+ "linha_fina": "O Ibovespa subiu 0,63% na quarta (23), a 166.987 pontos, e fechou a semana do Natal com alta de 1,17%, puxado pelos bancos e pela confirmação da equipe de Luiz Carlos Trabuco na Fazenda.",
+ "bom_dia": "A B3 tirou folga, o Papai Noel não. O jornal ficou do lado dele e saiu às 6h, com rabanada de brinde.",
+ "nota_editor": "edição de feriado. Números de fechamento de quarta (23/12), o último pregão da B3 antes do Natal; Ásia, Europa, futuros, petróleo e minério lidos na madrugada e no começo da manhã de hoje; Bitcoin às 4h29 (horário de Brasília). Hoje não há pregão na B3.",
+ "ligado": [
+  "<b>Minério na mínima desde 2022:</b> em Dalian, o contrato mais negociado tocou 612 iuanes nesta quinta, o menor nível desde 1º/11/2022, e fechou a 619 (−0,56%); em Singapura, a mínima foi de US$ 84,10, a menor desde 07/11/2022. O que observar: Vale na reabertura de segunda (28) e os 612 iuanes como suporte.",
+  "<b>Petroleiros atingidos no Golfo:</b> três navios-tanque foram atingidos por drones perto de Basra, no Iraque, na quarta (fontes iraquianas), e o Irã diz que mais quatro bateram em minas em Ormuz, sem confirmação independente. O Brent caiu 3,46% mesmo assim, a US$ 90,65. O que observar: os US$ 90 do Brent e Petrobras e PRIO na segunda."
+ ],
+ "ligado_curto": [
+  "Minério na mínima desde 2022",
+  "Petroleiros atingidos no Golfo"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "166.987",
+   "var": "▲ 0,63% (fech. 23/12)",
+   "cls": "up",
+   "obs": "Dezembro: −6,37%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,648",
+   "var": "▼ 0,13% (fech. 23/12)",
+   "cls": "up",
+   "obs": "Na semana: −0,22%"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,540%",
+   "var": "▲ 0,012 p.p. (23/12)",
+   "cls": "dn",
+   "obs": "jan/31: 13,570%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "IPCA-15 de dez.: 5,08%"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "85% de chance de alta em 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.378",
+   "var": "▲ 0,82% (fech. 23/12)",
+   "cls": "up",
+   "obs": "futuro às 2h59: +0,2%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "25.029",
+   "var": "▲ 1,14% (fech. 23/12)",
+   "cls": "up",
+   "obs": "Nasdaq 100 futuro: +0,2%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "50.106",
+   "var": "▲ 0,65% (fech. 23/12)",
+   "cls": "up",
+   "obs": "futuro às 2h59: +0,3%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "5,024%",
+   "var": "▲ 0,008 p.p. (23/12)",
+   "cls": "dn",
+   "obs": "Nova York: meio pregão hoje"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 90,65",
+   "var": "▼ 3,46% (fech. 23/12)",
+   "cls": "dn",
+   "obs": "às 4h25: US$ 90,20 (−0,5%)"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 47.825",
+   "var": "▲ 0,92% (24h)",
+   "cls": "up",
+   "obs": "leitura 4h29 de hoje"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Vale e minério",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "Minério na mínima desde 2022, reflexo na reabertura, segunda 28/12, às 10h",
+   "texto": "Vale e minério Viés: baixa leve Minério na mínima desde 2022, reflexo na reabertura, segunda 28/12, às 10h Gatilho: nesta quinta (24), com a B3 já fechada, o contrato mais negociado de minério em Dalian tocou 612 iuanes, o menor nível desde 1º/11/2022, e fechou a 619 (−0,56%). A Vale só reage na reabertura, segunda (28), às 10h, com quatro dias de minério para ajustar de uma vez. Dalian: 619,0 iuanes (−0,56%) em 24/12; na véspera, chegou a subir a 626,5 com apostas de reposição de estoques. Singapura: o contrato de janeiro tocou US$ 84,10 nesta quinta, a mínima desde 07/11/2022; valia US$ 85,50 (+0,11%) à 0h01. Oferta: a estatal chinesa CMRG liberou entregas de minério da Fortescue, sinal de fim de uma disputa de seis meses, com estoques nos portos em alta e demanda fraca. A ação: VALE3 fechou 23/12 a R$ 55,10 (+0,29%), depois de cair 1,45% em 22/12, a R$ 54,94. Contrapeso: o carvão de coque subiu 2,93% em Dalian, a maior cotação desde 15/12, e a reposição antes do Ano-Novo Lunar, no começo de fevereiro, limita a queda. Viés do Araque (opinião): baixa leve para VALE3 até o último pregão do ano, convicção baixa: o minério renovou a mínima de quatro anos depois do fechamento, e a oferta da Fortescue tende a voltar ao mercado chinês. Risco do contrário: analistas ouvidos pela Reuters dizem que a oferta maior já está em grande parte no preço, e a reposição de estoques antes do Ano-Novo Lunar pode trazer o minério de volta. Muda de ideia se: Dalian voltar acima de 626,5 iuanes, o nível da manhã de 23/12, antes de segunda. Posição: fora. Conferência: acerta se VALE3 fechar 30/12, o último pregão da semana que vem, abaixo de R$ 55,10 (fechamento de 23/12). Tirada do Araque O minério caiu na China enquanto a B3 abria o espumante. Na segunda, a Vale volta do feriado e descobre a conta. Depois não chora: quem viaja no Natal também chega em casa e encontra a geladeira vazia.",
+   "data_evento": "2026-12-28"
+  }
+ ],
+ "palpite": "Hoje não tem pregão na B3 feriado Véspera de Natal: sem Palpite do dia. Hoje, o único gráfico com tendência de alta garantida é o da balança depois da ceia. Próximo pregão segunda-feira, 28/12, abertura às 10h Último de 2026 quarta-feira, 30/12 Sem pregão 24, 25 e 31/12 e 1º/01 Volta em 2027 segunda-feira, 04/01 Conferência do Araque (24/12): Direção do Ibovespa (baixa, abaixo de 165.944,87): fechou 23/12 em 166.987,43 (+0,63%), 1.043 pontos acima, errou . Faixa do Ibovespa (164.400 a 167.400): dentro, 413 pontos abaixo do teto, acertou . Gatilho da semana (inflação, baixa leve desde 15/12, ab",
+ "cripto": {
+  "titulo": "Bitcoin: ETFs voltam a comprar e o preço segura os US$ 47 mil na véspera do vencimento",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (4h29 de hoje)",
+    "US$ 47.825 · R$ 270.097"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "+0,92% · +6,82% · −19,95%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.198 · −62,10%"
+   ],
+   [
+    "ETFs à vista nos EUA (23/12)",
+    "entrada de US$ 19,8 mi"
+   ]
+  ],
+  "texto": "Depois do salto de terça, quando vendidos alavancados foram obrigados a recomprar, o BTC devolveu parte na quarta, com o PCE quente e o dólar forte, e passou a madrugada entre US$ 46.104 e US$ 47.963. Desta vez, o preço não voltou ao ponto de partida: ganha 6,82% em sete dias. Em 24 horas, só US$ 71,1 milhões em posições foram liquidadas, divididas entre comprados e vendidos, sinal de que o movimento de agora não é mais recompra forçada. CoinGlass, CryptoSlate",
+  "leitura": "Leitura gráfica: suportes em US$ 46.104 (mínima de 24 horas), 45.000 e 43.400 (linha de alta); resistências em 47.963 (máxima de 24 horas), 48.360 (média exponencial de 20 dias) e 50.000. Tendência de curto prazo: recuperação lateral, ainda abaixo da média de 50 dias (US$ 56.570).",
+  "vies": "Viés do Araque (opinião): alta leve, convicção baixa. O preço segurou o ganho da semana sem depender de liquidações, os ETFs voltaram a comprar e o medo extremo indica que muita gente já vendeu. Risco do contrário: fluxo ainda pequeno, liquidez de feriado e Fed perto de subir juros; um vencimento de opções ruim pode derrubar o preço para os US$ 46 mil. Conferência: acerta se o BTC estiver acima de US$ 47.825 na leitura de domingo, 27/12, às 5h (horário de Brasília)."
+ }
+}
