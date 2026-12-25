@@ -1,21 +1,10 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "mes": "2026-12",
  "acertos": 11,
- "erros": 11,
+ "erros": 12,
  "regras": "Palpite: a faixa e o viés são conferidos pelo fechamento do Ibovespa no dia da edição. Gatilho e cripto: viés de alta acerta se o ativo subir na janela definida; viés de baixa acerta se cair; neutro/fora não pontua. Placar zera no 1º dia útil de cada mês e guarda o histórico em 'historico'.",
  "pendentes": [
-  {
-   "origem": "Ed_22_12_26_TA",
-   "tipo": "cripto",
-   "categoria": "cripto",
-   "pagina": 6,
-   "ativo": "BTC",
-   "vies": "baixa leve",
-   "regra": "BTC abaixo de US$ 44.899 na leitura de sexta-feira, 25/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
-   "conferir_em": "2026-12-25",
-   "observacao": "BTC a US$ 44.899 às 2h43 de 22/12 (CoinGlass)."
-  },
   {
    "origem": "Ed_23_12_26_TA",
    "tipo": "cripto",
@@ -47,7 +36,18 @@
    "vies": "baixa leve",
    "regra": "VALE3 fecha 30/12/2026 abaixo de R$ 55,10 (fechamento de 23/12/2026)",
    "conferir_em": "2026-12-30",
-   "observacao": "Tema 'Vale e minério'. Minério em Dalian tocou 612 iuanes em 24/12, mínima desde 01/11/2022, e fechou a 619 (−0,56%). Referência: último fechamento antes da edição (23/12)."
+   "observacao": "Tema 'Vale e minério'. Minério em Dalian tocou 612 iuanes em 24/12, mínima desde 01/11/2022, e fechou a 619 (−0,56%). Referência: último fechamento antes da edição (23/12). Viés de baixa leve mantido na Ed_25_12_26_TA, sem novo pendente."
+  },
+  {
+   "origem": "Ed_25_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "alta leve",
+   "regra": "BTC acima de US$ 50.030 na leitura de segunda-feira, 28/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-28",
+   "observacao": "BTC a US$ 50.029,90 às 5h de 25/12 (OKX via Global View)."
   }
  ],
  "nao_pontuam": [
@@ -59,7 +59,8 @@
   "Conference Board, confiança do consumidor da FGV, plenário do STF sobre a reforma tributária e promessa da Guarda Revolucionária (22/12): sem direção ou sem data, só na agenda e no radar (Ed_22)",
   "PETR4 negociando ex-proventos em 22/12: desconto contábil, não virou gatilho (Ed_22)",
   "Equipe da Fazenda, fato relevante da Petrobras (estratégia de preços), lei dos chips e ataques em Ormuz (23/12): sem direção ou sem data, só no radar (Ed_23)",
-  "IGP-M (29/12), datas-com de 28/12, Petrobras e Brent (ataques no Golfo sem data), lei dos chips (veto sem data) e vencimento de opções de bitcoin (25/12): sem direção ou sem data, só na agenda e no radar (Ed_24)"
+  "IGP-M (29/12), datas-com de 28/12, Petrobras e Brent (ataques no Golfo sem data), lei dos chips (veto sem data) e vencimento de opções de bitcoin (25/12): sem direção ou sem data, só na agenda e no radar (Ed_24)",
+  "Ata do Fed (30/12), sanção da lei dos chips, promessas do pronunciamento de Natal, Brent e ataques no Golfo de Omã (sem data de escalada) e datas-com de 28/12: sem direção ou sem data, só na agenda e no radar (Ed_25)"
  ],
  "conferidos": [
   {
@@ -340,12 +341,26 @@
    "numero_real": "Ibovespa fechou 23/12 em 166.987,43 (+0,63%), dentro da faixa, 412,57 pontos abaixo do teto de 167.400 (Exame, SpaceMoney, TradeMap)",
    "resultado": "acerto",
    "conferido_em": "2026-12-24"
+  },
+  {
+   "origem": "Ed_22_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 44.899 na leitura de sexta-feira, 25/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-25",
+   "observacao": "BTC a US$ 44.899 às 2h43 de 22/12 (CoinGlass).",
+   "numero_real": "BTC a US$ 50.029,90 às 5h00 de 25/12 (horário de Brasília; 08h00 UTC) na OKX, via Global View; US$ 5.131 acima da régua de US$ 44.899 (às 4h11, US$ 49.786,1, Investing.com)",
+   "resultado": "erro",
+   "conferido_em": "2026-12-25"
   }
  ],
  "historico": [],
- "aproveitamento_mes": "50%",
- "ultimo_resultado": "Bitcoin de 24/12: errou",
- "comentario": "Onze acertos e onze erros: ceia com o sogro, metade da noite eu tenho razão e a outra metade ele também.",
+ "aproveitamento_mes": "48%",
+ "ultimo_resultado": "Bitcoin de 25/12: errou",
+ "comentario": "Onze a doze no Natal: quem acertou a direção hoje foi o bitcoin, e ele nem assina o jornal.",
  "erratas": [
   "Ed_19_12_26_TA: dólar de 18/12 fechou a R$ 5,659 (−0,32%), não R$ 5,660 (−0,31%); máxima do Ibovespa em 18/12 foi 165.225, não 165.255 (InfoMoney e B3). Publicada na Ed_20_12_26_TA.",
   "Ed_21_12_26_TA: o Nikkei de 21/12 fechou em 61.438,76 (+1,58%), não em 60.993 (+0,84%), leitura anterior ao fechamento (Ad-hoc News, HK MoneyClub). Publicada na Ed_22_12_26_TA."
