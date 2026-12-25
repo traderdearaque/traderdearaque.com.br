@@ -1,40 +1,40 @@
 {
- "gerado": "2026-12-24T06:45-03:00",
- "referencia": "fechamento de 23/12/2026",
+ "gerado": "2026-12-25T06:30-03:00",
+ "referencia": "fechamento de 23/12/2026 (B3) e 24/12/2026 (Nova York e Brent)",
  "cotacoes": [
   {
    "k": "Ibovespa",
    "v": "166.987",
    "var": 0.63,
    "dt": "fech. 23/12",
-   "fonte": "B3/SpaceMoney/Jovem Pan/Suno/Dados de Mercado"
+   "fonte": "B3/SpaceMoney/Exame/TradeMap (último pregão; B3 fechada em 24 e 25/12)"
   },
   {
    "k": "Dólar",
    "v": "R$ 5,648",
    "var": -0.13,
    "dt": "fech. 23/12",
-   "fonte": "Jornal Trader de Araque/Floresta Notícias (R$ 5,6476)"
+   "fonte": "Jornal Trader de Araque/SpaceMoney/TradeMap (R$ 5,6476; sem pregão em 24 e 25/12)"
   },
   {
    "k": "S&P 500",
-   "v": "7.378",
-   "var": 0.82,
-   "dt": "fech. 23/12",
-   "fonte": "Ad-hoc News/Swingfolio/KuCoin (7.378,44)"
+   "v": "7.431",
+   "var": 0.71,
+   "dt": "fech. 24/12",
+   "fonte": "AP e The Company Chronicle via jornal Trader de Araque; KuCoin (7.430,93, meio pregão)"
   },
   {
    "k": "Brent",
-   "v": "US$ 90,65",
-   "var": -3.46,
-   "dt": "fech. 23/12",
-   "fonte": "House of Saud/Global Oil Shock/BBN Times (contrato fev/27)"
+   "v": "US$ 90,80",
+   "var": 0.17,
+   "dt": "fech. 24/12",
+   "fonte": "Global Oil Shock, Nation Thailand e Edge Consultancy (contrato fev/27, ICE)"
   },
   {
    "k": "Bitcoin",
-   "v": "US$ 48.217",
-   "var": 2.08,
-   "dt": "24/12 6h35",
+   "v": "US$ 50.024",
+   "var": 3.8,
+   "dt": "25/12 6h21",
    "fonte": "Coinpaprika"
   },
   {
@@ -42,7 +42,7 @@
    "v": "619 iuanes",
    "var": -0.56,
    "dt": "Dalian 24/12",
-   "fonte": "JRJ (金融界, fechamento do pregão diurno de 24/12: 619,0 iuanes, −0,56%; ajuste 622,5) e Reuters via Business Recorder (Dalian, contrato mais negociado, maio/27; mínima de 612, a menor desde 01/11/2022). Singapura (jan.): US$ 85,50 (+0,11%) às 3h01 GMT de 24/12, mínima de US$ 84,10"
+   "fonte": "JRJ (金融界, fechamento do pregão diurno de 24/12: 619,0 iuanes, −0,56%) e Reuters via Business Recorder (contrato mais negociado, maio/27). Em 25/12 Dalian abriu e fechou em leve alta (Cailianshe via Nvdium), mas o número do fechamento não foi achado; Singapura fechada no Natal"
   }
  ],
  "acoes": {
