@@ -1,0 +1,140 @@
+{
+ "versao": 1,
+ "codigo": "Ed_26_12_26_TA",
+ "manchete": "Ibovespa sobe 1,17% na semana do Natal e quebra três semanas de queda; Wall Street emenda a segunda alta semanal, o bitcoin devolve os US$ 50 mil e um petroleiro é atingido no litoral saudita",
+ "linha_fina": "Em três pregões, o Ibovespa subiu 1,17%, a 166.987 pontos, e interrompeu três semanas seguidas de queda: alta de 1,41% na segunda com o adiamento da reforma tributária, queda de 0,86% na terça com os chips e a Vale, e alta de…",
+ "bom_dia": "Semana de três pregões e dois feriados: o Ibovespa trabalhou menos que o Papai Noel e ainda subiu 1,17%.",
+ "nota_editor": "edição de sábado, “A semana que passou”. B3 com o fechamento de quarta (23/12), o último pregão da semana; Nova York, petróleo e ouro com o meio pregão de quinta (24/12); Europa com o fechamento de quarta (23/12); Tóquio, Xangai e minério com a sexta (25/12); variações da semana contra o fechamento de 18/12; Bitcoin às 5h de hoje (horário de Brasília).",
+ "ligado": [
+  "<b>Petroleiro atingido perto de Jubail:</b> na sexta (25), a agência britânica UKMTO informou que um navio-tanque foi atingido por um projétil não identificado a 66 milhas náuticas a nordeste de Al Jubail, na Arábia Saudita, já dentro do Golfo Pérsico; o incêndio foi apagado e a tripulação está a salvo. É o terceiro navio atacado na região em dois dias, depois dos casos perto de Sohar e Shinas, em Omã. A ICE estava fechada e o Brent parou em US$ 90,80. O que observar: o Brent na reabertura de segunda (28) e Petrobras, PRIO e aéreas."
+ ],
+ "ligado_curto": [
+  "Petroleiro atingido perto de Jubail"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "166.987",
+   "var": "▲ 1,17% na semana",
+   "cls": "up",
+   "obs": "fech. 23/12: +0,63%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,648",
+   "var": "▼ 0,22% na semana",
+   "cls": "up",
+   "obs": "fech. 23/12: −0,10%"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,540%",
+   "var": "▼ 0,05 p.p. na semana",
+   "cls": "up",
+   "obs": "jan/31: 13,570%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "IPCA-15 de dez.: 5,08%"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Ata do Fed: 30/12, 16h"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.431",
+   "var": "▲ 1,78% na semana",
+   "cls": "up",
+   "obs": "fech. 24/12: +0,71%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "25.187",
+   "var": "▲ 1,20% na semana",
+   "cls": "up",
+   "obs": "fech. 24/12: +0,63%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "50.539",
+   "var": "▲ 1,95% na semana",
+   "cls": "up",
+   "obs": "fech. 24/12: +0,86%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "5,03%",
+   "var": "▲ 0,05 p.p. na semana",
+   "cls": "dn",
+   "obs": "fech. 24/12: estável"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 90,80",
+   "var": "▲ 0,87% na semana",
+   "cls": "fl",
+   "obs": "fech. 24/12; ICE volta seg."
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 49.202",
+   "var": "▲ 4,61% em 7 dias",
+   "cls": "up",
+   "obs": "5h de hoje; 24h: −1,65%"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Vale e minério",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "Minério e Vale na reabertura, segunda 28/12, às 10h, até o último pregão, quarta 30/12",
+   "texto": "Vale e minério Viés: baixa leve Minério e Vale na reabertura, segunda 28/12, às 10h, até o último pregão, quarta 30/12 Gatilho: desde o fechamento da B3 de quarta (23), o minério em Dalian tocou 612 iuanes, o menor nível desde 1º/11/2022, e depois se recuperou na sexta (25), com vendidos recomprando. A Vale só reage na reabertura, segunda (28), às 10h; são três pregões até o fim do ano. Dalian: mai/27 fechou 25/12 a 625,5 iuanes (+0,17%), alta de 0,24% na semana, a primeira em três (Reuters). Demanda: ferro-gusa a 2,23 milhões de toneladas por dia em 24/12, mínima em nove meses; só 7% das siderúrgicas lucram, contra 38% um ano antes (Mysteel). Oferta: a Fortescue fechou o contrato de vendas com a estatal chinesa CMRG, que liberou minério retido nos portos; o estoque nos portos subiu 1,92 milhão de toneladas na semana até 25/12 (10jqka). A ação: VALE3 fechou 23/12 a R$ 55,10 (+0,29%), depois de cair 1,45% em 22/12, a R$ 54,94. Contrapeso: o S&P subiu 0,71% na quinta, com a B3 fechada, e a reposição de estoques antes do Ano-Novo Lunar, em fevereiro, pode segurar o minério. Viés do Araque (opinião): baixa leve para VALE3 até o último pregão do ano, convicção baixa: a recuperação de sexta veio de recompra de vendidos, não de demanda, e o estoque nos portos continua subindo. Risco do contrário: o minério já se afastou da mínima, ficou a 1 iuane do nível que faria o editor mudar de ideia, e a alta de Nova York pode puxar a bolsa inteira na segunda. Muda de ideia se: Dalian fechar acima de 626,5 iuanes, o nível da manhã de 23/12. Posição: fora. Conferência: acerta se VALE3 fechar 30/12, o último pregão da semana que vem, abaixo de R$ 55,10 (fechamento de 23/12). Tirada do Araque O minério ficou a um iuane de me fazer mudar de ideia. Um iuane, a gorjeta do flanelinha de Dalian. Se fechar acima disso na segunda, o jornal troca de lado sem vergonha, porque teimosia em mercado custa mais caro que a ceia.",
+   "data_evento": "2026-12-28"
+  }
+ ],
+ "palpite": "Hoje não tem pregão na B3 sábado Sábado: sem Palpite do dia. Hoje, a única carteira que se mexe é a da sogra, cobrando o amigo-secreto que você ficou devendo. Próximo pregão segunda-feira, 28/12, abertura às 10h Último de 2026 quarta-feira, 30/12 Sem pregão 31/12 e 1º/01 Volta em 2027 segunda-feira, 04/01 Conferência do Araque (26/12): Bitcoin (régua de 23/12: baixa leve, abaixo de US$ 47.214 na leitura de hoje, às 5h): US$ 49.202 às 5h (Chainlink, via Limitless), US$ 1.988 acima, errou . Mea culpa: o viés de baixa saiu na quarta, com o BTC a US$ 47.214; vieram a trégua com a China, a volta do",
+ "cripto": {
+  "titulo": "Bitcoin: a alta de Natal bate nos US$ 50 mil e devolve no sábado",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (5h de hoje)",
+    "US$ 49.202 · R$ 277.875"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "−1,65% · +4,61% · −18,92%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.198 · −61,01%"
+   ],
+   [
+    "ETFs à vista nos EUA (24/12)",
+    "entrada de US$ 281,7 mi"
+   ]
+  ],
+  "texto": "A semana do BTC teve três fases. Na segunda (21), caiu a US$ 44.984 com saída de US$ 216,6 milhões dos ETFs. Depois veio a recuperação: trégua com a China até julho, recompra forçada de vendidos e a volta do dinheiro aos ETFs, que fecharam os quatro dias com entrada líquida de US$ 7,6 milhões, graças aos US$ 281,7 milhões da quinta. No Natal, chegou a US$ 50.681 na Coinbase. crypto.news, Cryptopolitan (Farside), FinanceFeeds",
+  "leitura": "Leitura gráfica: suportes em US$ 48.705 (mínima de hoje), 47.503 (média de 200 horas) e 46.104 (mínima de 24/12); resistências em 50.681 (máxima de 25/12), 51.023 (máxima de 09/12) e 55.744 (média exponencial de 50 dias). Tendência de curto prazo: lateral, entre a média de 20 dias (US$ 48.668) e a de 50.",
+  "vies": "Viés do Araque (opinião): baixa leve, convicção baixa. Duas tentativas falharam nos 50 mil em dezembro, a alta foi recompra forçada e o fim de semana chega sem ETF. Risco do contrário: os ETFs reabrem segunda depois de dois dias de entrada, e Nova York vem de duas semanas de alta. Conferência: acerta se o BTC estiver abaixo de US$ 49.202 na leitura de terça-feira, 29/12, às 5h (horário de Brasília)."
+ }
+}

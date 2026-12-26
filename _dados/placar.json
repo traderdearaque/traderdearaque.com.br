@@ -1,21 +1,10 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "mes": "2026-12",
  "acertos": 11,
- "erros": 12,
+ "erros": 13,
  "regras": "Palpite: a faixa e o viés são conferidos pelo fechamento do Ibovespa no dia da edição. Gatilho e cripto: viés de alta acerta se o ativo subir na janela definida; viés de baixa acerta se cair; neutro/fora não pontua. Placar zera no 1º dia útil de cada mês e guarda o histórico em 'historico'.",
  "pendentes": [
-  {
-   "origem": "Ed_23_12_26_TA",
-   "tipo": "cripto",
-   "categoria": "cripto",
-   "pagina": 6,
-   "ativo": "BTC",
-   "vies": "baixa leve",
-   "regra": "BTC abaixo de US$ 47.214 na leitura de sábado, 26/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
-   "conferir_em": "2026-12-26",
-   "observacao": "BTC a US$ 47.214 às 5h39 de 23/12 (BTC-Echo)."
-  },
   {
    "origem": "Ed_24_12_26_TA",
    "tipo": "cripto",
@@ -36,7 +25,7 @@
    "vies": "baixa leve",
    "regra": "VALE3 fecha 30/12/2026 abaixo de R$ 55,10 (fechamento de 23/12/2026)",
    "conferir_em": "2026-12-30",
-   "observacao": "Tema 'Vale e minério'. Minério em Dalian tocou 612 iuanes em 24/12, mínima desde 01/11/2022, e fechou a 619 (−0,56%). Referência: último fechamento antes da edição (23/12). Viés de baixa leve mantido na Ed_25_12_26_TA, sem novo pendente."
+   "observacao": "Tema 'Vale e minério'. Minério em Dalian tocou 612 iuanes em 24/12, mínima desde 01/11/2022, e fechou a 619 (−0,56%). Referência: último fechamento antes da edição (23/12). Viés de baixa leve mantido na Ed_25_12_26_TA, sem novo pendente. Mantido na Ed_26_12_26_TA, sem novo pendente; Dalian mai/27 fechou 25/12 a 625,5 iuanes (+0,17%), primeira alta semanal em três."
   },
   {
    "origem": "Ed_25_12_26_TA",
@@ -48,6 +37,17 @@
    "regra": "BTC acima de US$ 50.030 na leitura de segunda-feira, 28/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
    "conferir_em": "2026-12-28",
    "observacao": "BTC a US$ 50.029,90 às 5h de 25/12 (OKX via Global View)."
+  },
+  {
+   "origem": "Ed_26_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 49.202 na leitura de terça-feira, 29/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-29",
+   "observacao": "BTC a US$ 49.202,39 às 5h de 26/12 (Chainlink BTC/USD via Limitless)."
   }
  ],
  "nao_pontuam": [
@@ -60,7 +60,8 @@
   "PETR4 negociando ex-proventos em 22/12: desconto contábil, não virou gatilho (Ed_22)",
   "Equipe da Fazenda, fato relevante da Petrobras (estratégia de preços), lei dos chips e ataques em Ormuz (23/12): sem direção ou sem data, só no radar (Ed_23)",
   "IGP-M (29/12), datas-com de 28/12, Petrobras e Brent (ataques no Golfo sem data), lei dos chips (veto sem data) e vencimento de opções de bitcoin (25/12): sem direção ou sem data, só na agenda e no radar (Ed_24)",
-  "Ata do Fed (30/12), sanção da lei dos chips, promessas do pronunciamento de Natal, Brent e ataques no Golfo de Omã (sem data de escalada) e datas-com de 28/12: sem direção ou sem data, só na agenda e no radar (Ed_25)"
+  "Ata do Fed (30/12), sanção da lei dos chips, promessas do pronunciamento de Natal, Brent e ataques no Golfo de Omã (sem data de escalada) e datas-com de 28/12: sem direção ou sem data, só na agenda e no radar (Ed_25)",
+  "Ata do Fed (30/12), IGP-M (29/12), Caged e contas públicas (30/12), leilões do Tesouro americano (28 e 29/12), sanção da lei dos chips, ataque perto de Jubail e vencimento do Brent de fevereiro: sem direção ou sem data, só na agenda e no radar (Ed_26)"
  ],
  "conferidos": [
   {
@@ -355,14 +356,51 @@
    "numero_real": "BTC a US$ 50.029,90 às 5h00 de 25/12 (horário de Brasília; 08h00 UTC) na OKX, via Global View; US$ 5.131 acima da régua de US$ 44.899 (às 4h11, US$ 49.786,1, Investing.com)",
    "resultado": "erro",
    "conferido_em": "2026-12-25"
+  },
+  {
+   "origem": "Ed_23_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 47.214 na leitura de sábado, 26/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-26",
+   "observacao": "BTC a US$ 47.214 às 5h39 de 23/12 (BTC-Echo).",
+   "numero_real": "BTC a US$ 49.202,39 às 5h00 de 26/12 (horário de Brasília; 08h00 UTC), Chainlink BTC/USD via Limitless; US$ 1.988 acima da régua de US$ 47.214 (às 3h55, US$ 48.900 na Coinbase, FinanceFeeds)",
+   "resultado": "erro",
+   "conferido_em": "2026-12-26"
   }
  ],
  "historico": [],
- "aproveitamento_mes": "48%",
- "ultimo_resultado": "Bitcoin de 25/12: errou",
- "comentario": "Onze a doze no Natal: quem acertou a direção hoje foi o bitcoin, e ele nem assina o jornal.",
+ "aproveitamento_mes": "46%",
+ "ultimo_resultado": "Bitcoin de 26/12: errou",
+ "comentario": "Seis a nove na semana, cinco erros só no bitcoin: o único ativo que me dá prejuízo sem eu ter comprado.",
  "erratas": [
   "Ed_19_12_26_TA: dólar de 18/12 fechou a R$ 5,659 (−0,32%), não R$ 5,660 (−0,31%); máxima do Ibovespa em 18/12 foi 165.225, não 165.255 (InfoMoney e B3). Publicada na Ed_20_12_26_TA.",
-  "Ed_21_12_26_TA: o Nikkei de 21/12 fechou em 61.438,76 (+1,58%), não em 60.993 (+0,84%), leitura anterior ao fechamento (Ad-hoc News, HK MoneyClub). Publicada na Ed_22_12_26_TA."
- ]
+  "Ed_21_12_26_TA: o Nikkei de 21/12 fechou em 61.438,76 (+1,58%), não em 60.993 (+0,84%), leitura anterior ao fechamento (Ad-hoc News, HK MoneyClub). Publicada na Ed_22_12_26_TA.",
+  "Ed_25_12_26_TA: o Nikkei de 25/12 fechou em 60.245,04 (−0,61%), não em 60.247,34 (−0,59%), e Xangai em 3.557,74 (−0,72%), não em 3.568,51 (−0,4%) (Edge, Kyodo via Financial Frontier). Publicada na Ed_26_12_26_TA."
+ ],
+ "semana_2026-12-21": {
+  "acertos": 6,
+  "erros": 9,
+  "por_tipo": {
+   "palpite_vies": [
+    2,
+    1
+   ],
+   "palpite_faixa": [
+    2,
+    1
+   ],
+   "gatilho_semana": [
+    1,
+    2
+   ],
+   "cripto": [
+    1,
+    5
+   ]
+  }
+ }
 }
