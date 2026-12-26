@@ -1,19 +1,19 @@
 {
- "gerado": "2026-12-25T06:30-03:00",
- "fonte_precos": "Coinpaprika, 25/12 às 6h21 (Brasília); variação de 7 dias também da Coinpaprika",
- "fonte_medo": "alternative.me (valor de 25/12 conferido em TokenPost e KuCoin; a página da alternative.me de 24/12 confirma a série)",
+ "gerado": "2026-12-26T06:50-03:00",
+ "fonte_precos": "Coinpaprika, 26/12 às 3h43 (Brasília); variação de 7 dias também da Coinpaprika; bitcoin conferido na CoinGecko (US$ 49.090, 26/12)",
+ "fonte_medo": "alternative.me (valor de 26/12 citado por FinanceFeeds e The Currency Analytics, ambos de 26/12; a página da alternative.me não abriu nesta execução; série anterior conferida em 25/12)",
  "medo_ganancia": {
   "valor": 15,
   "rotulo": "Medo extremo",
-  "data": "25/12/2026",
+  "data": "26/12/2026",
   "serie": [
-   10,
    12,
    13,
    14,
    12,
    10,
    13,
+   15,
    15
   ]
  },
@@ -21,91 +21,91 @@
   {
    "s": "BTC",
    "n": "Bitcoin",
-   "p": 50024.17,
-   "mc": 1010000000000,
-   "d24": 3.8,
-   "d7": 13.04,
+   "p": 48970.51,
+   "mc": 985500000000,
+   "d24": -1.01,
+   "d7": 3.99,
    "stable": false
   },
   {
    "s": "ETH",
    "n": "Ethereum",
-   "p": 1592.66,
-   "mc": 194840000000,
-   "d24": 1.66,
-   "d7": 11.81,
+   "p": 1558.0,
+   "mc": 190600000000,
+   "d24": -0.54,
+   "d7": -0.71,
    "stable": false
   },
   {
    "s": "BNB",
    "n": "BNB",
-   "p": 469.73,
-   "mc": 61770000000,
-   "d24": 1.81,
-   "d7": 9.19,
+   "p": 462.42,
+   "mc": 60810000000,
+   "d24": -0.55,
+   "d7": 1.6,
    "stable": false
   },
   {
    "s": "XRP",
    "n": "XRP",
-   "p": 0.8185,
-   "mc": 52180000000,
-   "d24": 3.93,
-   "d7": 8.28,
+   "p": 0.8036,
+   "mc": 51230000000,
+   "d24": -1.26,
+   "d7": 1.04,
    "stable": false
   },
   {
    "s": "SOL",
    "n": "Solana",
-   "p": 61.84,
-   "mc": 36890000000,
-   "d24": 2.41,
-   "d7": 12.53,
+   "p": 59.89,
+   "mc": 35730000000,
+   "d24": -2.39,
+   "d7": -0.65,
    "stable": false
   },
   {
    "s": "TRX",
    "n": "TRON",
-   "p": 0.286,
-   "mc": 27200000000,
+   "p": 0.2862,
+   "mc": 27220000000,
    "d24": 0.06,
-   "d7": 1.92,
+   "d7": 1.34,
    "stable": false
   },
   {
    "s": "HYPE",
    "n": "Hyperliquid",
-   "p": 70.29,
-   "mc": 16530000000,
-   "d24": 1.06,
-   "d7": 10.66,
+   "p": 69.06,
+   "mc": 16230000000,
+   "d24": -1.34,
+   "d7": 4.75,
    "stable": false
   },
   {
    "s": "ZEC",
    "n": "Zcash",
-   "p": 819.45,
-   "mc": 14020000000,
-   "d24": 9.47,
-   "d7": 28.59,
+   "p": 796.84,
+   "mc": 13640000000,
+   "d24": -0.89,
+   "d7": 16.65,
    "stable": false
   },
   {
    "s": "LEO",
    "n": "LEO Token",
-   "p": 8.898,
+   "p": 8.9,
    "mc": 8190000000,
-   "d24": 0.03,
-   "d7": -1.04,
+   "d24": 0.01,
+   "d7": -1.13,
    "stable": false
   },
   {
    "s": "DOGE",
    "n": "Dogecoin",
-   "p": 0.0506,
-   "mc": 7960000000,
-   "d24": 0.44,
-   "d7": 10.9,
+   "p": 0.04918,
+   "mc": 7740000000,
+   "d24": -1.97,
+   "d7": -1.43,
    "stable": false
   }
  ],
@@ -116,29 +116,25 @@
  },
  "analise": [
   {
-   "titulo": "Bitcoin volta aos US$ 50 mil no Natal: ETF comprando e vendido recomprando",
+   "titulo": "Bitcoin bate nos US$ 50 mil no Natal e devolve no sábado",
    "texto": [
-    "Às 6h21 de Brasília desta sexta (25), o bitcoin valia US$ 50.024, alta de 3,80% em 24 horas e de 13,0% em sete dias (Coinpaprika). Na madrugada, tocou US$ 50.289,70 na OKX, a primeira vez acima dos 50 mil desde 09/12. Mesmo assim, segue 60% abaixo da máxima histórica de US$ 126.198, de 06/10/2025.",
-    "Desta vez a subida tem dinheiro novo por trás. Na quinta (24), dia de meio pregão em Nova York, os ETFs de bitcoin à vista tiveram entrada de US$ 281,7 milhões, a maior da semana: US$ 140,8 milhões no FBTC, da Fidelity, e US$ 135,7 milhões no IBIT, da BlackRock (Farside, via The Crypto Basic). Em duas sessões, voltaram US$ 301,5 milhões, mais do que os US$ 293,9 milhões que tinham saído em 21 e 22/12. E quem apostou na queda pagou: em 24 horas, cerca de US$ 162,6 milhões em posições alavancadas foram liquidadas, US$ 119 milhões delas vendidas (Crypto Daily). Vendido obrigado a recomprar empurra o preço para cima."
+    "Às 3h43 de Brasília deste sábado (26), o bitcoin valia US$ 48.971, queda de 1,01% em 24 horas e alta de 3,99% em sete dias (Coinpaprika). No Natal, chegou a US$ 50.681 na Coinbase, o maior preço desde 09/12. Na madrugada de hoje, entre 23h de sexta e 1h de sábado, caiu até US$ 48.705, sem notícia que explique (FinanceFeeds).",
+    "A leitura do Araque: a subida foi mais vendido recomprando do que dinheiro novo. Das liquidações de US$ 195,3 milhões em 24 horas, US$ 121 milhões foram de quem apostava na queda (CoinGlass). Esse combustível acaba rápido. O dinheiro novo apareceu num dia só: na quinta (24), os ETFs de bitcoin à vista nos EUA receberam US$ 281,7 milhões, US$ 140,8 milhões no FBTC, da Fidelity, e US$ 135,7 milhões no IBIT, da BlackRock (Farside). Na semana, o saldo ficou em só US$ 7,6 milhões, porque segunda (21) e terça (22) tiveram saída de US$ 293,9 milhões. E os ETFs só voltam a negociar na segunda (28)."
    ]
   },
   {
-   "titulo": "Nova York e o petróleo ajudam; o juro americano e o feriado vazio pesam",
+   "titulo": "Coinbase, juro americano e feriado vazio: o que pesa até segunda",
    "texto": [
-    "O ambiente lá fora melhorou. O Nasdaq subiu 0,63% e o S&P 500, 0,71%, no meio pregão de quinta, e o Brent ficou em US$ 90,80, sem nova disparada, depois de Trump dizer que não tem planos imediatos de voltar a atacar o Irã (CoinDesk). Petróleo mais calmo quer dizer menos medo de inflação. A trégua comercial entre EUA e China também foi estendida até 10/07/2027 (KuCoin).",
-    "O freio continua sendo o juro. O Fed subiu os juros em 9/12, para 4,00–4,25%, o mercado vê 85% de chance de nova alta em 27/01 e o título de 10 anos dos EUA está em 5,03%. O medo e ganância subiu de 13 para 15, mas segue em medo extremo. E a alta veio num mercado de feriado, com pouco volume e o vencimento de cerca de US$ 9,26 bilhões em opções na Deribit hoje: subida em sala vazia costuma ser devolvida com a mesma facilidade quando o pessoal volta das festas."
+    "Na sexta (25), a Coinbase confirmou que um atacante usou uma falha no processamento de depósitos para tirar dinheiro da própria empresa; o dinheiro dos clientes não foi afetado. Rastreadores estimam saídas entre US$ 80 milhões e US$ 86 milhões, número que a Coinbase não confirma. A notícia saiu antes da queda da madrugada e não explica sozinha a devolução, mas não ajuda o humor.",
+    "O pano de fundo segue pesado. O Fed subiu os juros em 9/12, para 4,00–4,25%, e o núcleo do PCE subiu a 3,4% em 12 meses até novembro. A ata do Fed sai na quarta (30), às 16h de Brasília. O medo e ganância está em 15, medo extremo. Com pouco volume e sem ETF até segunda, quem manda é a alavancagem. Viés do Araque (opinião): baixa leve, convicção baixa."
    ]
   }
  ],
  "observar": [
-  "US$ 51.100 (máxima de 09/12): a resistência; às 6h21 de 25/12 o preço estava em US$ 50.024.",
-  "US$ 47.793 (mínima das 24 horas até 5h de 25/12) e US$ 47.500: os suportes.",
-  "ETFs à vista: entrada de US$ 281,7 milhões em 24/12; Nova York volta a negociar na segunda (28).",
-  "Ata do Fed em 30/12, às 16h; mercado vê 85% de chance de alta de juros em 27/01."
+  "US$ 50.681 (máxima de 25/12, Coinbase) e US$ 51.023 (máxima de 09/12): as resistências; às 3h43 de 26/12, o preço estava em US$ 48.971.",
+  "US$ 48.705 (mínima de 26/12) e US$ 46.104 (mínima de 24/12): os suportes.",
+  "ETFs à vista: entrada de US$ 281,7 milhões em 24/12; voltam a negociar na segunda (28).",
+  "Ata do Fed na quarta (30), às 16h de Brasília; juros em 4,00–4,25% desde 9/12."
  ],
- "fontes": "Coinpaprika (25/12, 6h21); alternative.me via TokenPost e KuCoin (25/12); Farside via The Crypto Basic (ETFs, 24/12); Crypto Daily (liquidações, 25/12); CoinDesk e Investing.com (25/12); KuCoin, relatório diário de 25/12 (Nasdaq, S&P 500 e trégua EUA-China); jornal Trader de Araque de 25/12 (máxima de 09/12, mínima de 24 horas, vencimento na Deribit, Fed e T-Note). Texto do Araque.",
- "fora_btc": {
-  "titulo": "Fora do bitcoin: Zcash sobe 28,6% em sete dias",
-  "texto": "A Zcash (ZEC), moeda focada em privacidade, é a oitava da lista sem stablecoins e subiu 9,5% em 24 horas e 28,6% em sete dias, a US$ 819, com valor de mercado de US$ 14 bilhões (Coinpaprika, 6h21). A CoinDesk ligou o salto ao debate sobre criptografia resistente a ataques quânticos. Alta desse tamanho em poucos dias costuma vir com volatilidade forte nos dois sentidos."
- }
+ "fontes": "Coinpaprika (26/12, 3h43) e CoinGecko (26/12); alternative.me via FinanceFeeds e The Currency Analytics (26/12); FinanceFeeds e CoinAlertNews (26/12: máxima de Natal, mínima de sábado, Coinbase, Fed e PCE); Farside via Stablecoin Insider (ETFs, 21 a 24/12); CoinGlass via jornal Trader de Araque (liquidações, 26/12); jornal Trader de Araque de 26/12 (suportes e viés). Texto do Araque."
 }

@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-25T06:30-03:00",
- "referencia": "fechamento de 23/12/2026 (B3) e 24/12/2026 (Nova York e Brent)",
+ "gerado": "2026-12-26T06:50-03:00",
+ "referencia": "fechamento de 23/12/2026 (B3), 24/12/2026 (Nova York e Brent) e 25/12/2026 (Dalian)",
  "cotacoes": [
   {
    "k": "Ibovespa",
@@ -14,7 +14,7 @@
    "v": "R$ 5,648",
    "var": -0.13,
    "dt": "fech. 23/12",
-   "fonte": "Jornal Trader de Araque/SpaceMoney/TradeMap (R$ 5,6476; sem pregão em 24 e 25/12)"
+   "fonte": "NC News (R$ 5,6476, −0,13%; contra R$ 5,655 de 22/12), SiteBarra, SpaceMoney/TradeMap; sem pregão em 24 e 25/12"
   },
   {
    "k": "S&P 500",
@@ -32,17 +32,17 @@
   },
   {
    "k": "Bitcoin",
-   "v": "US$ 50.024",
-   "var": 3.8,
-   "dt": "25/12 6h21",
-   "fonte": "Coinpaprika"
+   "v": "US$ 48.971",
+   "var": -1.01,
+   "dt": "26/12 3h43",
+   "fonte": "Coinpaprika (conferido na CoinGecko: US$ 49.090)"
   },
   {
    "k": "Minério",
-   "v": "619 iuanes",
-   "var": -0.56,
-   "dt": "Dalian 24/12",
-   "fonte": "JRJ (金融界, fechamento do pregão diurno de 24/12: 619,0 iuanes, −0,56%) e Reuters via Business Recorder (contrato mais negociado, maio/27). Em 25/12 Dalian abriu e fechou em leve alta (Cailianshe via Nvdium), mas o número do fechamento não foi achado; Singapura fechada no Natal"
+   "v": "625,5 iuanes",
+   "var": 0.17,
+   "dt": "Dalian 25/12",
+   "fonte": "Panjian (yyyyyyyy.cloud) (contrato mais negociado, maio/27, I2705: 625,5 iuanes, +0,17%, pregão de 25/12) e jornal Trader de Araque de 26/12 (Reuters, Mysteel, 10jqka). Singapura fechada no Natal"
   }
  ],
  "acoes": {
