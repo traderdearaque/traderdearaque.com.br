@@ -1,48 +1,48 @@
 {
- "gerado": "2026-12-26T06:50-03:00",
- "referencia": "fechamento de 23/12/2026 (B3), 24/12/2026 (Nova York e Brent) e 25/12/2026 (Dalian)",
+ "gerado": "2026-12-27T06:40-03:00",
+ "referencia": "fechamento de 23/12/2026 (B3), 24/12/2026 (Nova York e Brent) e 25/12/2026 (Dalian); sem pregão desde então",
  "cotacoes": [
   {
    "k": "Ibovespa",
    "v": "166.987",
    "var": 0.63,
    "dt": "fech. 23/12",
-   "fonte": "B3/SpaceMoney/Exame/TradeMap (último pregão; B3 fechada em 24 e 25/12)"
+   "fonte": "B3/SpaceMoney/Exame/TradeMap (último pregão; B3 fechada em 24 e 25/12); confirmado no jornal Trader de Araque de 27/12"
   },
   {
    "k": "Dólar",
    "v": "R$ 5,648",
    "var": -0.13,
    "dt": "fech. 23/12",
-   "fonte": "NC News (R$ 5,6476, −0,13%; contra R$ 5,655 de 22/12), SiteBarra, SpaceMoney/TradeMap; sem pregão em 24 e 25/12"
+   "fonte": "NC News (R$ 5,6476, −0,13%; contra R$ 5,655 de 22/12), SiteBarra, SpaceMoney/TradeMap; sem pregão em 24 e 25/12; confirmado no jornal Trader de Araque de 27/12"
   },
   {
    "k": "S&P 500",
    "v": "7.431",
    "var": 0.71,
    "dt": "fech. 24/12",
-   "fonte": "AP e The Company Chronicle via jornal Trader de Araque; KuCoin (7.430,93, meio pregão)"
+   "fonte": "AP e The Company Chronicle via jornal Trader de Araque; KuCoin (7.430,93, meio pregão); confirmado no jornal Trader de Araque de 27/12"
   },
   {
    "k": "Brent",
    "v": "US$ 90,80",
    "var": 0.17,
    "dt": "fech. 24/12",
-   "fonte": "Global Oil Shock, Nation Thailand e Edge Consultancy (contrato fev/27, ICE)"
+   "fonte": "Global Oil Shock, Nation Thailand e Edge Consultancy (contrato fev/27, ICE); confirmado no jornal Trader de Araque de 27/12"
   },
   {
    "k": "Bitcoin",
-   "v": "US$ 48.971",
-   "var": -1.01,
-   "dt": "26/12 3h43",
-   "fonte": "Coinpaprika (conferido na CoinGecko: US$ 49.090)"
+   "v": "US$ 49.811",
+   "var": 1.76,
+   "dt": "27/12 5h49",
+   "fonte": "Coinpaprika (conferido na página do BTC da Coinpaprika: US$ 49.798 às 5h43)"
   },
   {
    "k": "Minério",
    "v": "625,5 iuanes",
    "var": 0.17,
    "dt": "Dalian 25/12",
-   "fonte": "Panjian (yyyyyyyy.cloud) (contrato mais negociado, maio/27, I2705: 625,5 iuanes, +0,17%, pregão de 25/12) e jornal Trader de Araque de 26/12 (Reuters, Mysteel, 10jqka). Singapura fechada no Natal"
+   "fonte": "Panjian (yyyyyyyy.cloud) (contrato mais negociado, maio/27, I2705: 625,5 iuanes, +0,17%, pregão de 25/12) e jornal Trader de Araque de 26/12 (Reuters, Mysteel, 10jqka). Singapura fechada no Natal; confirmado no jornal Trader de Araque de 27/12"
   }
  ],
  "acoes": {
