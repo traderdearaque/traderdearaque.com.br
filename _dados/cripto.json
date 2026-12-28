@@ -1,111 +1,111 @@
 {
- "gerado": "2026-12-27T06:40-03:00",
- "fonte_precos": "Coinpaprika, 27/12 às 5h49 (Brasília); variação de 7 dias também da Coinpaprika; bitcoin conferido na página do BTC da Coinpaprika (US$ 49.798 às 5h43)",
- "fonte_medo": "alternative.me (valor de 27/12 citado por CryptoTicker e The Currency Analytics, ambos de 27/12; a API da alternative.me não abriu nesta execução; valor de 26/12 conferido na página da alternative.me)",
+ "gerado": "2026-12-28T06:40-03:00",
+ "fonte_precos": "Coinpaprika, 28/12 às 6h20 (Brasília); variação de 7 dias também da Coinpaprika; bitcoin conferido na página do BTC da Coinpaprika (US$ 47.830 às 4h53)",
+ "fonte_medo": "alternative.me (valor de 28/12 citado por CryptoTicker e Top100CEX, ambos de 28/12; a API da alternative.me não abriu nesta execução)",
  "medo_ganancia": {
-  "valor": 16,
+  "valor": 13,
   "rotulo": "Medo extremo",
-  "data": "27/12/2026",
+  "data": "28/12/2026",
   "serie": [
-   13,
    14,
    12,
    10,
    13,
    15,
    15,
-   16
+   16,
+   13
   ]
  },
  "top10": [
   {
    "s": "BTC",
    "n": "Bitcoin",
-   "p": 49811.06,
-   "mc": 1002400000000,
-   "d24": 1.76,
-   "d7": 7.12,
+   "p": 48212.12,
+   "mc": 970240000000,
+   "d24": -3.11,
+   "d7": 6.8,
    "stable": false
   },
   {
    "s": "ETH",
    "n": "Ethereum",
-   "p": 1597.9,
-   "mc": 195480000000,
-   "d24": 2.19,
-   "d7": 3.07,
+   "p": 1534.27,
+   "mc": 187700000000,
+   "d24": -3.69,
+   "d7": 2.92,
    "stable": false
   },
   {
    "s": "BNB",
    "n": "BNB",
-   "p": 470.47,
-   "mc": 61870000000,
-   "d24": 1.55,
-   "d7": 4.33,
+   "p": 454.81,
+   "mc": 59810000000,
+   "d24": -3.09,
+   "d7": 2.97,
    "stable": false
   },
   {
    "s": "XRP",
    "n": "XRP",
-   "p": 0.8089,
-   "mc": 51570000000,
-   "d24": 0.73,
-   "d7": 3.13,
+   "p": 0.7688,
+   "mc": 49010000000,
+   "d24": -4.62,
+   "d7": 1.21,
    "stable": false
   },
   {
    "s": "SOL",
    "n": "Solana",
-   "p": 60.52,
-   "mc": 36100000000,
-   "d24": 1.03,
-   "d7": 1.34,
+   "p": 58.67,
+   "mc": 35000000000,
+   "d24": -2.75,
+   "d7": 1.26,
    "stable": false
   },
   {
    "s": "TRX",
    "n": "TRON",
-   "p": 0.2866,
-   "mc": 27260000000,
-   "d24": 0.24,
-   "d7": 1.37,
+   "p": 0.2845,
+   "mc": 27050000000,
+   "d24": -1.0,
+   "d7": 2.21,
    "stable": false
   },
   {
    "s": "HYPE",
    "n": "Hyperliquid",
-   "p": 69.19,
-   "mc": 16260000000,
-   "d24": 0.15,
-   "d7": 4.65,
+   "p": 67.85,
+   "mc": 15940000000,
+   "d24": -1.87,
+   "d7": 2.55,
    "stable": false
   },
   {
    "s": "ZEC",
    "n": "Zcash",
-   "p": 813.43,
-   "mc": 13920000000,
-   "d24": 1.45,
-   "d7": 21.37,
+   "p": 779.47,
+   "mc": 13340000000,
+   "d24": -3.49,
+   "d7": 20.67,
    "stable": false
   },
   {
    "s": "LEO",
    "n": "LEO Token",
-   "p": 8.9,
-   "mc": 8189999999,
-   "d24": 0.0,
-   "d7": 0.01,
+   "p": 8.99,
+   "mc": 8270000000,
+   "d24": 1.01,
+   "d7": 1.03,
    "stable": false
   },
   {
    "s": "DOGE",
    "n": "Dogecoin",
-   "p": 0.04901,
-   "mc": 7710000000,
-   "d24": -0.22,
-   "d7": -2.22,
+   "p": 0.04695,
+   "mc": 7390000000,
+   "d24": -3.66,
+   "d7": -1.64,
    "stable": false
   }
  ],
@@ -116,29 +116,29 @@
  },
  "analise": [
   {
-   "titulo": "Bitcoin limpa a alavancagem no sábado e volta para perto dos US$ 50 mil",
+   "titulo": "Ataque a Cuba e lei dos chips derrubam o bitcoin para baixo de US$ 48 mil",
    "texto": [
-    "Às 5h49 de Brasília deste domingo (27), o bitcoin valia US$ 49.811, alta de 1,76% em 24 horas e de 7,12% em sete dias (Coinpaprika). No sábado, chegou a cair para perto de US$ 48,7 mil, sem notícia nova. A queda foi pequena e durou pouco.",
-    "A leitura do Araque: a baixa de sábado foi faxina de alavancagem, não venda de quem tem bitcoin. Em 24 horas, saíram mais de US$ 100 milhões em liquidações, US$ 74,5 milhões de quem apostava na alta (Investing.com). Sem vendedor novo do outro lado, o preço voltou. É o oposto do Natal, quando a subida veio de quem apostava na queda e teve de recomprar. Nos dois casos, o motor foi a alavancagem num mercado de feriado, com pouco volume."
+    "Às 6h20 de Brasília desta segunda (28), o bitcoin valia US$ 48.212, queda de 3,11% em 24 horas (Coinpaprika). No domingo, ele chegou a US$ 50.469 e não segurou. A virada começou com o post de Trump sobre a lei dos chips e acelerou às 4h, com o ataque americano a Cuba. A mínima foi de US$ 47.722.",
+    "A leitura do Araque: o bitcoin reagiu como ativo de risco, não como proteção. Caiu junto com o futuro do Nasdaq e até junto com o ouro, que perdeu 1%, a US$ 3.594 (CoinDesk). Quem pagou a conta foi a alavancagem: no mercado cripto inteiro, US$ 319,5 milhões em posições foram liquidadas em 24 horas até a manhã de segunda. Só na última hora, foram US$ 65 milhões, 94% de quem apostava na alta (CoinGlass, via ETHNews)."
    ]
   },
   {
-   "titulo": "Segunda tem ETF de volta; sexta tem vencimento e o Fed no caminho",
+   "titulo": "Mt. Gox mexe em 34 mil BTC no dia em que os ETFs reabrem",
    "texto": [
-    "O dinheiro novo só volta a aparecer na segunda (28), quando os ETFs de bitcoin à vista nos EUA reabrem. Na quinta (24), eles receberam US$ 281,7 milhões, a maior entrada em mais de duas semanas (Farside). Na semana inteira, porém, o saldo foi de só US$ 7,6 milhões, porque segunda e terça tiveram saída de US$ 293,9 milhões. Para o Araque, dois dias de entrada não fazem tendência; a semana curta vai mostrar se o Natal foi virada ou soluço.",
-    "O resto do quadro segue pesado. O mercado já trabalha com alta do Fed em 27/01, o que fortalece o dólar e tira apetite por risco; a ata do Fed sai na quarta (30), às 16h de Brasília. Na sexta (1º), vencem opções de 17.441 BTC na Deribit, com o preço de dor máxima em US$ 47 mil (CryptoTicker). O medo e ganância subiu para 16, ainda medo extremo. Viés do Araque (opinião): alta leve, convicção baixa, o mesmo do jornal de hoje."
+    "Na madrugada (1h27 de Brasília), carteiras da Mt. Gox moveram 34.358 BTC, cerca de US$ 1,66 bilhão, para endereços novos. Foi a primeira movimentação desde 2 de junho (The Block, com dados da Arkham). Não há sinal, por enquanto, de que as moedas foram para corretoras, e o prazo para pagar os credores vai até 31/10/2027. Para o Araque, não é venda certa, mas pesa num mercado que já está com medo: o medo e ganância caiu para 13, medo extremo (alternative.me).",
+    "Hoje os ETFs de bitcoin à vista nos EUA voltam a negociar. A última leitura foi uma entrada de US$ 281,7 milhões na quinta (24) (Farside). É o primeiro teste de dinheiro novo depois do susto. O Fed segue no caminho: o mercado vê 83% de chance de alta dos juros em 27/01 (CME FedWatch), e a ata sai na quarta (30). Viés do Araque (opinião): baixa leve, convicção baixa, o mesmo do jornal de hoje."
    ]
   }
  ],
  "observar": [
-  "US$ 50.681 (máxima de 25/12, Coinbase): a primeira resistência; às 5h49 de 27/12, o preço estava em US$ 49.811.",
-  "US$ 48.698 (mínima em 24 horas, CoinGecko) e US$ 47.000 (dor máxima do vencimento de 1º/01, Deribit): os suportes.",
-  "ETFs à vista: entrada de US$ 281,7 milhões em 24/12; voltam a negociar na segunda (28).",
-  "Ata do Fed na quarta (30), às 16h de Brasília; mercado espera alta dos juros em 27/01."
+  "US$ 49.237 (fechamento de domingo) e US$ 50.469 (máxima de 27/12): as resistências; às 6h20 de 28/12, o preço estava em US$ 48.212.",
+  "US$ 47.722 (mínima de 28/12) e US$ 47.000 (dor máxima do vencimento de 1º/01, Deribit): os suportes.",
+  "ETFs à vista: reabrem hoje (28); a última leitura foi entrada de US$ 281,7 milhões em 24/12 (Farside).",
+  "Mt. Gox: para onde vão os 34.358 BTC movidos em 28/12; ata do Fed na quarta (30), às 16h de Brasília."
  ],
- "fontes": "Coinpaprika (27/12, 5h43 e 5h49); alternative.me via CryptoTicker e The Currency Analytics (27/12); Investing.com (27/12: liquidações, queda de sábado e juros); CryptoTicker (27/12: ETFs pela Farside, vencimento da Deribit, Zcash pela CoinGecko); jornal Trader de Araque de 27/12 (suportes, resistências, chance de alta do Fed e viés). Texto do Araque.",
+ "fontes": "Coinpaprika (28/12, 4h53 e 6h20); alternative.me via CryptoTicker e Top100CEX (28/12); CoinDesk (28/12: ataque a Cuba, ouro e Mt. Gox); The Block (28/12: Mt. Gox, dados da Arkham); ETHNews (28/12: liquidações pela CoinGlass); TokenPost e Bitcoin.com News (28/12: queda e mínimas); jornal Trader de Araque de 28/12 (máxima, mínima e fechamento de domingo, ETFs pela Farside, chance de alta do Fed pela CME FedWatch, vencimento da Deribit e viés). Texto do Araque.",
  "fora_btc": {
-  "titulo": "Fora do bitcoin: Zcash dispara 21% na semana",
-  "texto": "Entre as dez maiores, o Zcash é o destaque: às 5h49, valia US$ 813, alta de 21,37% em sete dias (Coinpaprika), bem à frente do bitcoin. A CryptoTicker, com dados da CoinGecko, também aponta o Zcash como a maior alta da semana entre as dez maiores (+19,3%). Subida desse tamanho em pouco tempo costuma vir com volatilidade forte para os dois lados."
+  "titulo": "Fora do bitcoin: Zcash segue com alta de 20% na semana",
+  "texto": "Entre as dez maiores, o Zcash continua o destaque: às 6h20, valia US$ 779, alta de 20,67% em sete dias (Coinpaprika), três vezes a do bitcoin. Nesta segunda, porém, caiu 3,49% em 24 horas junto com o resto do mercado. Subida desse tamanho em pouco tempo costuma vir com volatilidade forte para os dois lados."
  }
 }
