@@ -1,0 +1,140 @@
+{
+ "versao": 1,
+ "codigo": "Ed_28_12_26_TA",
+ "manchete": "EUA atacam alvos militares em Havana e Trump deixa a lei dos chips virar lei; futuros de Nova York caem e a B3 reabre depois de quatro dias",
+ "linha_fina": "A B3 reabre hoje às 10h depois de quatro dias fechada, com o Ibovespa em 166.987 pontos desde quarta (23).",
+ "bom_dia": "Segunda de volta do feriado: o jornal saiu às 6h, a B3 abre às 10h e a ressaca do Natal fica até quarta.",
+ "nota_editor": "B3 com o fechamento de quarta (23/12), o último pregão; Nova York, petróleo e ouro com o meio pregão de quinta (24/12); Ásia com o fechamento de hoje; Europa, futuros, petróleo e câmbio lidos entre 4h20 e 5h19 de hoje; Bitcoin às 5h (horário de Brasília). O pregão de hoje ainda não começou.",
+ "ligado": [
+  "<b>EUA atacam Cuba:</b> às 2h de Nova York (4h de Brasília), forças americanas atingiram quatro depósitos de drones militares no porto de Havana, segundo autoridades ouvidas pela CBS; Trump falou em destruir uma instalação militar e um estaleiro naval e ameaçou resposta “muito mais poderosa” se Cuba reagir. Autoridades americanas dizem que a operação foi limitada. O WTI chegou a US$ 82,18 na hora do ataque e voltou a US$ 81,06 às 5h17. O que observar: petróleo e dólar na abertura, a resposta de Havana e a reação do governo brasileiro."
+ ],
+ "ligado_curto": [
+  "EUA atacam Cuba"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "166.987",
+   "var": "▲ 0,63% (fech. 23/12)",
+   "cls": "up",
+   "obs": "Dezembro: −6,37%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,648",
+   "var": "▼ 0,10% (fech. 23/12)",
+   "cls": "up",
+   "obs": "DXY às 5h17: 106,39"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,540%",
+   "var": "▲ 0,012 p.p. (23/12)",
+   "cls": "dn",
+   "obs": "jan/31: 13,570%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "IPCA-15 de dez.: 5,08%"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Ata do Fed: 30/12, 16h"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.431",
+   "var": "▲ 0,71% (fech. 24/12)",
+   "cls": "up",
+   "obs": "futuro às 5h17: −0,5%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "25.187",
+   "var": "▲ 0,63% (fech. 24/12)",
+   "cls": "up",
+   "obs": "Nasdaq 100 futuro: −1,1%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "50.539",
+   "var": "▲ 0,86% (fech. 24/12)",
+   "cls": "up",
+   "obs": "futuro às 5h17: −0,2%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "5,03%",
+   "var": "estável (24/12)",
+   "cls": "fl",
+   "obs": "às 4h20: 5,02%"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 90,80",
+   "var": "▲ 0,17% (fech. 24/12)",
+   "cls": "up",
+   "obs": "às 4h20: US$ 91,11 (+0,3%)"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 47.970",
+   "var": "▼ 3,22% (24h)",
+   "cls": "dn",
+   "obs": "leitura 5h de hoje"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Vale e minério",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "Minério, China e o PMI chinês, até quarta 30/12 (PMI às 22h30)",
+   "texto": "Vale e minério Viés: baixa leve Minério, China e o PMI chinês, até quarta 30/12 (PMI às 22h30) Gatilho: a Vale volta a negociar hoje, às 10h, depois de quatro dias, com a China sob a nova lei americana dos chips e ameaçando retaliar. São três pregões até o fim do ano; o PMI industrial oficial de dezembro sai às 22h30 de quarta, depois do último. Dalian: mai/27 fechou 25/12 a 625,5 iuanes (+0,17%), depois de tocar 612 em 24/12, a mínima desde 1º/11/2022; hoje começou em alta de 0,48%, a 628,5 (Reuters, Trading Economics). Demanda: ferro-gusa a 2,23 milhões de toneladas por dia, mínima em nove meses; só 7% das siderúrgicas lucram (Mysteel). China: Pequim promete “contramedidas” à lei dos chips e estuda restringir terras raras; Hong Kong caiu 1,38% hoje (Yahoo Finance, FX168). PMI: consenso de 49,3 em dezembro, contra 49,4, abaixo de 50, em contração (InfoMoney). A ação: VALE3 fechou 23/12 a R$ 55,10 (+0,29%); o ADR caiu 0,21% em Nova York na quinta, a US$ 9,71 (Rio Times). Viés do Araque (opinião): baixa leve para VALE3 até o último pregão do ano, convicção baixa: a alta do minério vem de reposição de estoques, não de demanda nova, e a briga dos chips põe a China na defensiva. Risco do contrário: o minério começou a semana acima dos 626,5 iuanes que o jornal tinha marcado como ponto de virada, e a reposição antes do Ano-Novo Lunar pode sustentar o preço. Muda de ideia se: Dalian firmar acima de 630 iuanes. Posição: fora. Conferência: acerta se VALE3 fechar 30/12, o último pregão da semana, abaixo de R$ 55,10 (fechamento de 23/12). Tirada do Araque A Vale passou quatro dias sem pregão enquanto o minério subia, a China ameaçava retaliar e Washington aprovava lei sem assinatura. A mineradora volta hoje como o passageiro que dormiu o voo inteiro e acorda com o avião em turbulência.",
+   "data_evento": "2026-12-30"
+  }
+ ],
+ "palpite": "Palpite do dia opinião Baixa leve, convicção baixa. Ibovespa faixa provável de 165.000 a 168.000 pontos Dólar R$ 5,62 a R$ 5,70 Gatilho de alta passar 167.098 (máxima de 23/12) Gatilho de queda perder 165.299 (mínima de 23/12) põe 164.592 na mira Régua de conferência: a faixa acerta se o Ibovespa fechar 28/12 entre 165.000 e 168.000 pontos; o viés de baixa acerta se fechar abaixo de 166.987,43 (fechamento de 23/12). Resultado no Placar de amanhã. Conferência do Araque (28/12): Bitcoin (régua de 25/12: alta leve, acima de US$ 50.030 na leitura de hoje, às 5h): US$ 47.969,63 às 5h (Chainlink BTC",
+ "cripto": {
+  "titulo": "Bitcoin: nova batida nos US$ 50 mil, e a lei dos chips derruba o preço",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (5h de hoje)",
+    "US$ 47.970 · R$ 270.913"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "−3,22% · +4,47% · −18,93%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.198 · −61,99%"
+   ],
+   [
+    "ETFs à vista nos EUA (24/12)",
+    "entrada de US$ 281,7 mi"
+   ]
+  ],
+  "texto": "O fim de semana terminou com mais uma tentativa frustrada: no domingo, o BTC foi a US$ 50.469 e não segurou, como já tinha acontecido no Natal, quando bateu US$ 50.681. A queda começou com o post de Trump sobre os chips, que derrubou os futuros de tecnologia, e acelerou às 4h, com o ataque a Cuba: a mínima foi de US$ 47.722. Em 24 horas, US$ 103,6 milhões em posições foram liquidadas, 64% delas de quem apostava na alta; só na hora até as 4h19, foram US$ 17,7 milhões de comprados. The Moonshow (CoinGlass), TokenPost, Yahoo Finance via ANC",
+  "leitura": "Leitura gráfica: suportes em US$ 47.722 (mínima de hoje), 47.000 (dor máxima do vencimento de 1º/01) e 46.104 (mínima de 24/12); resistências em 49.237 (fechamento de domingo), 50.469 (máxima de 24 horas) e 52.000 (dor máxima do vencimento de 29/01). Tendência de curto prazo: lateral com viés de queda, entre US$ 47,7 mil e US$ 50,5 mil.",
+  "vies": "Viés do Araque (opinião): baixa leve, convicção baixa. Duas falhas nos US$ 50 mil em quatro dias, liquidação de comprados, Nasdaq em queda e um vencimento que puxa o preço para US$ 47 mil. Risco do contrário: medo extremo e excesso de apostas na queda já provocaram recompras forçadas duas vezes em dezembro, e os ETFs vêm de entrada. Conferência: acerta se o BTC estiver abaixo de US$ 47.970 na leitura de quinta-feira, 31/12, às 5h (horário de Brasília)."
+ }
+}
