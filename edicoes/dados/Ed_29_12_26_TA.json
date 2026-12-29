@@ -1,0 +1,145 @@
+{
+ "versao": 1,
+ "codigo": "Ed_29_12_26_TA",
+ "manchete": "Cuba rompe relações com os EUA depois do ataque a Havana; Ibovespa vira no fim e fecha estável, dólar sobe a R$ 5,68 e a Ásia volta a comprar chips",
+ "linha_fina": "O Ibovespa passou a segunda quase toda no vermelho e virou nos minutos finais, fechando a 166.996,88 pontos (+0,01%), com Magalu (+12,39%) e Petrobras (+1,44%) segurando o índice.",
+ "bom_dia": "Penúltimo pregão de 2026: o jornal saiu às 6h, e o Ibovespa tem dois dias para fingir que dezembro não aconteceu.",
+ "nota_editor": "B3, Nova York, Europa e petróleo com o fechamento de segunda (28/12); Ásia com o fechamento de hoje; futuros de Nova York lidos às 3h45, ouro e Treasuries às 3h37, Brent às 0h56 e Europa às 5h08 de hoje; Bitcoin às 5h (horário de Brasília). O pregão de hoje ainda não começou.",
+ "ligado": [],
+ "ligado_curto": [],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "166.997",
+   "var": "▲ 0,01% (fech. 28/12)",
+   "cls": "up",
+   "obs": "Dezembro: −6,36%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,680",
+   "var": "▲ 0,57% (fech. 28/12)",
+   "cls": "dn",
+   "obs": "DXY no fech.: 106,45"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,515%",
+   "var": "▲ 0,028 p.p. (28/12)",
+   "cls": "dn",
+   "obs": "jan/31: 13,66%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "IPCA-15 de dez.: 5,08%"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Ata do Fed: 30/12, 16h"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.419",
+   "var": "▼ 0,16% (fech. 28/12)",
+   "cls": "dn",
+   "obs": "futuro às 3h45: +0,06%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "25.091",
+   "var": "▼ 0,38% (fech. 28/12)",
+   "cls": "dn",
+   "obs": "Nasdaq futuro: +0,18%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "50.482",
+   "var": "▼ 0,11% (fech. 28/12)",
+   "cls": "dn",
+   "obs": "futuro às 3h45: −0,05%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "5,04%",
+   "var": "estável (28/12)",
+   "cls": "fl",
+   "obs": "às 3h37: 5,07%"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 90,15",
+   "var": "▼ 0,72% (fech. 28/12)",
+   "cls": "dn",
+   "obs": "às 0h56: US$ 90,56 (+0,5%)"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 48.459",
+   "var": "▲ 1,02% (24h)",
+   "cls": "up",
+   "obs": "leitura 5h de hoje"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Vale e minério",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "Minério, China e o PMI chinês, até quarta 30/12 (PMI às 22h30)",
+   "texto": "Vale e minério Viés: baixa leve Minério, China e o PMI chinês, até quarta 30/12 (PMI às 22h30) Gatilho: restam dois pregões no ano para a Vale, com o minério sem fôlego em Dalian e a China sob a nova lei americana dos chips. O PMI industrial oficial de dezembro sai às 22h30 de quarta, depois do último pregão. Dalian: o contrato de maio fechou 28/12 a 622 iuanes (+0,08%), abaixo dos 630 que o jornal marcou como ponto de virada (SMM). Demanda: ferro-gusa a 2,23 milhões de toneladas por dia, mínima em nove meses; só 7% das siderúrgicas lucram (Mysteel). China: Hong Kong subiu 0,50% e Xangai 0,25% hoje, depois da queda de segunda com os chips (FX168, 21Jingji). PMI: consenso de 49,3 em dezembro, contra 49,4, abaixo de 50, em contração (InfoMoney). A ação: VALE3 fechou 28/12 a R$ 55,22 (+0,22%), 12 centavos acima da régua de R$ 55,10 (Estadão via Canal Rural). Viés do Araque (opinião): baixa leve para VALE3 até o último pregão do ano, convicção baixa: o minério parou perto de 622 iuanes, sem demanda nova, e o PMI deve seguir abaixo de 50. Risco do contrário: a recuperação da Ásia e a reposição de estoques antes do Ano-Novo Lunar podem sustentar o minério e a ação. Muda de ideia se: Dalian firmar acima de 630 iuanes. Posição: fora. Conferência: acerta se VALE3 fechar 30/12, o último pregão da semana, abaixo de R$ 55,10 (fechamento de 23/12). Tirada do Araque A Vale ficou 12 centavos acima da régua do jornal, com dois pregões pela frente. Agora o minério decide se o editor é analista ou só torcedor com planilha e boné da mineradora.",
+   "data_evento": "2026-12-30"
+  },
+  {
+   "tema": "Gasolina e juros",
+   "vies": [
+    "Viés: alta leve"
+   ],
+   "titulo": "Isenção da gasolina vence quinta 31/12; conferência no último pregão, quarta 30/12",
+   "texto": "Gasolina e juros Viés: alta leve Isenção da gasolina vence quinta 31/12; conferência no último pregão, quarta 30/12 Gatilho: a isenção de PIS/Cofins e Cide sobre a gasolina, equivalente a R$ 0,89 por litro, vence quinta (31/12), pelo Decreto 13.200. Na segunda, operadores citaram reportagem do UOL, com base em fontes, segundo a qual o governo pretende começar a retirar o benefício aos poucos; não há decisão oficial publicada. O efeito aparece nos juros futuros, que negociam hoje e amanhã a partir das 9h. DI: o jan/28 fechou 28/12 a 13,515%, contra 13,487% no ajuste de 23/12; o jan/31 foi a 13,66% (Estadão). Inflação: IPCA-15 de dezembro em 5,08% em 12 meses, acima do teto de 4,5% (IBGE). Focus de 28/12: IPCA de 2026 subiu a 5,21% e o de 2028 a 4,10% (BC). Petróleo: Brent a US$ 90,15 no fechamento de 28/12 (Reuters). Dólar: R$ 5,6796, alta de 0,57% em 28/12 (Estadão). Viés do Araque (opinião): alta leve para a taxa do DI jan/28 até o último pregão do ano, convicção baixa: a volta dos tributos, mesmo gradual, encarece a gasolina com a inflação já acima do teto, e o dólar forte não ajuda. Risco do contrário: o governo já prorrogou a isenção antes e pode prorrogar de novo, e o Focus mostra a Selic de 2027 parada em 12,75%. Muda de ideia se: sair decreto prorrogando a isenção inteira para 2027. Posição: fora. Conferência: acerta se o DI jan/28 fechar 30/12, o último pregão da semana, acima de 13,515% (fechamento de 28/12). Tirada do Araque O governo nem decidiu, e o DI já foi à máxima do dia só com a notícia. Depois não chora: no posto, preço sobe de elevador e desce de escada, e no juro futuro a escada ainda está em obra.",
+   "data_evento": "2026-12-31"
+  }
+ ],
+ "palpite": "Palpite do dia opinião Alta leve, convicção baixa. Ibovespa faixa provável de 165.500 a 168.500 pontos Dólar R$ 5,64 a R$ 5,72 Gatilho de alta passar 167.098 (máxima de 23/12) Gatilho de queda perder 165.166 (mínima de 28/12) põe 164.592 na mira Régua de conferência: a faixa acerta se o Ibovespa fechar 29/12 entre 165.500 e 168.500 pontos; o viés de alta acerta se fechar acima de 166.996,88 (fechamento de 28/12). Resultado no Placar de amanhã. Conferência do Araque (29/12): Direção do Ibovespa (baixa leve, abaixo de 166.987,43): fechou 28/12 a 166.996,88, 9,45 pontos acima, errou . Faixa do Ib",
+ "cripto": {
+  "titulo": "Bitcoin: Mt. Gox assusta, os ETFs compram e o preço volta aos US$ 48 mil",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (5h de hoje)",
+    "US$ 48.459 · R$ 275.226"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "+1,02% · +7,93% · −17,73%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.198 · −61,60%"
+   ],
+   [
+    "ETFs à vista nos EUA (28/12)",
+    "entrada de US$ 147,8 mi"
+   ]
+  ],
+  "texto": "A segunda foi de susto e recuperação. O ataque a Cuba e a lei dos chips levaram o BTC à mínima de US$ 47.719, e carteiras ligadas à antiga corretora Mt. Gox moveram 34.358 BTC (US$ 1,66 bilhão nos preços do dia), a primeira grande transferência em seis meses, o que reacendeu o medo de venda. A recuperação veio do dinheiro à vista: os ETFs americanos receberam US$ 147,8 milhões (US$ 78,1 milhões no IBIT e US$ 67,6 milhões no FBTC), depois dos US$ 281,7 milhões de quinta, e a Glassnode mostra os compradores à vista puxando o movimento. Crypto.news (Glassnode, Farside), KuCoin",
+  "leitura": "Leitura gráfica: suportes em US$ 47.719 (mínima de 24 horas), 47.000 (dor máxima do vencimento de 1º/01 na Deribit) e 46.104 (mínima de 24/12); resistências em 49.237 (máxima de 24 horas), 50.285 (máxima de 27/12) e 50.681 (máxima do Natal). Tendência de curto prazo: lateral, entre US$ 47,7 mil e US$ 50,7 mil.",
+  "vies": "Viés do Araque (opinião): alta leve, convicção baixa. Duas entradas seguidas nos ETFs, compra à vista e Ásia em alta. Risco do contrário: a venda das moedas da Mt. Gox, a ata do Fed e a alavancagem no maior nível em 14 meses podem derrubar o preço de novo abaixo de US$ 47,7 mil. Conferência: acerta se o BTC estiver acima de US$ 48.459 na leitura de sexta-feira, 01/01/2027, às 5h (horário de Brasília)."
+ }
+}

@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "mes": "2026-12",
- "acertos": 12,
- "erros": 14,
+ "acertos": 14,
+ "erros": 15,
  "regras": "Palpite: a faixa e o viés são conferidos pelo fechamento do Ibovespa no dia da edição. Gatilho e cripto: viés de alta acerta se o ativo subir na janela definida; viés de baixa acerta se cair; neutro/fora não pontua. Placar zera no 1º dia útil de cada mês e guarda o histórico em 'historico'.",
  "pendentes": [
   {
@@ -14,18 +14,7 @@
    "vies": "baixa leve",
    "regra": "VALE3 fecha 30/12/2026 abaixo de R$ 55,10 (fechamento de 23/12/2026)",
    "conferir_em": "2026-12-30",
-   "observacao": "Tema 'Vale e minério'. Minério em Dalian tocou 612 iuanes em 24/12, mínima desde 01/11/2022, e fechou a 619 (−0,56%). Referência: último fechamento antes da edição (23/12). Viés de baixa leve mantido na Ed_25_12_26_TA, sem novo pendente. Mantido na Ed_26_12_26_TA, sem novo pendente; Dalian mai/27 fechou 25/12 a 625,5 iuanes (+0,17%), primeira alta semanal em três. Mantido na Ed_27_12_26_TA, sem novo pendente; Dalian sem negociação no fim de semana (último: 625,5 iuanes em 25/12). Mantido na Ed_28_12_26_TA, sem novo pendente; Dalian mai/27 começou 28/12 em alta de 0,48%, a 628,5 iuanes (Trading Economics); 'muda de ideia' passou a Dalian acima de 630."
-  },
-  {
-   "origem": "Ed_26_12_26_TA",
-   "tipo": "cripto",
-   "categoria": "cripto",
-   "pagina": 6,
-   "ativo": "BTC",
-   "vies": "baixa leve",
-   "regra": "BTC abaixo de US$ 49.202 na leitura de terça-feira, 29/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
-   "conferir_em": "2026-12-29",
-   "observacao": "BTC a US$ 49.202,39 às 5h de 26/12 (Chainlink BTC/USD via Limitless)."
+   "observacao": "Tema 'Vale e minério'. Minério em Dalian tocou 612 iuanes em 24/12, mínima desde 01/11/2022, e fechou a 619 (−0,56%). Referência: último fechamento antes da edição (23/12). Viés de baixa leve mantido na Ed_25_12_26_TA, sem novo pendente. Mantido na Ed_26_12_26_TA, sem novo pendente; Dalian mai/27 fechou 25/12 a 625,5 iuanes (+0,17%), primeira alta semanal em três. Mantido na Ed_27_12_26_TA, sem novo pendente; Dalian sem negociação no fim de semana (último: 625,5 iuanes em 25/12). Mantido na Ed_28_12_26_TA, sem novo pendente; Dalian mai/27 começou 28/12 em alta de 0,48%, a 628,5 iuanes (Trading Economics); 'muda de ideia' passou a Dalian acima de 630. Mantido na Ed_29_12_26_TA, sem novo pendente; VALE3 fechou 28/12 a R$ 55,22 (+0,22%), acima da régua; Dalian I2705 fechou 28/12 a 622 iuanes (+0,08%, SMM)."
   },
   {
    "origem": "Ed_27_12_26_TA",
@@ -40,26 +29,6 @@
   },
   {
    "origem": "Ed_28_12_26_TA",
-   "tipo": "palpite_vies",
-   "categoria": "palpite",
-   "pagina": 2,
-   "ativo": "Ibovespa",
-   "vies": "baixa leve",
-   "regra": "Viés de baixa: Ibovespa fecha 28/12/2026 abaixo de 166.987,43 (fechamento de 23/12)",
-   "conferir_em": "2026-12-28"
-  },
-  {
-   "origem": "Ed_28_12_26_TA",
-   "tipo": "palpite_faixa",
-   "categoria": "palpite",
-   "pagina": 2,
-   "ativo": "Ibovespa",
-   "vies": "baixa leve",
-   "regra": "Ibovespa fecha 28/12/2026 entre 165.000 e 168.000 pontos",
-   "conferir_em": "2026-12-28"
-  },
-  {
-   "origem": "Ed_28_12_26_TA",
    "tipo": "cripto",
    "categoria": "cripto",
    "pagina": 6,
@@ -68,6 +37,48 @@
    "regra": "BTC abaixo de US$ 47.970 na leitura de quinta-feira, 31/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
    "conferir_em": "2026-12-31",
    "observacao": "BTC a US$ 47.969,63 às 5h de 28/12 (Chainlink BTC/USD via Limitless)."
+  },
+  {
+   "origem": "Ed_29_12_26_TA",
+   "tipo": "palpite_vies",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "alta leve",
+   "regra": "Viés de alta: Ibovespa fecha 29/12/2026 acima de 166.996,88 (fechamento de 28/12)",
+   "conferir_em": "2026-12-29"
+  },
+  {
+   "origem": "Ed_29_12_26_TA",
+   "tipo": "palpite_faixa",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "alta leve",
+   "regra": "Ibovespa fecha 29/12/2026 entre 165.500 e 168.500 pontos",
+   "conferir_em": "2026-12-29"
+  },
+  {
+   "origem": "Ed_29_12_26_TA",
+   "tipo": "gatilho_semana",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "DI jan/28",
+   "vies": "alta leve",
+   "regra": "DI jan/28 fecha 30/12/2026 acima de 13,515% (fechamento de 28/12/2026)",
+   "conferir_em": "2026-12-30",
+   "observacao": "Tema 'Gasolina e juros'. Isenção de PIS/Cofins e Cide sobre a gasolina (R$ 0,89/l, Decreto 13.200) vence em 31/12/2026; UOL (fontes) diz que o governo pretende retirá-la gradualmente. Referência: último fechamento antes da edição (28/12; Estadão via Vitória News e Floresta Notícias)."
+  },
+  {
+   "origem": "Ed_29_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "alta leve",
+   "regra": "BTC acima de US$ 48.459 na leitura de sexta-feira, 01/01/2027, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2027-01-01",
+   "observacao": "BTC a US$ 48.458,74 às 5h de 29/12 (Chainlink BTC/USD via Limitless)."
   }
  ],
  "nao_pontuam": [
@@ -83,7 +94,8 @@
   "Ata do Fed (30/12), sanção da lei dos chips, promessas do pronunciamento de Natal, Brent e ataques no Golfo de Omã (sem data de escalada) e datas-com de 28/12: sem direção ou sem data, só na agenda e no radar (Ed_25)",
   "Ata do Fed (30/12), IGP-M (29/12), Caged e contas públicas (30/12), leilões do Tesouro americano (28 e 29/12), sanção da lei dos chips, ataque perto de Jubail e vencimento do Brent de fevereiro: sem direção ou sem data, só na agenda e no radar (Ed_26)",
   "Novo ataque a petroleiro perto de Jubail (26/12), ata do Fed (30/12), IGP-M e desemprego (29/12), contas públicas e Caged (30/12), PMI da China (30/12, com a B3 fechada), lei dos chips e JCP da Equatorial: sem direção ou sem data, só na agenda e no radar (Ed_27)",
-  "Ataque dos EUA a Cuba (28/12), lei americana dos chips (vira lei sem assinatura), Focus, confiança da indústria, crédito e dívida pública (28/12), petroleiro atingido perto de Khasab e carta de Vance e Bessent ao Irã, ata do Fed (30/12), IGP-M e desemprego (29/12), contas públicas e Caged (30/12) e PMI da China (30/12): sem direção ou sem data, só na agenda e no radar (Ed_28)"
+  "Ataque dos EUA a Cuba (28/12), lei americana dos chips (vira lei sem assinatura), Focus, confiança da indústria, crédito e dívida pública (28/12), petroleiro atingido perto de Khasab e carta de Vance e Bessent ao Irã, ata do Fed (30/12), IGP-M e desemprego (29/12), contas públicas e Caged (30/12) e PMI da China (30/12): sem direção ou sem data, só na agenda e no radar (Ed_28)",
+  "IGP-M, desemprego e governo central (29/12), Cuba rompe relações com os EUA (28/12), petroleiros atingidos perto de Omã (28/12), Magalu e JD.com (sem data), ata do Fed (30/12), contas públicas e Caged (30/12) e PMI da China (30/12): sem direção ou sem data, só na agenda e no radar (Ed_29)"
  ],
  "conferidos": [
   {
@@ -420,12 +432,52 @@
    "numero_real": "BTC a US$ 47.969,63 às 5h00 de 28/12 (horário de Brasília; 08h00 UTC), Chainlink BTC/USD via Limitless; US$ 2.060 abaixo da régua de US$ 50.030 (às 5h17, US$ 47.945, Yahoo Finance via ANC Stock Investments)",
    "resultado": "erro",
    "conferido_em": "2026-12-28"
+  },
+  {
+   "origem": "Ed_26_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 49.202 na leitura de terça-feira, 29/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-29",
+   "observacao": "BTC a US$ 49.202,39 às 5h de 26/12 (Chainlink BTC/USD via Limitless).",
+   "numero_real": "BTC a US$ 48.458,74 às 5h00 de 29/12 (horário de Brasília; 08h00 UTC), Chainlink BTC/USD via Limitless; US$ 743 abaixo da régua de US$ 49.202",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-29"
+  },
+  {
+   "origem": "Ed_28_12_26_TA",
+   "tipo": "palpite_vies",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Viés de baixa: Ibovespa fecha 28/12/2026 abaixo de 166.987,43 (fechamento de 23/12)",
+   "conferir_em": "2026-12-28",
+   "numero_real": "Ibovespa fechou 28/12/2026 a 166.996,88 pontos (+0,01%), 9,45 pontos acima de 166.987,43 (Estadão via Canal Rural; Rio Times)",
+   "resultado": "erro",
+   "conferido_em": "2026-12-29"
+  },
+  {
+   "origem": "Ed_28_12_26_TA",
+   "tipo": "palpite_faixa",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Ibovespa fecha 28/12/2026 entre 165.000 e 168.000 pontos",
+   "conferir_em": "2026-12-28",
+   "numero_real": "Ibovespa fechou 28/12/2026 a 166.996,88 pontos, dentro da faixa de 165.000 a 168.000 (Estadão via Canal Rural; Rio Times)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-29"
   }
  ],
  "historico": [],
- "aproveitamento_mes": "46%",
- "ultimo_resultado": "Bitcoin de 28/12: errou",
- "comentario": "Doze a catorze: o bitcoin me deu um acerto no domingo e cobrou com juros na segunda. Nem banco cobra tão rápido.",
+ "aproveitamento_mes": "48%",
+ "ultimo_resultado": "Bitcoin de 29/12: acertou",
+ "comentario": "Errei a direção do Ibovespa por 9 pontos. Nove! Nem o arredondamento do caixa da padaria teve pena de mim.",
  "erratas": [
   "Ed_19_12_26_TA: dólar de 18/12 fechou a R$ 5,659 (−0,32%), não R$ 5,660 (−0,31%); máxima do Ibovespa em 18/12 foi 165.225, não 165.255 (InfoMoney e B3). Publicada na Ed_20_12_26_TA.",
   "Ed_21_12_26_TA: o Nikkei de 21/12 fechou em 61.438,76 (+1,58%), não em 60.993 (+0,84%), leitura anterior ao fechamento (Ad-hoc News, HK MoneyClub). Publicada na Ed_22_12_26_TA.",
@@ -455,12 +507,20 @@
   }
  },
  "semana_2026-12-28": {
-  "acertos": 0,
-  "erros": 1,
+  "acertos": 2,
+  "erros": 2,
   "por_tipo": {
    "cripto": [
+    1,
+    1
+   ],
+   "palpite_vies": [
     0,
     1
+   ],
+   "palpite_faixa": [
+    1,
+    0
    ]
   }
  }
