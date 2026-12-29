@@ -1,200 +1,200 @@
 {
- "gerado": "2026-12-28T06:40-03:00",
- "referencia": "fechamento de 23/12/2026 (B3), 24/12/2026 (Nova York e Brent) e 25/12/2026 (Dalian; o fechamento de 28/12 ainda não tinha sido publicado nas fontes consultadas)",
+ "gerado": "2026-12-29T06:40-03:00",
+ "referencia": "fechamento de 28/12/2026 (B3, Nova York, Brent e Dalian)",
  "cotacoes": [
   {
    "k": "Ibovespa",
-   "v": "166.987",
-   "var": 0.63,
-   "dt": "fech. 23/12",
-   "fonte": "B3/InfoMoney/Estadão (166.987,43, último pregão; B3 fechada em 24 e 25/12); confirmado no jornal Trader de Araque de 28/12"
+   "v": "166.997",
+   "var": 0.01,
+   "dt": "fech. 28/12",
+   "fonte": "SpaceMoney, Visno, Money Times e Jovem Pan (166.996,88 pontos); confirmado no jornal Trader de Araque de 29/12"
   },
   {
    "k": "Dólar",
-   "v": "R$ 5,648",
-   "var": -0.1,
-   "dt": "fech. 23/12",
-   "fonte": "Estadão via Tribuna do Agreste e SiteBarra (R$ 5,6476, −0,10%, conforme errata do jornal Trader de Araque de 28/12); InfoMoney; sem pregão em 24 e 25/12"
+   "v": "R$ 5,680",
+   "var": 0.57,
+   "dt": "fech. 28/12",
+   "fonte": "Estadão via Canal Rural (R$ 5,6796, +0,57%, no jornal Trader de Araque de 29/12); Fátima News/Yahoo Finance (R$ 5,68)"
   },
   {
    "k": "S&P 500",
-   "v": "7.431",
-   "var": 0.71,
-   "dt": "fech. 24/12",
-   "fonte": "AP, O Povo e The Company Chronicle (7.430,93, meio pregão de 24/12); confirmado no jornal Trader de Araque de 28/12"
+   "v": "7.419",
+   "var": -0.16,
+   "dt": "fech. 28/12",
+   "fonte": "The Boston Report e Swingfolio (7.418,97, −0,16%); KuCoin; jornal Trader de Araque de 29/12 (The Company Chronicle, Yahoo Finance)"
   },
   {
    "k": "Brent",
-   "v": "US$ 90,80",
-   "var": 0.17,
-   "dt": "fech. 24/12",
-   "fonte": "O Povo e The Company Chronicle (contrato fev/27, ICE, fechamento de 24/12); confirmado no jornal Trader de Araque de 28/12"
+   "v": "US$ 90,15",
+   "var": -0.72,
+   "dt": "fech. 28/12",
+   "fonte": "CNBC via The Boston Report (contrato fev/27, −US$ 0,65); KuCoin; jornal Trader de Araque de 29/12"
   },
   {
    "k": "Bitcoin",
-   "v": "US$ 48.212",
-   "var": -3.11,
-   "dt": "28/12 6h20",
-   "fonte": "Coinpaprika (página de ranking, 6h20 de Brasília; na página do BTC da Coinpaprika, US$ 47.830 às 4h53)"
+   "v": "US$ 48.753",
+   "var": 1.06,
+   "dt": "29/12 6h30",
+   "fonte": "Coinpaprika (página de ranking, 6h30 de Brasília)"
   },
   {
    "k": "Minério",
-   "v": "625,5 iuanes",
-   "var": 0.17,
-   "dt": "Dalian 25/12",
-   "fonte": "Panjian (yyyyyyyy.cloud) e Mysteel (contrato mais negociado, maio/27, I2705: 625,5 iuanes no pregão de 25/12) e jornal Trader de Araque de 28/12 (Reuters, Trading Economics). O fechamento de 28/12 em Dalian ainda não tinha saído nas fontes consultadas às 6h30 (Trading Economics e SMM mostravam só a abertura, 628,5 iuanes, +0,48%)"
+   "v": "622 iuanes",
+   "var": 0.08,
+   "dt": "Dalian 28/12",
+   "fonte": "SMM (contrato mais negociado, maio/27, I2705: 622 iuanes, +0,08% em 28/12), Panjian (yyyyyyyy.cloud) e Everbright Futures via Sina; jornal Trader de Araque de 29/12. O fechamento de 29/12 em Dalian ainda não tinha saído nas fontes consultadas às 6h35"
   }
  ],
  "acoes": {
   "ITSA4": {
-   "p": 12.82,
-   "d": 0.94,
-   "dt": "23/12/2026"
+   "p": 12.86,
+   "d": 0.31,
+   "dt": "28/12/2026"
   },
   "ITUB4": {
-   "p": 39.23,
-   "d": 0.95,
-   "dt": "23/12/2026"
+   "p": 39.34,
+   "d": 0.28,
+   "dt": "28/12/2026"
   },
   "BBDC4": {
-   "p": 14.22,
-   "d": 1.14,
-   "dt": "23/12/2026"
+   "p": 14.34,
+   "d": 0.84,
+   "dt": "28/12/2026"
   },
   "BBAS3": {
-   "p": 14.44,
-   "d": -0.41,
-   "dt": "23/12/2026"
+   "p": 14.55,
+   "d": 0.76,
+   "dt": "28/12/2026"
   },
   "BBSE3": {
-   "p": 36.26,
-   "d": 1.23,
-   "dt": "23/12/2026"
+   "p": 36.85,
+   "d": 1.63,
+   "dt": "28/12/2026"
   },
   "B3SA3": {
-   "p": 15.35,
-   "d": 0.26,
-   "dt": "23/12/2026"
+   "p": 15.3,
+   "d": -0.33,
+   "dt": "28/12/2026"
   },
   "CURY3": {
-   "p": 26.75,
-   "d": 1.13,
-   "dt": "23/12/2026"
+   "p": 26.66,
+   "d": -0.34,
+   "dt": "28/12/2026"
   },
   "MDNE3": {
-   "p": 16.19,
-   "d": 0.5,
-   "dt": "23/12/2026"
+   "p": 15.94,
+   "d": -1.54,
+   "dt": "28/12/2026"
   },
   "JHSF3": {
-   "p": 9.74,
-   "d": -0.2,
-   "dt": "23/12/2026"
+   "p": 9.67,
+   "d": -0.72,
+   "dt": "28/12/2026"
   },
   "VBBR3": {
-   "p": 32.1,
-   "d": 0.0,
-   "dt": "23/12/2026"
+   "p": 32.4,
+   "d": 0.93,
+   "dt": "28/12/2026"
   },
   "UGPA3": {
-   "p": 31.72,
-   "d": -1.73,
-   "dt": "23/12/2026"
+   "p": 31.94,
+   "d": 0.69,
+   "dt": "28/12/2026"
   },
   "VALE3": {
-   "p": 55.1,
-   "d": 0.29,
-   "dt": "23/12/2026"
+   "p": 55.22,
+   "d": 0.22,
+   "dt": "28/12/2026"
   },
   "ABEV3": {
-   "p": 14.99,
-   "d": 0.67,
-   "dt": "23/12/2026"
+   "p": 15.03,
+   "d": 0.27,
+   "dt": "28/12/2026"
   },
   "MDIA3": {
-   "p": 15.37,
-   "d": 2.67,
-   "dt": "23/12/2026"
+   "p": 15.25,
+   "d": -0.78,
+   "dt": "28/12/2026"
   },
   "RAPT4": {
-   "p": 3.72,
-   "d": 0.54,
-   "dt": "23/12/2026"
+   "p": 3.7,
+   "d": -0.54,
+   "dt": "28/12/2026"
   },
   "CEAB3": {
-   "p": 7.0,
-   "d": -2.75,
-   "dt": "23/12/2026"
+   "p": 6.84,
+   "d": -2.29,
+   "dt": "28/12/2026"
   },
   "PRIO3": {
-   "p": 56.53,
-   "d": -0.39,
-   "dt": "23/12/2026"
+   "p": 58.63,
+   "d": 3.71,
+   "dt": "28/12/2026"
   },
   "PETR4": {
-   "p": 41.04,
-   "d": 0.59,
-   "dt": "23/12/2026"
+   "p": 41.63,
+   "d": 1.44,
+   "dt": "28/12/2026"
   },
   "SUZB3": {
-   "p": 48.37,
-   "d": 1.47,
-   "dt": "23/12/2026"
+   "p": 48.44,
+   "d": 0.14,
+   "dt": "28/12/2026"
   },
   "EMBJ3": {
-   "p": 115.47,
-   "d": 3.42,
-   "dt": "23/12/2026"
+   "p": 113.95,
+   "d": -1.32,
+   "dt": "28/12/2026"
   },
   "CSNA3": {
-   "p": 2.97,
-   "d": 0.34,
-   "dt": "23/12/2026"
+   "p": 3.14,
+   "d": 5.72,
+   "dt": "28/12/2026"
   },
   "CMIN3": {
-   "p": 4.84,
-   "d": 0.62,
-   "dt": "23/12/2026"
+   "p": 4.78,
+   "d": -1.24,
+   "dt": "28/12/2026"
   },
   "MBRF3": {
-   "p": 18.49,
-   "d": 1.93,
-   "dt": "23/12/2026"
+   "p": 18.12,
+   "d": -2.0,
+   "dt": "28/12/2026"
   },
   "TAEE11": {
-   "p": 38.96,
-   "d": 0.23,
-   "dt": "23/12/2026"
+   "p": 38.54,
+   "d": -1.08,
+   "dt": "28/12/2026"
   },
   "GGBR4": {
-   "p": 24.74,
+   "p": 24.93,
    "d": 0.77,
-   "dt": "23/12/2026"
+   "dt": "28/12/2026"
   },
   "WEGE3": {
-   "p": 47.09,
-   "d": 0.34,
-   "dt": "23/12/2026"
+   "p": 47.14,
+   "d": 0.11,
+   "dt": "28/12/2026"
   },
   "RENT3": {
-   "p": 29.27,
-   "d": 0.86,
-   "dt": "23/12/2026"
+   "p": 28.22,
+   "d": -3.59,
+   "dt": "28/12/2026"
   },
   "SBSP3": {
-   "p": 27.57,
-   "d": 0.62,
-   "dt": "23/12/2026"
+   "p": 27.51,
+   "d": -0.22,
+   "dt": "28/12/2026"
   },
   "LREN3": {
-   "p": 8.62,
-   "d": 0.35,
-   "dt": "23/12/2026"
+   "p": 8.45,
+   "d": -1.97,
+   "dt": "28/12/2026"
   },
   "USIM5": {
-   "p": 4.57,
-   "d": 0.22,
-   "dt": "23/12/2026"
+   "p": 4.49,
+   "d": -1.75,
+   "dt": "28/12/2026"
   }
  }
 }
