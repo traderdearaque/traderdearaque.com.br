@@ -1953,8 +1953,8 @@ def pagina_coleta(c):
     return (f'<section class="section first"><div class="sec-head"><h2>Resultados do {tr}</h2><span class="sub">Trimestre em coleta: '
             f'{esc(c["periodo"])} · atualizado em {esc(c["atualizado"])}</span></div>{abas_tri(tr)}'
             f'<div class="box opv"><h3>Em coleta, ainda sem direção</h3><p>De janeiro a março o Araque junta os fatos que vão mexer com '
-            f'os balanços do {tr}, que saem de abril a maio. A nota e a direção de cada ação entram em março, depois dos primeiros '
-            f'balanços do 4T26. Dar palpite antes disso seria chute.</p></div>'
+            f'os balanços do {tr}, que saem de abril a maio. A nota e a direção de cada ação entram em abril, quando a temporada '
+            f'do 4T26 tiver acabado. Dar palpite antes disso seria chute.</p></div>'
             f'<h3 class="art">Radar dos balanços: datas confirmadas pelas empresas</h3><ul>{cal or "<li>Nenhuma ainda.</li>"}</ul>{med}'
             f'<h3 class="art">As 30 ações no trimestre</h3><table class="tbl"><tr><th>Ação</th><th>Fatos do {tr}</th>'
             f'<th class="n">No trimestre</th><th>Balanço</th></tr>{linhas}</table>'
@@ -2211,6 +2211,8 @@ def gerar(edicoes_dir, out, dados_dir=None, ranking_info=None):
     for nome in ('precos', 'cripto', 'direcao', 'direcao_1t27', 'coleta_1t27'):
         f = os.path.join(dados_dir or '', nome + '.json')
         EXTRA[nome] = json.load(open(f, encoding='utf-8')) if dados_dir and os.path.exists(f) else None
+    if ed.date < TRI_VIRA['1T27']:      # a direção do 1T27 só vai ao ar em abril, depois da temporada do 4T26
+        EXTRA['direcao_1t27'] = None
     direcao = EXTRA.get('direcao')
     mats = le_materias(ed)
     nomes, mencoes, gats = le_acoes(ed)
