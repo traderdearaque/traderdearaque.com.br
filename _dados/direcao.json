@@ -1,8 +1,8 @@
 {
  "titulo": "Análise de resultados 4T26 — direção estimada para o dia seguinte ao balanço",
- "conferido_em": "28/12/2026",
- "versao": "1.6",
- "base": "Banco de dados 4T26 v14.6 (dados_28-12-2026.json, 28/12/2026), lido só para consulta; pesquisas próprias de 28/12/2026.",
+ "conferido_em": "30/12/2026",
+ "versao": "1.7",
+ "base": "Banco de dados 4T26 v14.7 (dados_30-12-2026.json, 30/12/2026), lido só para consulta; pesquisas próprias de 30/12/2026.",
  "metodo": {
   "blocos": {
    "A": "Resultado esperado (vs 3T26 e 4T25)",
@@ -85,18 +85,18 @@
  "macro": [
   {
    "tema": "Dólar médio",
-   "fato": "4T26 ≈ R$ 5,45–5,55 (out ≈R$ 5,0–5,4; nov R$ 5,68; dez entre R$ 5,57 e R$ 5,78, com R$ 5,6475 no fechamento de 23/12 e ≈R$ 5,677 às 10h30 de 28/12, +0,5%, em busca de proteção depois do ataque dos EUA a Cuba) contra R$ 5,14 no 3T26 (+6% a +8%) e ≈R$ 5,40 no 4T25 (+1% a +3%). DXY a ≈106,3 em 28/12, perto da máxima em 21 meses. Focus de 28/12: R$ 5,68 no fim de 2026.",
-   "fonte": "Release 3T26 da WEG (R$ 5,14); BCB; Investidor10, IstoÉ Dinheiro e Focus via Banco de dados v14.6 (28/12)"
+   "fato": "4T26 ≈ R$ 5,45–5,55 (out ≈R$ 5,0–5,4; nov R$ 5,68; dez entre R$ 5,57 e R$ 5,78) contra R$ 5,14 no 3T26 (+6% a +8%) e ≈R$ 5,40 no 4T25 (+1% a +3%). Fechou a R$ 5,6796 em 28/12 e R$ 5,6778 em 29/12 (Ptax R$ 5,6797): +1,97% em dezembro e +3,44% em 2026. Em 30/12 de manhã, entre R$ 5,67 e R$ 5,69 (fontes divergem); Ptax de fim de ano sai hoje. DXY ≈106,8–107,0 em 29 e 30/12, maior nível desde março/2025. Focus de 28/12: R$ 5,68 no fim de 2026.",
+   "fonte": "Release 3T26 da WEG (R$ 5,14); BCB; Focus (28/12); Banco de dados v14.7 (30/12; Suno, DGABC, Exame, Money Times, BPMoney, Dados de Mercado)"
   },
   {
    "tema": "Brent",
-   "fato": "Média do 4T26 ≈ US$ 92–95 (out muito alto, nov ≈90, dez 83–94) contra ≈US$ 97 no 3T26 (−2% a −5%) e ≈US$ 63 no 4T25 (+45% a +50%). US$ 90,65 em 23/12, US$ 90,80 em 24/12 e ≈US$ 90,7 em 28/12: no fim de semana, minas e um petroleiro atingido perto de Ormuz e Omã, e o vice-presidente Vance ofereceu negociação direta ao Irã, ainda sem resposta.",
-   "fonte": "Banco de dados v14.6 (28/12); Exame; InfoMoney; UKMTO"
+   "fato": "Média do 4T26 ≈ US$ 92–95 (out muito alto, nov ≈90, dez 83–94) contra ≈US$ 97 no 3T26 (−2% a −5%) e ≈US$ 63 no 4T25 (+45% a +50%). Fevereiro/27 a US$ 90,15 em 28/12; março/27 a US$ 87,18 em 29/12 e ≈86–87 em 30/12 (queda de 1% a 2,4%), com alta de 8,5 mi de barris nos estoques dos EUA na semana até 25/12, contra queda esperada. WTI a US$ 77,07 às 11h de 30/12. O IRGC diz que mais petroleiros bateram em minas perto de Ormuz e rejeita negociar diretamente com os EUA sem o fim das sanções e do bloqueio naval.",
+   "fonte": "Banco de dados v14.7 (30/12; Suno, DGABC, Exame, Money Times, BPMoney, Dados de Mercado); Mato Grosso Mais"
   },
   {
    "tema": "Minério de ferro",
-   "fato": "Dalian tocou 612 iuanes em 24/12, menor nível desde 01/11/2022; 625,5 em 25/12 (primeira alta semanal em três semanas, +0,2%) e 622 em 28/12. SGX com mínima de US$ 84,1, menor desde 07/11/2022. ≈US$ 85–90/t no 4T26 contra US$ 96,9 no 3T26 (−8% a −10%). Estoques nos portos chineses altos e ferro-gusa na mínima em nove meses. A Vale realizou US$ 85,1 no 3T26 e US$ 95,4 no 4T25.",
-   "fonte": "Release 3T26 da Vale; Business Recorder/Reuters e SMM via Banco de dados v14.6 (28/12)"
+   "fato": "Dalian tocou 612 iuanes em 24/12, menor nível desde 01/11/2022; 625,5 em 25/12, 622 em 28/12 e nova queda de 1,54% em 30/12 (nível não conferido). SGX com mínima de US$ 84,1, menor desde 07/11/2022. ≈US$ 85–90/t no 4T26 contra US$ 96,9 no 3T26 (−8% a −10%). Estoques nos portos chineses altos e ferro-gusa na mínima em nove meses. A Vale realizou US$ 85,1 no 3T26 e US$ 95,4 no 4T25.",
+   "fonte": "Release 3T26 da Vale; Business Recorder/Reuters, SMM e Portal Canaã via Banco de dados v14.7 (30/12)"
   },
   {
    "tema": "Celulose (fibra curta, China)",
@@ -105,13 +105,13 @@
   },
   {
    "tema": "Aço nos EUA",
-   "fato": "Nucor (17/12) e Steel Dynamics (16/12) projetam lucro do 4T26 acima do 3T26 (+16% e +5%), com preço médio do aço em alta e carteira de pedidos forte.",
-   "fonte": "Nucor e Steel Dynamics (PR Newswire)"
+   "fato": "Nucor (17/12) e Steel Dynamics (16/12) projetam lucro do 4T26 acima do 3T26 (+16% e +5%), com preço médio do aço em alta e carteira de pedidos forte. No Brasil, antidumping definitivo sobre fio-máquina da China e da Rússia desde 17/12 (Resolução Gecex 1.000), além do laminado a quente chinês (02/12).",
+   "fonte": "Nucor e Steel Dynamics (PR Newswire); Gecex; GMK Center (21/12)"
   },
   {
    "tema": "Selic e juros futuros",
-   "fato": "Selic de 13,75% o trimestre inteiro (média do 3T26 ≈14%; 4T25 em 15%). Juros futuros (DI jan/31) a 13,56% no fechamento de 23/12; em 28/12 subiam com o dólar (taxa não conferida). Focus de 28/12, último de 2026: Selic de 12,75% no fim de 2027, IPCA de 5,21% em 2026 e PIB de 0,60% em 2027. BC (28/12): inadimplência total recorde de 5,2% em novembro e spread de 36,4 p.p., maior desde ago/2017. Trabuco assume a Fazenda em 05/01; Copom em 26–27/01.",
-   "fonte": "Copom; Focus (28/12); BC; Trademap via Banco de dados v14.6 (28/12)"
+   "fato": "Selic de 13,75% o trimestre inteiro (média do 3T26 ≈14%; 4T25 em 15%). Juros futuros (DI jan/31) a 13,56% no último registro (23/12); juros futuros (DI jan/28) a 13,44% em 29/12, e os longos caíam até 7,5 pontos-base na manhã de 30/12. Focus de 28/12: Selic de 12,75% no fim de 2027, IPCA de 5,21% em 2026. Fiscal: déficit primário de R$ 12,4 bi do setor público em novembro (ponta pessimista) e dívida bruta de 83,6% do PIB, maior desde 2021 (BC, 30/12); Governo Central com déficit de R$ 9,06 bi (esperado R$ 9,5 bi). Desemprego de 5,0%, mínima da série (IBGE, 29/12). Inadimplência recorde de 5,2% em novembro (BC). Bráulio Borges desistiu da equipe de Trabuco, que assume a Fazenda em 05/01; Copom em 26–27/01.",
+   "fonte": "Copom; Focus (28/12); BC; Tesouro; IBGE; Banco de dados v14.7 (30/12; Suno, DGABC, Exame, Money Times, BPMoney, Dados de Mercado)"
   },
   {
    "tema": "Volume da B3",
@@ -120,13 +120,13 @@
   },
   {
    "tema": "Ibovespa",
-   "fato": "166.987 em 23/12 (+0,63%), último fechamento: −6,37% em dezembro (178.348 em 30/11) e +3,64% em 2026. Em 28/12, primeiro pregão depois do Natal, ≈165.244 às 10h30 (−1,05%), com o ataque dos EUA a Cuba, o dólar forte lá fora e os futuros de Nova York em queda. Último pregão de 2026 em 30/12; volta em 04/01. Muitas ações do estudo caíram 10% a 20% em dezembro, o que baixa a barra para o balanço.",
-   "fonte": "BPMoney e Jovem Pan via Banco de dados v14.6 (28/12)"
+   "fato": "166.997 em 28/12 (+0,01%) e 168.225 em 29/12 (+0,74%, puxado por Petrobras e Banco do Brasil, com volume de R$ 14,45 bi, cerca de metade do normal); ≈168.580 às 11h de 30/12 (+0,18%), último pregão de 2026. Dezembro −5,68% e 2026 +4,41% até 29/12. B3 fechada em 31/12 e 01/01; volta em 04/01, quando ITUB4, B3SA3, CURY3, PRIO3 e VBBR3 passam a ser negociadas sem os proventos. Muitas ações do estudo caíram 10% a 20% em dezembro, o que baixa a barra para o balanço.",
+   "fonte": "Banco de dados v14.7 (30/12; Suno, DGABC, Exame, Money Times, BPMoney, Dados de Mercado)"
   },
   {
    "tema": "Fed e fluxo",
-   "fato": "Fed subiu os juros em 09/12 (4,00–4,25%) e o mercado vê ≈85% de nova alta em 27/01 depois do PCE de novembro (núcleo de 3,4%). Treasury de 10 anos a ≈5,02%. Déficit comercial de bens recorde nos EUA (US$ 162,7 bi em novembro). A lei americana de controle de chips à China vira lei sem assinatura e vale a partir de 01/01; a trégua tarifária EUA–China vai até 10/07/2027. Futuros do S&P 500 −0,4% e Nasdaq −0,7% em 28/12. Ata do FOMC em 30/12. Estrangeiros tiraram R$ 18,0 bi da B3 em dezembro até 23/12 (−R$ 1,46 bi só em 23/12), mas seguem com +R$ 8,6 bi em 2026.",
-   "fonte": "Banco de dados v14.6 (28/12; Dados de Mercado, TheStreet, Jornal de Brasília)"
+   "fato": "Fed subiu os juros em 09/12 (4,00–4,25%) e o mercado vê ≈84–85% de nova alta em 27/01 (PCE de novembro com núcleo de 3,4%). Ata do FOMC às 16h de 30/12. Treasury de 10 anos a 5,07% em 29/12, a caminho de fechar o ano acima de 5% pela primeira vez desde 2001, com leilões de demanda fraca. A lei americana de controle de chips à China vale a partir de 01/01; trégua tarifária EUA–China até 10/07/2027. Estrangeiros (dado corrigido): −R$ 1,46 bi em 22/12, −R$ 45 mi em 23/12 e −R$ 533 mi em 28/12; −R$ 18,59 bi em dezembro e +R$ 8,04 bi em 2026.",
+   "fonte": "Banco de dados v14.7 (30/12; Suno, DGABC, Exame, Money Times, BPMoney, Dados de Mercado); DailyForex; Washington Post"
   }
  ],
  "ranking": [
@@ -146,17 +146,17 @@
   },
   {
    "pos": 3,
-   "ticker": "PRIO3",
-   "nota": 2.8,
+   "ticker": "GGBR4",
+   "nota": 2.6,
    "direcao": "alta",
    "conviccao": "baixa"
   },
   {
    "pos": 4,
-   "ticker": "GGBR4",
-   "nota": 2.6,
-   "direcao": "alta",
-   "conviccao": "baixa"
+   "ticker": "PRIO3",
+   "nota": 1.8,
+   "direcao": "neutro",
+   "conviccao": "—"
   },
   {
    "pos": 5,
@@ -348,8 +348,8 @@
    "setor": "Celulose (exportadora)",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ fev/2027 (a confirmar)",
-   "preco_referencia": 48.37,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 48.49,
+   "preco_data": "29/12 (fech.)",
    "nota": 3.3,
    "direcao": "alta",
    "conviccao": "média",
@@ -421,8 +421,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−8,8% em dezembro e −11,3% em 30 dias (até 23/12): barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−8,6% em dezembro e −5,3% em 30 dias (até 29/12): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -439,7 +439,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "A própria Suzano disse que o 4T26 é o trimestre mais forte do ano: preço, volume e câmbio juntos.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -478,8 +478,8 @@
    "setor": "Construção (econômico)",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 26.75,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 26.59,
+   "preco_data": "29/12 (fech.)",
    "nota": 2.9,
    "direcao": "alta",
    "conviccao": "baixa",
@@ -551,8 +551,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "≈10% acima da mínima de 52 semanas (R$ 24,24) e −7,3% em dezembro (até 23/12): barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "≈10% acima da mínima de 52 semanas (R$ 24,24) e −7,9% em dezembro (até 29/12): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -574,129 +574,35 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Lucro recorde, caixa líquido e mudanças no MCMV a favor; a prévia operacional de janeiro antecipa o balanço.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
-    "gaps_historicos": null,
-    "variacao_5_pregoes_antes": null,
-    "movimento_esperado_opcoes": null
-   }
-  },
-  {
-   "ticker": "PRIO3",
-   "empresa": "PRIO",
-   "setor": "Petróleo",
-   "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
-   "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 56.53,
-   "preco_data": "23/12 (fech.)",
-   "nota": 2.8,
-   "direcao": "alta",
-   "conviccao": "baixa",
-   "cobertura": "boa",
-   "resumo": "Produção e vendas de outubro e novembro acima do 3T26 e queda de 10% em dezembro puxam para alta; dividendos e recompra de 23/12 já estão no preço e o imposto de exportação pesa.",
-   "blocos": {
-    "A": {
-     "nome": "Resultado esperado (vs 3T26 e 4T25)",
-     "peso": 0.3,
-     "media": 1.0,
-     "itens": [
+    "gaps_historicos": {
+     "n": 2,
+     "altas": 1,
+     "baixas": 1,
+     "media_abs": 3.2,
+     "trimestres": [
       {
-       "sinal": "✔",
-       "fato": "Produção de 196,4 mil boepd em outubro e 193,0 mil em novembro, contra 191,6 mil no 3T26.",
-       "fonte": "PRIO (03/12)"
+       "tri": "3T26",
+       "divulgacao": "10/11/2026 depois do fechamento (pela hora das notícias; horário do RI não confirmado)",
+       "fech_vespera": 27.08,
+       "abertura": 28.51,
+       "gap_pct": 5.28,
+       "fonte": "SpaceMoney, histórico de CURY3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/cury3/; data: https://investidor10.com.br/noticias/cury-cury3-lucra-r-313-9-mi-no-3t26-e-aprova-r-200-mi-em-dividendos-123810/"
       },
       {
-       "sinal": "✔",
-       "fato": "Vendas de óleo de 6,29 mi de barris em novembro (5,15 mi em outubro): estoques sendo vendidos.",
-       "fonte": "PRIO (03/12)"
-      },
-      {
-       "sinal": "✔",
-       "fato": "Contra o 4T25: mais produção (Peregrino, Wahoo) e Brent ≈45% maior.",
-       "fonte": "Banco de dados"
+       "tri": "2T26",
+       "divulgacao": "11/08/2026 depois do fechamento (pela hora das notícias; horário do RI não confirmado)",
+       "fech_vespera": 31.5,
+       "abertura": 31.18,
+       "gap_pct": -1.02,
+       "fonte": "SpaceMoney, histórico de CURY3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/cury3/; data: Seu Dinheiro (calendário do 2T26) e Tribuna do Sertão (11/08)"
       }
      ]
     },
-    "B": {
-     "nome": "Preços, câmbio e custos",
-     "peso": 0.2,
-     "media": -0.5,
-     "itens": [
-      {
-       "sinal": "•",
-       "fato": "Brent ≈2–5% abaixo do 3T26 em dólar, estável em reais; US$ 93,90 em 22/12, US$ 90,65 em 23/12 (Trump sem \"plano imediato\" contra o Irã, estoques americanos em alta) e US$ 90,80 em 24/12.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12)"
-      },
-      {
-       "sinal": "✘",
-       "fato": "Imposto de exportação de 12% vale até 31/12.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "C": {
-     "nome": "Saúde financeira e juros",
-     "peso": 0.05,
-     "media": 1.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Alavancagem de 1,1x.",
-       "fonte": "Release 3T26"
-      }
-     ]
-    },
-    "D": {
-     "nome": "Valuation",
-     "peso": 0.05,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "•",
-       "fato": "P/L ≈7,7 e EV/EBITDA ≈4,4.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "E": {
-     "nome": "Expectativa e sentimento",
-     "peso": 0.2,
-     "media": 1.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "−10,3% em dezembro (até 23/12), mesmo com o Brent entre US$ 90 e US$ 94 na última semana: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
-      }
-     ]
-    },
-    "F": {
-     "nome": "Eventos",
-     "peso": 0.2,
-     "media": 0.5,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Compra dos 20% restantes de Peregrino na ANP (aprovação prevista dez/26–jan/27); eficiência de 95,1% em 2026.",
-       "fonte": "PRIO Day 08/12"
-      },
-      {
-       "sinal": "•",
-       "fato": "Dividendos de R$ 1,15 bi (≈R$ 1,46 por ação; data-com 30/12, pagamento em 21/01/2027) e nova recompra de até 74,3 mi de ações (até 10% das em circulação), aprovados em 23/12. Já anunciado antes do balanço: tende a estar no preço.",
-       "fonte": "InfoMoney/Reuters (23/12) via Banco de dados 4T26 v14.5 (25/12)"
-      }
-     ]
-    }
-   },
-   "conferido_em": "28/12/2026",
-   "motivo": "Produção e vendas de outubro e novembro acima do 3T26 e queda de 10% em dezembro puxam para alta; dividendos e recompra de 23/12 já estão no preço e o imposto de exportação pesa.",
-   "operacao": {
-    "horario_divulgacao": "a empresa ainda não informou o horário",
-    "adr": null,
-    "gaps_historicos": null,
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
    }
@@ -707,8 +613,8 @@
    "setor": "Siderurgia (Brasil e EUA)",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ fev–mar/2027 (a confirmar)",
-   "preco_referencia": 24.74,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 25.54,
+   "preco_data": "29/12 (fech.)",
    "nota": 2.6,
    "direcao": "alta",
    "conviccao": "baixa",
@@ -756,6 +662,11 @@
        "sinal": "✔",
        "fato": "Antidumping definitivo de até US$ 530/t no laminado a quente chinês (02/12).",
        "fonte": "Resolução Gecex 988"
+      },
+      {
+       "sinal": "✔",
+       "fato": "Antidumping definitivo sobre fio-máquina da China (US$ 543,90/t) e da Rússia (até US$ 600,70/t), por cinco anos desde 17/12; a medida foi pedida por Gerdau e ArcelorMittal (90% da produção nacional).",
+       "fonte": "Resolução Gecex 1.000 (16/12); GMK Center (21/12)"
       }
      ]
     },
@@ -790,8 +701,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−5,9% em dezembro (até 23/12), mas a 7% da máxima de 52 semanas (R$ 26,50) e +25% em 12 meses: sinais opostos, sem barra claramente baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−2,9% em dezembro (até 29/12), mas a 3,6% da máxima de 52 semanas (R$ 26,50) e +28% em 12 meses; o ADR subiu 2,05% em 29/12: sinais opostos, sem barra baixa e já perto da faixa de expectativa alta.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12; The Rio Times)"
       }
      ]
     },
@@ -808,7 +719,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Duas prévias americanas positivas: Nucor (+16%) e Steel Dynamics (+5%) projetam lucro do 4T26 acima do 3T26, com aço mais caro e dólar mais alto. A ação, porém, está perto da máxima de 52 semanas, o que tira parte da folga.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -850,13 +761,153 @@
    }
   },
   {
+   "ticker": "PRIO3",
+   "empresa": "PRIO",
+   "setor": "Petróleo",
+   "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
+   "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
+   "preco_referencia": 59.95,
+   "preco_data": "29/12 (fech.)",
+   "nota": 1.8,
+   "direcao": "neutro",
+   "conviccao": "—",
+   "cobertura": "boa",
+   "resumo": "Produção e vendas de outubro e novembro acima do 3T26 seguem a favor, mas a ação subiu ≈6% antes da data-com do dividendo e o Brent caiu para ≈US$ 87: a folga diminuiu e a nota sai da faixa de alta.",
+   "blocos": {
+    "A": {
+     "nome": "Resultado esperado (vs 3T26 e 4T25)",
+     "peso": 0.3,
+     "media": 1.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Produção de 196,4 mil boepd em outubro e 193,0 mil em novembro, contra 191,6 mil no 3T26.",
+       "fonte": "PRIO (03/12)"
+      },
+      {
+       "sinal": "✔",
+       "fato": "Vendas de óleo de 6,29 mi de barris em novembro (5,15 mi em outubro): estoques sendo vendidos.",
+       "fonte": "PRIO (03/12)"
+      },
+      {
+       "sinal": "✔",
+       "fato": "Contra o 4T25: mais produção (Peregrino, Wahoo) e Brent ≈45% maior.",
+       "fonte": "Banco de dados"
+      }
+     ]
+    },
+    "B": {
+     "nome": "Preços, câmbio e custos",
+     "peso": 0.2,
+     "media": -0.5,
+     "itens": [
+      {
+       "sinal": "•",
+       "fato": "Brent ≈2–5% abaixo do 3T26 em dólar, estável em reais; o contrato de março/27 caiu para US$ 87,18 em 29/12 e ≈86–87 em 30/12, com alta de 8,5 mi de barris nos estoques dos EUA. A queda dos últimos dias muda pouco a média do trimestre.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Suno, Money Times, Mato Grosso Mais)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Imposto de exportação de 12% vale até 31/12.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "C": {
+     "nome": "Saúde financeira e juros",
+     "peso": 0.05,
+     "media": 1.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Alavancagem de 1,1x.",
+       "fonte": "Release 3T26"
+      }
+     ]
+    },
+    "D": {
+     "nome": "Valuation",
+     "peso": 0.05,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "•",
+       "fato": "P/L ≈7,7 e EV/EBITDA ≈4,4.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "E": {
+     "nome": "Expectativa e sentimento",
+     "peso": 0.2,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "•",
+       "fato": "−4,9% em dezembro até 29/12 (era −10,3% até 23/12): subiu ≈6% em três pregões antes da data-com do dividendo (30/12), mesmo com o Brent caindo para ≈US$ 87. A barra deixou de estar claramente baixa. A ação passa a ser negociada sem o dividendo de ≈R$ 1,46 em 04/01.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12; Exame, Trademap, IstoÉ Dinheiro)"
+      }
+     ]
+    },
+    "F": {
+     "nome": "Eventos",
+     "peso": 0.2,
+     "media": 0.5,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Compra dos 20% restantes de Peregrino na ANP (aprovação prevista dez/26–jan/27); eficiência de 95,1% em 2026.",
+       "fonte": "PRIO Day 08/12"
+      },
+      {
+       "sinal": "•",
+       "fato": "Dividendos de R$ 1,15 bi (≈R$ 1,46 por ação; data-com 30/12, pagamento em 21/01/2027) e nova recompra de até 74,3 mi de ações (até 10% das em circulação), aprovados em 23/12. Já anunciado antes do balanço: tende a estar no preço.",
+       "fonte": "InfoMoney/Reuters (23/12) via Banco de dados 4T26 v14.5 (25/12)"
+      }
+     ]
+    }
+   },
+   "conferido_em": "30/12/2026",
+   "motivo": "Produção e vendas de outubro e novembro acima do 3T26 seguem a favor, mas a ação subiu ≈6% antes da data-com do dividendo e o Brent caiu para ≈US$ 87: a folga diminuiu e a nota sai da faixa de alta.",
+   "operacao": {
+    "horario_divulgacao": "a empresa ainda não informou o horário",
+    "adr": null,
+    "gaps_historicos": {
+     "n": 2,
+     "altas": 2,
+     "baixas": 0,
+     "media_abs": 2.3,
+     "trimestres": [
+      {
+       "tri": "3T26",
+       "divulgacao": "04/11/2026 depois do fechamento (pela hora das notícias; horário do RI não confirmado)",
+       "fech_vespera": 62.14,
+       "abertura": 64.18,
+       "gap_pct": 3.28,
+       "fonte": "SpaceMoney, histórico de PRIO3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/prio3/; data: https://investidor10.com.br/noticias/lucro-da-prio-prio3-explode-707-com-producao-recorde-e-brent-mais-caro-123695/"
+      },
+      {
+       "tri": "2T26",
+       "divulgacao": "04/08/2026 depois do fechamento (calendários Seu Dinheiro e Money Times; RI não consultado)",
+       "fech_vespera": 58.45,
+       "abertura": 59.21,
+       "gap_pct": 1.3,
+       "fonte": "SpaceMoney, histórico de PRIO3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/prio3/; data: Money Times (calendário do 2T26)"
+      }
+     ]
+    },
+    "variacao_5_pregoes_antes": null,
+    "movimento_esperado_opcoes": null
+   }
+  },
+  {
    "ticker": "B3SA3",
    "empresa": "B3",
    "setor": "Bolsa",
    "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fim de fev/2027 (a confirmar)",
-   "preco_referencia": 15.35,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 15.36,
+   "preco_data": "29/12 (fech.)",
    "nota": 1.7,
    "direcao": "neutro",
    "conviccao": "—",
@@ -928,8 +979,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "Caiu 11% em dezembro (até 23/12) mesmo com volume forte: o mercado não está pagando o trimestre.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "Caiu 11,0% em dezembro (até 29/12) mesmo com volume forte: o mercado não está pagando o trimestre.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       },
       {
        "sinal": "✘",
@@ -961,7 +1012,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Volume de outubro e novembro muito acima do 3T26 e do 4T25 puxa a receita; o JCP extraordinário já anunciado tira parte da surpresa de proventos.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -1040,8 +1091,8 @@
    "setor": "Petróleo (estatal)",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 41.04,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 42.11,
+   "preco_data": "29/12 (fech.)",
    "nota": 1.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1055,8 +1106,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "Produção recorde (3,512 MMboed no 3T26; Búzios acima de 1,3 mi b/d em 14/12).",
-       "fonte": "Release 3T26; InfoMoney"
+       "fato": "Produção recorde (3,512 MMboed no 3T26; Búzios acima de 1,3 mi b/d em 14/12). Mero bateu recorde de 804,6 mil b/d em 28/12, 4,5% acima da capacidade inicial, e a P-82 (225 mil b/d) chegou a Búzios, para operar em 2027.",
+       "fonte": "Release 3T26; InfoMoney; comunicado da Petrobras (Estadão Conteúdo, 29/12) e O Povo via Banco de dados 4T26 v14.7 (30/12)"
       },
       {
        "sinal": "✔",
@@ -1077,8 +1128,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "Brent ≈2–5% abaixo do 3T26 em dólar, mas estável em reais; US$ 93,90 em 22/12, US$ 90,65 em 23/12 e US$ 90,80 em 24/12.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12)"
+       "fato": "Brent ≈2–5% abaixo do 3T26 em dólar, estável em reais; o contrato de março/27 caiu para US$ 87,18 em 29/12 e ≈86–87 em 30/12, com alta de 8,5 mi de barris nos estoques dos EUA. A queda dos últimos dias muda pouco a média do trimestre.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Suno, Money Times, Mato Grosso Mais)"
       },
       {
        "sinal": "✘",
@@ -1123,8 +1174,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−1,9% em dezembro (até 23/12, sem ajuste dos proventos com ex em 08/12 e 22/12); segue o Brent.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "+0,7% em dezembro (até 29/12, sem ajuste dos proventos com ex em 08/12 e 22/12); segue o Brent e subiu 2,6% em 28 e 29/12 com o FPSO de Albacora, o recorde em Mero e a P-82.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12; Exame)"
       }
      ]
     },
@@ -1151,12 +1202,35 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Produção recorde e exportações empurradas para o 4T26 com o barril estável em reais; o risco é o diesel sem reajuste e a variação cambial da dívida.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": "PBR e PBR.A (NYSE)",
-    "gaps_historicos": null,
+    "gaps_historicos": {
+     "n": 2,
+     "altas": 1,
+     "baixas": 1,
+     "media_abs": 2.0,
+     "trimestres": [
+      {
+       "tri": "3T26",
+       "divulgacao": "10/11/2026 depois do fechamento (cobertura ao vivo da InfoMoney às 19h30–20h; RI não consultado)",
+       "fech_vespera": 44.95,
+       "abertura": 44.0,
+       "gap_pct": -2.11,
+       "fonte": "SpaceMoney, histórico de PETR4 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/petr4/; data: https://www.infomoney.com.br/mercados/petrobras-petr4-balanco-3t26/"
+      },
+      {
+       "tri": "2T26",
+       "divulgacao": "06/08/2026 depois do fechamento (calendários Seu Dinheiro e Money Times; RI não consultado)",
+       "fech_vespera": 42.13,
+       "abertura": 42.9,
+       "gap_pct": 1.83,
+       "fonte": "SpaceMoney, histórico de PETR4 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/petr4/; data: Seu Dinheiro e Money Times (calendários do 2T26)"
+      }
+     ]
+    },
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
    }
@@ -1167,8 +1241,8 @@
    "setor": "Locação de veículos",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fim de fev/2027 (a confirmar)",
-   "preco_referencia": 29.27,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 28.27,
+   "preco_data": "29/12 (fech.)",
    "nota": 1.3,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1240,8 +1314,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−16,1% em dezembro (até 23/12), a ≈8% da mínima de 52 semanas: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−18,9% em dezembro (até 29/12; inclui o JCP de R$ 0,581 que saiu em 29/12), a ≈6% da mínima de 52 semanas (R$ 26,70): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -1263,7 +1337,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Ação perto da mínima, com barra baixa, e 3T26 acima do consenso; do outro lado, seminovos e depreciação da frota pressionam o trimestre.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -1302,8 +1376,8 @@
    "setor": "Imobiliário de alta renda",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fim de mar/2027 (a confirmar)",
-   "preco_referencia": 9.74,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 9.68,
+   "preco_data": "29/12 (fech.)",
    "nota": 1.2,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1380,8 +1454,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−10,3% em dezembro (até 23/12): barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−10,9% em dezembro (até 29/12): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       },
       {
        "sinal": "✘",
@@ -1403,7 +1477,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Trimestre sazonalmente forte para shoppings e hotelaria e caixa reforçado pela 2ª parcela da venda ao FII; a contabilização dessa venda é a dúvida.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -1419,8 +1493,8 @@
    "setor": "Holding (Itaú)",
    "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "fev/2027 (depois do Itaú)",
-   "preco_referencia": 12.82,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 12.9,
+   "preco_data": "29/12 (fech.)",
    "nota": 1.1,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1487,8 +1561,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "Caiu 11,2% em dezembro (até 23/12): barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "Caiu 10,6% em dezembro (até 29/12): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       },
       {
        "sinal": "•",
@@ -1520,7 +1594,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Espelha o Itaú com uma semana de atraso; o balanço do Itaú já terá sido precificado.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -1559,8 +1633,8 @@
    "setor": "Varejo de moda",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fim de fev/2027 (a confirmar)",
-   "preco_referencia": 7.0,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 6.94,
+   "preco_data": "29/12 (fech.)",
    "nota": 1.0,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1627,8 +1701,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "≈−14% em dezembro (até 23/12) descontado o JCP de R$ 0,85 que saiu em 23/12 (−24% sem ajuste): barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12; ex-JCP Visno Invest); cálculo próprio do ajuste"
+       "fato": "≈−14% em dezembro (até 29/12) descontado o JCP de R$ 0,85 que saiu em 23/12 (−24% sem ajuste): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -1645,7 +1719,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Barata e com JCP surpresa, mas consumo seletivo e crédito caro; o Natal decide.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -1684,8 +1758,8 @@
    "setor": "Banco",
    "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ início de fev/2027 (a confirmar)",
-   "preco_referencia": 39.23,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 39.32,
+   "preco_data": "29/12 (fech.)",
    "nota": 0.9,
    "direcao": "neutro",
    "conviccao": "—",
@@ -1762,8 +1836,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "Caiu 10,5% em dezembro (até 23/12), a ≈5% da mínima de 52 semanas: a barra para o balanço ficou baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "Caiu 10,3% em dezembro (até 29/12), a ≈5% da mínima de 52 semanas (R$ 37,51): a barra para o balanço ficou baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Suno/DGABC, fech. 29/12)"
       },
       {
        "sinal": "✘",
@@ -1805,7 +1879,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Resultado estável e previsível, papel preferido do setor e HSBC elevou para compra; o que decide o dia é o guidance de 2027, já com a CSLL de 25%.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -1839,168 +1913,13 @@
    }
   },
   {
-   "ticker": "BBDC4",
-   "empresa": "Bradesco",
-   "setor": "Banco",
-   "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
-   "data_balanco_4t26": "≈ início de fev/2027 (a confirmar)",
-   "preco_referencia": 14.22,
-   "preco_data": "23/12 (fech.)",
-   "nota": 0.1,
-   "direcao": "neutro",
-   "conviccao": "—",
-   "cobertura": "boa",
-   "resumo": "Barato, perto da mínima e com efeito contábil provável da CSLL nos créditos fiscais, mas a inadimplência recorde do sistema em novembro e o aviso de 2027 difícil anulam o lado bom.",
-   "blocos": {
-    "A": {
-     "nome": "Resultado esperado (vs 3T26 e 4T25)",
-     "peso": 0.35,
-     "media": -0.3333,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Lucro recorrente do 3T26 de R$ 7,1 bi (+14,6%), 11º trimestre seguido de alta.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "✘",
-       "fato": "Inadimplência 90d de 4,6% e PDD de R$ 10,6 bi (+24,3%): custo do crédito subindo.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      },
-      {
-       "sinal": "✘",
-       "fato": "BC (28/12): inadimplência total do sistema em recorde de 5,2% em novembro (pessoa física 6,3%; crédito livre para pessoa física 8,4%), dentro do 4T26. O spread de 36,4 p.p. (maior desde ago/2017) ajuda a margem, mas a piora do crédito pressiona as provisões de quem tem carteira mais exposta. O Bradesco já vinha com PDD em alta (+24,3% no 3T26).",
-       "fonte": "Times Brasil, NN1 via Banco de dados 4T26 v14.6 (28/12)"
-      }
-     ]
-    },
-    "B": {
-     "nome": "Preços, câmbio e custos",
-     "peso": 0.05,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "•",
-       "fato": "Não depende de commodities.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "C": {
-     "nome": "Saúde financeira e juros",
-     "peso": 0.1,
-     "media": -1.0,
-     "itens": [
-      {
-       "sinal": "✘",
-       "fato": "Crédito mais frágil que o do Itaú: sofre mais com juros altos e PIB de 2027 de 0,7%.",
-       "fonte": "RPM 17/12; Banco de dados"
-      }
-     ]
-    },
-    "D": {
-     "nome": "Valuation",
-     "peso": 0.05,
-     "media": 1.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "P/VP ≈0,8 e P/L ≈5,9: dos mais baratos do setor.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
-      }
-     ]
-    },
-    "E": {
-     "nome": "Expectativa e sentimento",
-     "peso": 0.25,
-     "media": 0.75,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "Mínima de 52 semanas em 15/12 (R$ 13,49) e −11,4% em dezembro (até 23/12): barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
-      },
-      {
-       "sinal": "✔",
-       "fato": "Única alta forte entre os grandes bancos em 17/12 (+2,1%), após o JCP.",
-       "fonte": "InfoMoney via Banco de dados"
-      },
-      {
-       "sinal": "✔",
-       "fato": "HSBC elevou a recomendação de manter para compra em 18/12 (fato de fluxo).",
-       "fonte": "MarketBeat via Banco de dados 4T26 v14.3 (21/12)"
-      },
-      {
-       "sinal": "•",
-       "fato": "Itaú BBA rebaixou para neutro (lucro de 2027 de R$ 28,5 bi, +1%) e o BofA cortou estimativas em ≈6%, mas mantém compra: revisões são de 2027, não do 4T26.",
-       "fonte": "InfoMoney (18/12)"
-      }
-     ]
-    },
-    "F": {
-     "nome": "Eventos",
-     "peso": 0.2,
-     "media": 0.0,
-     "itens": [
-      {
-       "sinal": "✔",
-       "fato": "CSLL maior reavalia para cima os créditos fiscais diferidos (57,6% do capital regulatório); JPMorgan vê CET1 +1,6 a 2,1 p.p. A lei foi sancionada em 16/12, dentro do 4T26.",
-       "fonte": "Genial, JPMorgan via Banco de dados"
-      },
-      {
-       "sinal": "•",
-       "fato": "JCP complementar de R$ 3,9 bi (R$ 0,366 por PN; data-com 28/12). Já anunciado antes do balanço: tende a estar no preço.",
-       "fonte": "InfoMoney (16/12)"
-      },
-      {
-       "sinal": "✘",
-       "fato": "O próprio banco avisou que 2027 terá vento contrário: risco no guidance que sai com o balanço. A sucessão de Trabuco no conselho já foi definida em 18/12 (Alexandre Glüher na presidência).",
-       "fonte": "InfoMoney, TradeMap (18/12); Banco de dados 4T26 v14.3 (21/12)"
-      }
-     ]
-    }
-   },
-   "conferido_em": "28/12/2026",
-   "motivo": "Barato, perto da mínima e com efeito contábil provável da CSLL nos créditos fiscais, mas a inadimplência recorde do sistema em novembro e o aviso de 2027 difícil anulam o lado bom.",
-   "operacao": {
-    "horario_divulgacao": "a empresa ainda não informou o horário",
-    "adr": "BBD (NYSE)",
-    "gaps_historicos": {
-     "n": 2,
-     "altas": 0,
-     "baixas": 2,
-     "media_abs": 1.5,
-     "trimestres": [
-      {
-       "tri": "3T26",
-       "divulgacao": "22/10/2026 depois do fechamento",
-       "fech_vespera": 20.22,
-       "abertura": 19.99,
-       "gap_pct": -1.14,
-       "fonte": "Preços: SpaceMoney, histórico de BBDC4 sem ajuste (https://www.spacemoney.com.br/cotacoes/bbdc4/); conferido com o InfoMoney ao vivo de 23/10/2026 (primeira cotação às 10h06: −1,88% a R$ 19,84; https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23102026); horário: Investidor10"
-      },
-      {
-       "tri": "2T26",
-       "divulgacao": "05/08/2026 depois do fechamento",
-       "fech_vespera": 18.05,
-       "abertura": 17.72,
-       "gap_pct": -1.83,
-       "fonte": "Preços: SpaceMoney, histórico de BBDC4 sem ajuste (https://www.spacemoney.com.br/cotacoes/bbdc4/); horário: InfoMoney ao vivo de 05/08/2026 (https://www.infomoney.com.br/?p=3438743)"
-      }
-     ]
-    },
-    "variacao_5_pregoes_antes": null,
-    "movimento_esperado_opcoes": null
-   }
-  },
-  {
    "ticker": "LREN3",
    "empresa": "Lojas Renner",
    "setor": "Varejo de moda",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ fev–mar/2027 (a confirmar)",
-   "preco_referencia": 8.62,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 8.58,
+   "preco_data": "29/12 (fech.)",
    "nota": 0.6,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2072,8 +1991,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "≈−14% em dezembro (até 23/12) descontado o JCP de R$ 0,25 que saiu em 23/12 (−16% sem ajuste), a 2% da mínima de 52 semanas: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12); cálculo próprio do ajuste"
+       "fato": "≈−14% em dezembro (até 29/12) descontado o JCP de R$ 0,25 que saiu em 23/12 (−16,5% sem ajuste), a 1,5% da mínima de 52 semanas (R$ 8,45): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -2090,12 +2009,35 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Natal é o trimestre mais importante, mas vendas em mesmas lojas negativas e sem guidance; preço já na mínima.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
-    "gaps_historicos": null,
+    "gaps_historicos": {
+     "n": 2,
+     "altas": 0,
+     "baixas": 2,
+     "media_abs": 6.9,
+     "trimestres": [
+      {
+       "tri": "3T26",
+       "divulgacao": "05/11/2026 depois do fechamento (protocolo na CVM às 18h22, segundo a Visno)",
+       "fech_vespera": 9.53,
+       "abertura": 8.98,
+       "gap_pct": -5.77,
+       "fonte": "SpaceMoney, histórico de LREN3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/lren3/; data: https://visnoinvest.com.br/news/16270/lucro-de-r-2464-mi-lojas-renner-lren3-divulga-resultado-do-3t26"
+      },
+      {
+       "tri": "2T26",
+       "divulgacao": "06/08/2026 depois do fechamento (pela hora das notícias; horário do RI não confirmado)",
+       "fech_vespera": 13.48,
+       "abertura": 12.4,
+       "gap_pct": -8.01,
+       "fonte": "SpaceMoney, histórico de LREN3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/lren3/; data: Money Times (calendário do 2T26)"
+      }
+     ]
+    },
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
    }
@@ -2106,8 +2048,8 @@
    "setor": "Alimentos",
    "grupo_pesos": "Consumo e alimentos: resultado 35%, expectativa 20%, eventos 20%, custos 15%",
    "data_balanco_4t26": "≈ fim de fev/2027 (a confirmar)",
-   "preco_referencia": 15.37,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 15.26,
+   "preco_data": "29/12 (fech.)",
    "nota": 0.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2184,8 +2126,8 @@
       },
       {
        "sinal": "✔",
-       "fato": "−33% em 12 meses: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "−35% em 12 meses e a ≈3% da mínima de 52 semanas (R$ 14,86): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -2202,12 +2144,35 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Trigo mais barato ajuda, mas com defasagem; preço médio em queda e rebaixamento recente pesam.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
-    "gaps_historicos": null,
+    "gaps_historicos": {
+     "n": 2,
+     "altas": 1,
+     "baixas": 1,
+     "media_abs": 3.6,
+     "trimestres": [
+      {
+       "tri": "3T26",
+       "divulgacao": "12/11/2026 depois do fechamento (protocolo na CVM às 18h45, segundo a Visno)",
+       "fech_vespera": 17.36,
+       "abertura": 16.48,
+       "gap_pct": -5.07,
+       "fonte": "SpaceMoney, histórico de MDIA3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/mdia3/; data: https://visnoinvest.com.br/news/16499/m-dias-branco-mdia3-registra-lucro-de-r-158-mi-no-3t26"
+      },
+      {
+       "tri": "2T26",
+       "divulgacao": "13/08/2026 depois do fechamento (pela hora das notícias de 14/08; horário do RI não confirmado)",
+       "fech_vespera": 16.85,
+       "abertura": 17.2,
+       "gap_pct": 2.08,
+       "fonte": "SpaceMoney, histórico de MDIA3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/mdia3/; data: Seu Dinheiro (calendário do 2T26)"
+      }
+     ]
+    },
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
    }
@@ -2218,8 +2183,8 @@
    "setor": "Transmissão de energia",
    "grupo_pesos": "Utilidades: resultado 35%, eventos regulatórios 25%, expectativa 20%",
    "data_balanco_4t26": "≈ mar/2027 (a confirmar)",
-   "preco_referencia": 38.96,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 39.0,
+   "preco_data": "29/12 (fech.)",
    "nota": 0.4,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2286,8 +2251,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−6,2% em dezembro (até 23/12).",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−6,1% em dezembro (até 29/12).",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -2304,7 +2269,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Receita regulada e previsível; alavancagem em alta e juros altos. Pouco espaço para surpresa.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2315,13 +2280,168 @@
    }
   },
   {
+   "ticker": "BBDC4",
+   "empresa": "Bradesco",
+   "setor": "Banco",
+   "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
+   "data_balanco_4t26": "≈ início de fev/2027 (a confirmar)",
+   "preco_referencia": 14.02,
+   "preco_data": "29/12 (fech.)",
+   "nota": 0.1,
+   "direcao": "neutro",
+   "conviccao": "—",
+   "cobertura": "boa",
+   "resumo": "Barato, perto da mínima e com efeito contábil provável da CSLL nos créditos fiscais, mas a inadimplência recorde do sistema em novembro e o aviso de 2027 difícil anulam o lado bom.",
+   "blocos": {
+    "A": {
+     "nome": "Resultado esperado (vs 3T26 e 4T25)",
+     "peso": 0.35,
+     "media": -0.3333,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Lucro recorrente do 3T26 de R$ 7,1 bi (+14,6%), 11º trimestre seguido de alta.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "Inadimplência 90d de 4,6% e PDD de R$ 10,6 bi (+24,3%): custo do crédito subindo.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "BC (28/12): inadimplência total do sistema em recorde de 5,2% em novembro (pessoa física 6,3%; crédito livre para pessoa física 8,4%), dentro do 4T26. O spread de 36,4 p.p. (maior desde ago/2017) ajuda a margem, mas a piora do crédito pressiona as provisões de quem tem carteira mais exposta. O Bradesco já vinha com PDD em alta (+24,3% no 3T26).",
+       "fonte": "Times Brasil, NN1 via Banco de dados 4T26 v14.6 (28/12)"
+      }
+     ]
+    },
+    "B": {
+     "nome": "Preços, câmbio e custos",
+     "peso": 0.05,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "•",
+       "fato": "Não depende de commodities.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "C": {
+     "nome": "Saúde financeira e juros",
+     "peso": 0.1,
+     "media": -1.0,
+     "itens": [
+      {
+       "sinal": "✘",
+       "fato": "Crédito mais frágil que o do Itaú: sofre mais com juros altos e PIB de 2027 de 0,7%.",
+       "fonte": "RPM 17/12; Banco de dados"
+      }
+     ]
+    },
+    "D": {
+     "nome": "Valuation",
+     "peso": 0.05,
+     "media": 1.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "P/VP ≈0,8 e P/L ≈5,9: dos mais baratos do setor.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+      }
+     ]
+    },
+    "E": {
+     "nome": "Expectativa e sentimento",
+     "peso": 0.25,
+     "media": 0.75,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "Mínima de 52 semanas em 15/12 (R$ 13,49) e −12,7% em dezembro (até 29/12, sem ajuste do JCP complementar de R$ 0,366 que saiu em 29/12): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus e Suno, fech. 29/12)"
+      },
+      {
+       "sinal": "✔",
+       "fato": "Única alta forte entre os grandes bancos em 17/12 (+2,1%), após o JCP.",
+       "fonte": "InfoMoney via Banco de dados"
+      },
+      {
+       "sinal": "✔",
+       "fato": "HSBC elevou a recomendação de manter para compra em 18/12 (fato de fluxo).",
+       "fonte": "MarketBeat via Banco de dados 4T26 v14.3 (21/12)"
+      },
+      {
+       "sinal": "•",
+       "fato": "Itaú BBA rebaixou para neutro (lucro de 2027 de R$ 28,5 bi, +1%) e o BofA cortou estimativas em ≈6%, mas mantém compra: revisões são de 2027, não do 4T26.",
+       "fonte": "InfoMoney (18/12)"
+      }
+     ]
+    },
+    "F": {
+     "nome": "Eventos",
+     "peso": 0.2,
+     "media": 0.0,
+     "itens": [
+      {
+       "sinal": "✔",
+       "fato": "CSLL maior reavalia para cima os créditos fiscais diferidos (57,6% do capital regulatório); JPMorgan vê CET1 +1,6 a 2,1 p.p. A lei foi sancionada em 16/12, dentro do 4T26.",
+       "fonte": "Genial, JPMorgan via Banco de dados"
+      },
+      {
+       "sinal": "•",
+       "fato": "JCP complementar de R$ 3,9 bi (R$ 0,366 por PN; data-com 28/12). Já anunciado antes do balanço: tende a estar no preço.",
+       "fonte": "InfoMoney (16/12)"
+      },
+      {
+       "sinal": "✘",
+       "fato": "O próprio banco avisou que 2027 terá vento contrário: risco no guidance que sai com o balanço. A sucessão de Trabuco no conselho já foi definida em 18/12 (Alexandre Glüher na presidência).",
+       "fonte": "InfoMoney, TradeMap (18/12); Banco de dados 4T26 v14.3 (21/12)"
+      }
+     ]
+    }
+   },
+   "conferido_em": "30/12/2026",
+   "motivo": "Barato, perto da mínima e com efeito contábil provável da CSLL nos créditos fiscais, mas a inadimplência recorde do sistema em novembro e o aviso de 2027 difícil anulam o lado bom.",
+   "operacao": {
+    "horario_divulgacao": "a empresa ainda não informou o horário",
+    "adr": "BBD (NYSE)",
+    "gaps_historicos": {
+     "n": 2,
+     "altas": 0,
+     "baixas": 2,
+     "media_abs": 1.5,
+     "trimestres": [
+      {
+       "tri": "3T26",
+       "divulgacao": "22/10/2026 depois do fechamento",
+       "fech_vespera": 20.22,
+       "abertura": 19.99,
+       "gap_pct": -1.14,
+       "fonte": "Preços: SpaceMoney, histórico de BBDC4 sem ajuste (https://www.spacemoney.com.br/cotacoes/bbdc4/); conferido com o InfoMoney ao vivo de 23/10/2026 (primeira cotação às 10h06: −1,88% a R$ 19,84; https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23102026); horário: Investidor10"
+      },
+      {
+       "tri": "2T26",
+       "divulgacao": "05/08/2026 depois do fechamento",
+       "fech_vespera": 18.05,
+       "abertura": 17.72,
+       "gap_pct": -1.83,
+       "fonte": "Preços: SpaceMoney, histórico de BBDC4 sem ajuste (https://www.spacemoney.com.br/cotacoes/bbdc4/); horário: InfoMoney ao vivo de 05/08/2026 (https://www.infomoney.com.br/?p=3438743)"
+      }
+     ]
+    },
+    "variacao_5_pregoes_antes": null,
+    "movimento_esperado_opcoes": null
+   }
+  },
+  {
    "ticker": "USIM5",
    "empresa": "Usiminas",
    "setor": "Siderurgia e mineração",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ meados de fev/2027 (a confirmar)",
-   "preco_referencia": 4.57,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 4.62,
+   "preco_data": "29/12 (fech.)",
    "nota": 0.0,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2393,8 +2513,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "A 4% da mínima de 52 semanas (R$ 4,40), −12,3% em dezembro (até 23/12); Kopernik chegou a 5,12% das PN.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12); v14.2 (18/12)"
+       "fato": "A 5% da mínima de 52 semanas (R$ 4,40), −11,3% em dezembro (até 29/12); Kopernik chegou a 5,12% das PN.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -2411,7 +2531,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "A própria empresa avisou redução moderada no 4T26; preço muito descontado e antidumping seguram o pior.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2450,8 +2570,8 @@
    "setor": "Bens de capital (exportadora)",
    "grupo_pesos": "Exportadoras industriais: resultado 35%, expectativa 20%, eventos 20%, câmbio 15%",
    "data_balanco_4t26": "≈ fev–mar/2027 (a confirmar)",
-   "preco_referencia": 47.09,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 47.29,
+   "preco_data": "29/12 (fech.)",
    "nota": -0.1,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2518,8 +2638,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−6,6% em dezembro (até 23/12).",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−6,2% em dezembro (até 29/12).",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -2536,7 +2656,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Dólar ajuda a receita externa (62,5%), mas o 3T26 já veio abaixo do consenso e o múltiplo é alto.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2575,8 +2695,8 @@
    "setor": "Construção (Nordeste)",
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ meados de mar/2027 (a confirmar)",
-   "preco_referencia": 16.19,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 16.06,
+   "preco_data": "29/12 (fech.)",
    "nota": -0.3,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2643,8 +2763,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−20,4% em dezembro (até 23/12), a 4% da mínima de 52 semanas: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−21,0% em dezembro (até 29/12), a ≈3% da mínima de 52 semanas (R$ 15,53): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       },
       {
        "sinal": "✘",
@@ -2666,7 +2786,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Barata, mas com vendas perdendo ritmo e alavancagem subindo; liquidez baixa reduz a confiança.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2682,8 +2802,8 @@
    "setor": "Aeronaves (exportadora)",
    "grupo_pesos": "Exportadoras industriais: resultado 35%, expectativa 20%, eventos 20%, câmbio 15%",
    "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 115.47,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 114.51,
+   "preco_data": "29/12 (fech.)",
    "nota": -0.3,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2750,8 +2870,8 @@
      "itens": [
       {
        "sinal": "✘",
-       "fato": "+7,9% em dezembro e +3,4% só em 23/12, fechando a 0,6% da máxima de 52 semanas (R$ 116,16): expectativa alta.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "+7,0% em dezembro e +11,9% em 30 dias (até 29/12), a 1,4% da máxima de 52 semanas (R$ 116,16): expectativa alta.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Dados de Mercado, fech. 29/12)"
       }
      ]
     },
@@ -2762,8 +2882,8 @@
      "itens": [
       {
        "sinal": "✘",
-       "fato": "Tarifa extra de 10% dos EUA em consulta até 30/12 (audiência em 14/01): pode entrar no guidance de 2027.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12)"
+       "fato": "Consulta pública do USTR sobre tarifa extra de 10% em aeronaves (fim da isenção da Embraer) terminou em 30/12; audiência em 14/01/2027 e decisão depois; o governo prepara contramedidas pela Lei de Reciprocidade. Pode entrar no guidance de 2027.",
+       "fonte": "TV Sim Brasil via Banco de dados 4T26 v14.7 (30/12)"
       },
       {
        "sinal": "✔",
@@ -2773,7 +2893,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Trimestre forte de entregas e dólar a favor, mas a ação está perto da máxima e cara; a tarifa dos EUA pesa no guidance.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2789,8 +2909,8 @@
    "setor": "Distribuição de combustíveis",
    "grupo_pesos": "Distribuição de combustíveis: resultado 35%, expectativa 20%, eventos 20%, petróleo 15%",
    "data_balanco_4t26": "≈ meados de mar/2027 (a confirmar)",
-   "preco_referencia": 32.1,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 33.68,
+   "preco_data": "29/12 (fech.)",
    "nota": -0.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -2821,8 +2941,8 @@
      "itens": [
       {
        "sinal": "✘",
-       "fato": "Brent caiu de ≈US$ 107 (out) para US$ 83–94 em dezembro (93,90 em 22/12): perda de estoque típica de petróleo em queda no trimestre.",
-       "fonte": "Banco de dados 4T26 v14.4 (23/12); XP sobre o 4T25"
+       "fato": "Brent caiu de ≈US$ 107 (out) para US$ 83–94 em dezembro, ≈US$ 86–87 em 29 e 30/12 (93,90 em 22/12): perda de estoque típica de petróleo em queda no trimestre.",
+       "fonte": "Banco de dados 4T26 v14.4 (23/12); XP sobre o 4T25; Banco de dados 4T26 v14.7 (30/12)"
       },
       {
        "sinal": "✔",
@@ -2880,7 +3000,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "O 3T26 foi excepcional; a queda do petróleo de outubro a dezembro tende a gerar perda de estoque e margem menor no trimestre.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -2896,13 +3016,13 @@
    "setor": "Siderurgia e mineração",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ meados de mar/2027 (a confirmar)",
-   "preco_referencia": 2.97,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 3.2,
+   "preco_data": "29/12 (fech.)",
    "nota": -0.5,
    "direcao": "neutro",
    "conviccao": "—",
    "cobertura": "boa",
-   "resumo": "Alavancagem de 4,2x, minério fraco, prejuízo recorrente e notas rebaixadas por S&P e Fitch em 23/12; a queda de 26% em dezembro já embute muito, mas não há resultado para virar o jogo.",
+   "resumo": "Alavancagem de 4,2x, minério fraco, prejuízo recorrente e notas rebaixadas por S&P e Fitch; as vendas da SWT e de ações da CSN Cimentos trazem caixa, mas já estão no preço, e a queda de 20% em dezembro não basta para virar o jogo.",
    "blocos": {
     "A": {
      "nome": "Resultado esperado (vs 3T26 e 4T25)",
@@ -2974,8 +3094,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−25,9% em dezembro (até 23/12), de volta a níveis de 2016: barra muito baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−20,2% em dezembro (até 29/12), mesmo com alta de ≈8% desde 23/12 (vendas da SWT e de ações da CSN Cimentos), em níveis de 2016: barra muito baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -2986,14 +3106,14 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "Venda da CSN Cimentos (R$ 12,7 bi) ainda sem caixa; empresa negou renegociar dívidas (10/12). Fato relevante de 23/12: venda de 100% da SWT (Alemanha) por valor da firma de € 550 mi (≈R$ 3,3 bi), sujeita a ajustes e aprovações. Já anunciado antes do balanço: tende a estar no preço.",
-       "fonte": "Banco de dados 4T26 v14.2 (18/12); fato relevante de 23/12 (InfoMoney/Broadcast) via Banco de dados 4T26 v14.6 (28/12)"
+       "fato": "Venda da CSN Cimentos (R$ 12,7 bi) em andamento; empresa negou renegociar dívidas (10/12). Fato relevante de 23/12: venda de 100% da SWT (Alemanha) por valor da firma de € 550 mi (≈R$ 3,3 bi), sujeita a ajustes e aprovações. Fato relevante de 30/12: venda de ações da CSN Cimentos ao Merry FIP, com anuência da Huaxin: R$ 5,53 bi à vista, mais até R$ 200 mi em janeiro, para quitar 80% do empréstimo-ponte de US$ 960 mi; a CSN mantém o controle até o fechamento com a Huaxin. Já anunciado antes do balanço: tende a estar no preço.",
+       "fonte": "Banco de dados 4T26 v14.2 (18/12); fato relevante de 23/12 (InfoMoney/Broadcast); fato relevante de 30/12 (Ativo Virtual/CVM) via Banco de dados 4T26 v14.7 (30/12)"
       }
      ]
     }
    },
-   "conferido_em": "28/12/2026",
-   "motivo": "Alavancagem de 4,2x, minério fraco, prejuízo recorrente e notas rebaixadas por S&P e Fitch em 23/12; a queda de 26% em dezembro já embute muito, mas não há resultado para virar o jogo.",
+   "conferido_em": "30/12/2026",
+   "motivo": "Alavancagem de 4,2x, minério fraco, prejuízo recorrente e notas rebaixadas por S&P e Fitch; as vendas da SWT e de ações da CSN Cimentos trazem caixa, mas já estão no preço, e a queda de 20% em dezembro não basta para virar o jogo.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": "SID (NYSE)",
@@ -3008,8 +3128,8 @@
    "setor": "Saneamento",
    "grupo_pesos": "Utilidades: resultado 35%, eventos regulatórios 25%, expectativa 20%",
    "data_balanco_4t26": "≈ fev–mar/2027 (a confirmar)",
-   "preco_referencia": 27.57,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 27.51,
+   "preco_data": "29/12 (fech.)",
    "nota": -0.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3076,8 +3196,13 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−8,7% em dezembro (até 23/12), queda em linha com o mercado; +0,8% em 30 dias.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−8,9% em dezembro (até 29/12), queda em linha com o mercado.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
+      },
+      {
+       "sinal": "•",
+       "fato": "Liminar de 29/12 obriga a Sabesp a normalizar a água em Taubaté em 24h (há liminares parecidas em Santos, Itapeva e São José dos Campos). A Sabesp diz que não foi notificada e que o abastecimento já estava normal: risco de imagem, sem efeito claro no número do trimestre.",
+       "fonte": "Agência Brasil via Banco de dados 4T26 v14.7 (30/12)"
       }
      ]
     },
@@ -3104,12 +3229,35 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "EBITDA crescendo e reajuste de 2027 aprovado; o lucro segue pressionado pelo resultado financeiro.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": "SBS (NYSE)",
-    "gaps_historicos": null,
+    "gaps_historicos": {
+     "n": 2,
+     "altas": 1,
+     "baixas": 1,
+     "media_abs": 3.0,
+     "trimestres": [
+      {
+       "tri": "3T26",
+       "divulgacao": "05/11/2026 depois do fechamento (pela hora das notícias; horário do RI não confirmado)",
+       "fech_vespera": 25.03,
+       "abertura": 26.0,
+       "gap_pct": 3.88,
+       "fonte": "SpaceMoney, histórico de SBSP3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/sbsp3/; data: https://investidor10.com.br/noticias/sabesp-sbsp3-lucra-r-1-4-bilhao-no-3t26-e-paga-jcp-de-r-0-75-por-acao-123722/"
+      },
+      {
+       "tri": "2T26",
+       "divulgacao": "12/08/2026 depois do fechamento (pela hora das notícias; horário do RI não confirmado)",
+       "fech_vespera": 26.12,
+       "abertura": 25.55,
+       "gap_pct": -2.18,
+       "fonte": "SpaceMoney, histórico de SBSP3 (valores não ajustados): https://www.spacemoney.com.br/cotacoes/sbsp3/; data: Seu Dinheiro (calendário do 2T26) e Tribuna do Sertão (12/08)"
+      }
+     ]
+    },
     "variacao_5_pregoes_antes": null,
     "movimento_esperado_opcoes": null
    }
@@ -3120,8 +3268,8 @@
    "setor": "Bebidas",
    "grupo_pesos": "Consumo e alimentos: resultado 35%, expectativa 20%, eventos 20%, custos 15%",
    "data_balanco_4t26": "≈ meados de fev/2027 (a confirmar)",
-   "preco_referencia": 14.99,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 15.03,
+   "preco_data": "29/12 (fech.)",
    "nota": -0.8,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3206,7 +3354,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Defensiva e com caixa, mas o volume de cerveja no Brasil anda de lado; proventos abaixo do esperado esfriaram o papel.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3238,7 +3386,7 @@
    "grupo_pesos": "Cíclicas domésticas: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "25/02/2027 (CONFIRMADA; videoconferência 26/02)",
    "preco_referencia": 3.72,
-   "preco_data": "23/12 (fech.)",
+   "preco_data": "29/12 (fech.)",
    "nota": -0.9,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3305,8 +3453,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−18,1% em dezembro (até 23/12), a 9% da mínima de 52 semanas: barra baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−18,1% em dezembro (até 29/12), a 9% da mínima de 52 semanas (R$ 3,41): barra baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -3323,7 +3471,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Receita de novembro subiu 4,1% e deixou o trimestre estável até aqui, mas o setor de implementos segue fraco e a dívida pesa com Selic de 13,75%; preço muito descontado.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3362,13 +3510,13 @@
    "setor": "Banco (estatal)",
    "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "≈ meados de fev/2027 (a confirmar)",
-   "preco_referencia": 14.44,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 14.92,
+   "preco_data": "29/12 (fech.)",
    "nota": -1.1,
    "direcao": "neutro",
    "conviccao": "—",
    "cobertura": "boa",
-   "resumo": "Lucro do 4T26 bem abaixo do 4T25, agro e inadimplência recorde do sistema em novembro pressionando e onda de cortes de estimativa; a queda de 13% em dezembro baixa a barra, mas falta gatilho.",
+   "resumo": "Lucro do 4T26 bem abaixo do 4T25, agro e inadimplência recorde pressionando e onda de cortes de estimativa; a queda de 11% em dezembro e a troca de comando (Rossano Maranhão) ajudam o humor, mas falta gatilho no número.",
    "blocos": {
     "A": {
      "nome": "Resultado esperado (vs 3T26 e 4T25)",
@@ -3440,13 +3588,13 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "−13,4% em dezembro (até 23/12) e −0,4% em 23/12, na contramão de Itaú e Bradesco, fechando a 2% da mínima de 52 semanas (R$ 14,12): a barra para o balanço ficou baixa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12); Exame (23/12)"
+       "fato": "−10,6% em dezembro (até 29/12), a ≈6% da mínima de 52 semanas (R$ 14,12), mesmo com a alta de 2,5% em 29/12: a barra para o balanço segue baixa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       },
       {
        "sinal": "✔",
-       "fato": "Rumor de troca no comando (Rossano Maranhão) animou o papel em 08/12; sem confirmação oficial.",
-       "fonte": "Lauro Jardim via Banco de dados"
+       "fato": "Troca no comando confirmada: o BB recebeu em 29/12 ofício da Fazenda indicando Rossano Maranhão (ex-presidente do BB e do Safra) para o lugar de Tarciana Medeiros; o nome ainda passa pela governança, sem data de posse. A ação subiu 2,5% no dia (e 7,5% no rumor de 08/12). Fato de sentimento e fluxo; se ele assumir antes do balanço, cresce o risco de um 4T26 com mais provisões.",
+       "fonte": "Fato relevante e CNN Brasil (29/12) via Banco de dados 4T26 v14.7 (30/12); Investidor10 (08/12)"
       },
       {
        "sinal": "✘",
@@ -3473,8 +3621,8 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
-   "motivo": "Lucro do 4T26 bem abaixo do 4T25, agro e inadimplência recorde do sistema em novembro pressionando e onda de cortes de estimativa; a queda de 13% em dezembro baixa a barra, mas falta gatilho.",
+   "conferido_em": "30/12/2026",
+   "motivo": "Lucro do 4T26 bem abaixo do 4T25, agro e inadimplência recorde pressionando e onda de cortes de estimativa; a queda de 11% em dezembro e a troca de comando (Rossano Maranhão) ajudam o humor, mas falta gatilho no número.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
     "adr": null,
@@ -3544,8 +3692,8 @@
    "setor": "Seguros",
    "grupo_pesos": "Bancos, seguros e bolsa: resultado 35%, expectativa 25%, eventos 20%",
    "data_balanco_4t26": "15/02/2027 (CONFIRMADA no fato relevante de 18/12, que usa \"prevista\"; horário não informado)",
-   "preco_referencia": 36.26,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 37.52,
+   "preco_data": "29/12 (fech.)",
    "nota": -1.5,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3627,8 +3775,8 @@
       },
       {
        "sinal": "•",
-       "fato": "−5,0% em dezembro (até 23/12), sem fato da empresa.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−1,7% em dezembro (até 29/12), com alta de ≈3,5% em 28 e 29/12 junto com o BB, sem fato da empresa.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Dados de Mercado, fech. 29/12)"
       }
      ]
     },
@@ -3645,7 +3793,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Guidance de prêmios cortado e juros menores que um ano atrás: o 4T26 tende a vir fraco contra o 4T25.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3684,8 +3832,8 @@
    "setor": "Combustíveis, gás e logística",
    "grupo_pesos": "Distribuição de combustíveis: resultado 35%, expectativa 20%, eventos 20%, petróleo 15%",
    "data_balanco_4t26": "≈ início de mar/2027 (a confirmar)",
-   "preco_referencia": 31.72,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 33.17,
+   "preco_data": "29/12 (fech.)",
    "nota": -1.8,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3716,8 +3864,8 @@
      "itens": [
       {
        "sinal": "✘",
-       "fato": "Queda do Brent no trimestre (≈US$ 107 em outubro; US$ 83–94 em dezembro) tende a gerar perda de estoque.",
-       "fonte": "Banco de dados 4T26 v14.4 (23/12)"
+       "fato": "Queda do Brent no trimestre (≈US$ 107 em outubro; US$ 83–94 em dezembro, ≈US$ 86–87 em 29 e 30/12) tende a gerar perda de estoque.",
+       "fonte": "Banco de dados 4T26 v14.4 (23/12); Banco de dados 4T26 v14.7 (30/12)"
       },
       {
        "sinal": "✔",
@@ -3757,8 +3905,8 @@
      "itens": [
       {
        "sinal": "✘",
-       "fato": "+63% em 2026, a maior alta do índice: muita coisa no preço.",
-       "fonte": "Exame/InfoMoney via Banco de dados"
+       "fato": "+69% em 12 meses (até 29/12), a maior alta do índice em 2026, e +3,85% em 29/12 com a queda do Brent: muita coisa no preço.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12; Suno/The Rio Times)"
       },
       {
        "sinal": "✘",
@@ -3780,7 +3928,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Maior alta do Ibovespa em 2026: expectativa alta, petróleo em queda e venda da Ipiranga esfriada.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3796,8 +3944,8 @@
    "setor": "Mineração",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "18/02/2027 (CONFIRMADA; webcast 19/02)",
-   "preco_referencia": 55.1,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 54.84,
+   "preco_data": "29/12 (fech.)",
    "nota": -1.8,
    "direcao": "neutro",
    "conviccao": "—",
@@ -3833,8 +3981,8 @@
      "itens": [
       {
        "sinal": "✘",
-       "fato": "Minério em Dalian tocou 612 iuanes em 24/12, menor nível desde 01/11/2022; fechou a 625,5 em 25/12 (primeira alta semanal em três semanas, só +0,2%, com cobertura de vendidos) e estava a 622 em 28/12. SGX com mínima de US$ 84,1, a menor desde 07/11/2022. Estoques nos portos chineses altos e ferro-gusa na mínima em nove meses.",
-       "fonte": "Business Recorder/Reuters; SMM via Banco de dados 4T26 v14.6 (28/12)"
+       "fato": "Minério em Dalian tocou 612 iuanes em 24/12, menor nível desde 01/11/2022; fechou a 625,5 em 25/12 (primeira alta semanal em três semanas, só +0,2%, com cobertura de vendidos) estava a 622 em 28/12 e caiu mais 1,54% em Dalian em 30/12 (nível não conferido). SGX com mínima de US$ 84,1, a menor desde 07/11/2022. Estoques nos portos chineses altos e ferro-gusa na mínima em nove meses.",
+       "fonte": "Business Recorder/Reuters; SMM via Banco de dados 4T26 v14.6 (28/12); Portal Canaã via Banco de dados 4T26 v14.7 (30/12)"
       },
       {
        "sinal": "•",
@@ -3874,8 +4022,8 @@
      "itens": [
       {
        "sinal": "✔",
-       "fato": "A 1% da mínima de 52 semanas (R$ 54,59) e −23% em 12 meses (−4,4% em dezembro): parte da notícia ruim já está no preço.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "A 0,5% da mínima de 52 semanas (R$ 54,59) e −23% em 12 meses (−4,8% em dezembro, até 29/12): parte da notícia ruim já está no preço.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       },
       {
        "sinal": "✘",
@@ -3897,7 +4045,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Minério na mínima de 4–5 anos derruba o preço realizado contra o 3T26 e o 4T25; dólar e sazonalidade de volume não compensam.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -3936,8 +4084,8 @@
    "setor": "Proteínas",
    "grupo_pesos": "Consumo e alimentos: resultado 35%, expectativa 20%, eventos 20%, custos 15%",
    "data_balanco_4t26": "≈ mar/2027 (a confirmar)",
-   "preco_referencia": 18.49,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 18.54,
+   "preco_data": "29/12 (fech.)",
    "nota": -1.8,
    "direcao": "neutro",
    "conviccao": "—",
@@ -4004,8 +4152,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−2,9% em dezembro (até 23/12); devolveu parte da queda de 22/12 (+1,9% em 23/12).",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−2,7% em dezembro (até 29/12), com −2,0% em 28/12 e +2,3% em 29/12.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; DGABC, fech. 29/12)"
       }
      ]
     },
@@ -4027,7 +4175,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Alavancagem alta, lucro do 3T26 sustentado por benefício fiscal e revisão antitruste nos EUA.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -4043,8 +4191,8 @@
    "setor": "Minério de ferro",
    "grupo_pesos": "Commodities: resultado 30%, preço e câmbio 20%, expectativa 20%, eventos 20%",
    "data_balanco_4t26": "≈ meados de mar/2027 (a confirmar)",
-   "preco_referencia": 4.84,
-   "preco_data": "23/12 (fech.)",
+   "preco_referencia": 4.91,
+   "preco_data": "29/12 (fech.)",
    "nota": -2.5,
    "direcao": "baixa",
    "conviccao": "baixa",
@@ -4070,8 +4218,8 @@
      "itens": [
       {
        "sinal": "✘",
-       "fato": "Minério ≈8% a 10% abaixo do 3T26 (Dalian tocou 612 iuanes em 24/12, menor desde novembro de 2022; 622 em 28/12, sem recuperação de fato).",
-       "fonte": "Business Recorder/Reuters; SMM via Banco de dados 4T26 v14.6 (28/12)"
+       "fato": "Minério ≈8% a 10% abaixo do 3T26 (Dalian tocou 612 iuanes em 24/12, menor desde novembro de 2022; 622 em 28/12 e nova queda de 1,54% em 30/12, sem recuperação de fato).",
+       "fonte": "Business Recorder/Reuters; SMM via Banco de dados 4T26 v14.6 (28/12); Portal Canaã via Banco de dados 4T26 v14.7 (30/12)"
       },
       {
        "sinal": "✔",
@@ -4111,8 +4259,8 @@
      "itens": [
       {
        "sinal": "•",
-       "fato": "−8,5% em dezembro (até 23/12), acompanhando o minério na mínima em 4 anos: queda que segue a piora do preço e não abre folga para o balanço.",
-       "fonte": "Banco de dados 4T26 v14.5 (25/12; Fundamentus, fech. 23/12)"
+       "fato": "−7,2% em dezembro (até 29/12), acompanhando o minério na mínima em 4 anos; +2,7% em 29/12 sem fato próprio: queda que segue a piora do preço e não abre folga para o balanço.",
+       "fonte": "Banco de dados 4T26 v14.7 (30/12; Fundamentus, fech. 29/12)"
       }
      ]
     },
@@ -4129,7 +4277,7 @@
      ]
     }
    },
-   "conferido_em": "28/12/2026",
+   "conferido_em": "30/12/2026",
    "motivo": "Pura exposição ao minério na mínima e meta de produção cortada.",
    "operacao": {
     "horario_divulgacao": "a empresa ainda não informou o horário",
@@ -4140,14 +4288,15 @@
    }
   }
  ],
- "nota_rodada": "Rodada de 28/12/2026, primeiro pregão depois do Natal, com o mercado aberto e sem fechamento novo: preços seguem no fechamento de 23/12. Entraram a inadimplência recorde do sistema em novembro (BC) nos bancos, a venda da SWT pela CSN, os dividendos da Cury e a eólica da Petrobras com a EDF (os três já anunciados, •), e o histórico de gaps ganhou SUZB3, WEGE3, B3SA3, RENT3, GGBR4 e CEAB3. Nenhum balanço confirmado nos próximos dias: sem revisão de véspera nem conferência.",
+ "nota_rodada": "Rodada de 30/12/2026, último pregão do ano, com o mercado aberto: preços no fechamento de 29/12. Os itens de movimento de preço foram refeitos com dezembro até 29/12; a PRIO saiu da faixa de alta depois de subir ≈6% antes da data-com do dividendo. Entraram a troca de comando confirmada no BB, a venda de ações da CSN Cimentos (já anunciada, •), o recorde de Mero, o fim da consulta do USTR (Embraer) e o antidumping do fio-máquina (Gerdau). Histórico de gaps ganhou PETR4, PRIO3, CURY3, SBSP3, LREN3 e MDIA3. Nenhum balanço confirmado nos próximos 10 dias: sem revisão de véspera nem conferência.",
  "mudancas": [
-  "BBDC4: +0,7 → +0,1 (segue neutro). Entra no bloco A, como ✘, a inadimplência recorde do sistema em novembro (5,2%, BC, 28/12), que pesa nas provisões de quem já vinha com PDD em alta.",
-  "BBAS3: −1,0 → −1,1 (segue neutro). Mesmo item no bloco A, como ✘, somado à inadimplência do agro.",
-  "ITUB4: nota mantida em +0,9; o item de inadimplência do bloco A (•) passa a citar o recorde do sistema e por que a carteira do Itaú segue menos exposta.",
-  "CSNA3, CURY3 e PETR4: notas mantidas. Entram como • (já anunciados antes do balanço, juntados ao item do mesmo assunto): venda da SWT por € 550 mi (CSN, 23/12), dividendos de R$ 120 mi (Cury, data-com 30/12) e parque eólico de R$ 1,2 bi com a EDF (Petrobras, 23/12).",
-  "VALE3 e CMIN3: notas mantidas; o item de minério passa a citar 625,5 iuanes em 25/12 e 622 em 28/12, sem recuperação de fato depois da mínima desde 2022.",
-  "Histórico de gaps preenchido: SUZB3 (2 balanços, 2 baixas, 1,1%), WEGE3 (2; 1 alta e 1 baixa; 4,0%; a WEG divulga antes da abertura), B3SA3 (7; 6 altas e 1 baixa; 1,2%), RENT3 (2; 2 altas; 0,9%), GGBR4 (3; 1 alta e 2 baixas; 1,1%) e CEAB3 (2; 1 e 1; 0,9%).",
-  "Macro: dólar, Ibovespa, Focus de 28/12, fluxo estrangeiro de dezembro, inadimplência, ataque dos EUA a Cuba, lei de chips e oferta de negociação de Vance ao Irã atualizados até 28/12 (≈10h30)."
+  "PRIO3: +2,8 → +1,8 (alta → neutro). O item de preço do bloco E passa de ✔ para •: a queda em dezembro encolheu de −10,3% para −4,9% (até 29/12), com alta de ≈6% em três pregões antes da data-com do dividendo e o Brent caindo para ≈US$ 87.",
+  "BBAS3: nota mantida em −1,1. O rumor de troca no comando virou indicação oficial de Rossano Maranhão (29/12; +2,5% no dia), segue ✔ no bloco E; motivo reescrito.",
+  "CSNA3: nota mantida em −0,5. A venda de ações da CSN Cimentos ao Merry FIP (R$ 5,53 bi à vista, fato relevante de 30/12) entra como • no bloco F (já anunciada antes do balanço); motivo atualizado (queda de 20% em dezembro).",
+  "GGBR4: nota mantida em +2,6. Entra ✔ no bloco B o antidumping definitivo do fio-máquina (desde 17/12). A ação está a 3,6% da máxima de 52 semanas: se encostar nela, o item de preço vira ✘ e a nota cai para a faixa neutra.",
+  "PETR4, EMBJ3, SBSP3, VALE3, CMIN3, VBBR3 e UGPA3: notas mantidas; itens atualizados (recorde de Mero e P-82; fim da consulta do USTR; liminar de Taubaté como •; minério −1,54% em 30/12; Brent a ≈US$ 87).",
+  "Todas: preço de referência no fechamento de 29/12 e itens de movimento de preço com dezembro até 29/12 (sem mudança de sinal, exceto PRIO3).",
+  "Histórico de gaps preenchido: PETR4 (2 balanços; 1 alta e 1 baixa; 2,0%), PRIO3 (2; 2 altas; 2,3%), CURY3 (2; 1 e 1; 3,2%), SBSP3 (2; 1 e 1; 3,0%), LREN3 (2; 2 baixas; 6,9%) e MDIA3 (2; 1 e 1; 3,6%).",
+  "Macro: dólar, Brent, minério, juros futuros, fiscal de novembro, Ibovespa e fluxo estrangeiro corrigido atualizados até 30/12 (≈11h)."
  ]
 }

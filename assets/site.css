@@ -537,6 +537,13 @@ ul.crit{list-style:none;padding:0}ul.crit li{padding:6px 0;border-bottom:1px sol
 .tbl.rank tr.motivo td{border-top:0;padding-top:0;font-size:14.5px;line-height:1.4;color:var(--ink)}
 .tbl.rank tr:not(.motivo) td{border-bottom:0}
 .box.opv{margin:8px 0 12px}
+.abas{display:flex;gap:0;margin:10px 0 14px;border-bottom:3px solid var(--ink)}
+.abas a{display:flex;flex-direction:column;padding:8px 18px 7px;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-bottom:0;background:var(--paper2);margin-right:6px;min-height:44px;justify-content:center}
+.abas a b{font-family:var(--display);font-weight:400;font-size:19px;letter-spacing:.06em;line-height:1.1}
+.abas a span{font-size:12.5px;color:var(--muted)}
+.abas a:hover{background:var(--card)}
+.abas a[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
+.abas a[aria-current] span{color:#d9cfb8}
 .gapc{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;white-space:nowrap}
 .opgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 18px;margin:6px 0}
 .opgrid div{border-top:1px solid var(--line);padding-top:5px}.opgrid b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}

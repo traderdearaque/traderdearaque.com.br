@@ -885,7 +885,9 @@ def pagina_acao2(t, a, ed, nomes, mencoes, gats, dados):
             corpo += ('<section class="section"><div class="sec-head"><h2>Fatos recentes</h2></div><ul class="mencoes">'
                       + ''.join(f'<li><span class="dateline">{esc(dt_)}</span><br>{esc(tx)}</li>'
                                 for dt_, tx in a['ev'][-8:][::-1]) + '</ul></section>')
-        corpo += (f'<p class="leiamais"><a href="../resultados/{t}.html">Resultado do 4T26: fatos e direção esperada →</a></p>')
+        corpo += (f'<p class="leiamais"><a href="../resultados/{t}.html">Resultado do 4T26: fatos e direção esperada →</a>'
+                  + (f' · <a href="../{tri_acao("1T27", t)}">1T27: fatos do trimestre →</a>'
+                     if EXTRA.get('coleta_1t27') or EXTRA.get('direcao_1t27') else '') + '</p>')
     if mencoes.get(t):
         corpo += ('<section class="section"><div class="sec-head"><h2>No jornal de hoje</h2></div><ul class="mencoes">'
                   + ''.join(f'<li><span class="dateline">{esc(sec)}</span><br>{esc(f)}</li>' for sec, f in mencoes[t])
@@ -1505,6 +1507,10 @@ def indice_busca(eds, mats, dados, direcao):
             mot = a.get('motivo') or a.get('resumo') or ''
             add(f'Resultado 4T26 · {a["ticker"]} · {a.get("empresa", "")}', f'resultados/{a["ticker"]}.html', 'Resultado', '',
                 mot, f'{a["ticker"]} {a.get("empresa", "")}', mot, 0)
+    for a in (EXTRA.get('coleta_1t27') or {}).get('ativos', []):
+        corpo = ' '.join(a['vem'] + a['pos'] + a['neg'] + [x for _, x in a['ev']])
+        add(f'Resultado 1T27 · {a["t"]} · {a["n"]}', tri_acao('1T27', a['t']), 'Resultado', '', corpo[:200],
+            f'{a["t"]} {a["n"]}', corpo, 0)
     return 'window.BUSCA=' + json.dumps(L, ensure_ascii=False, separators=(',', ':')) + ';'
 
 
@@ -1788,6 +1794,47 @@ def pagina_acoes3(ed, dados, nomes, mencoes, direcao):
 
 
 # ---------------------------------------------------------------- Resultados (Análise de resultados 4T26)
+TRIS = ['4T26', '1T27']                    # abas da página Resultados, em ordem
+TRI_VIRA = {'1T27': dt.date(2027, 4, 1)}   # a partir desta data (edição), o trimestre vira o principal em resultados.html
+TRI_INFO = {'4T26': 'O trimestre vai até 31/12/2026, e os balanços saem de fevereiro a março de 2027. Até cada balanço, a leitura '
+                    'ainda muda com prévias, consenso e datas confirmadas.'}
+
+
+def tri_atual(d):
+    atual = TRIS[0]
+    for tr in TRIS:
+        if tr in TRI_VIRA and d >= TRI_VIRA[tr]:
+            atual = tr
+    return atual
+
+
+def tri_pag(tr):
+    return f'resultados-{tr.lower()}.html'
+
+
+def tri_acao(tr, t_):
+    """Página da ação no trimestre. O 4T26 fica no endereço de sempre; os seguintes, numa pasta própria."""
+    return f'resultados/{t_}.html' if tr == '4T26' else f'resultados/{tr.lower()}/{t_}.html'
+
+
+def abas_tri(tr, root='', t_=None):
+    """Menu dos trimestres: na lista leva à lista; na página da ação, à mesma ação no outro trimestre."""
+    sub = {'4T26': 'balanços de fev. a mar.', '1T27': 'em coleta' if not EXTRA.get('direcao_1t27') else 'balanços de abr. a mai.'}
+    its = ''.join(f'<a href="{root}{tri_acao(x, t_) if t_ else tri_pag(x)}"{" aria-current=page" if x == tr else ""}><b>{x}</b>'
+                  f'<span>{esc(sub.get(x, ""))}</span></a>' for x in TRIS if x == '4T26' or EXTRA.get('coleta_' + x.lower())
+                  or EXTRA.get('direcao_' + x.lower()))
+    return f'<nav class="abas" aria-label="Trimestres">{its}</nav>'
+
+
+def data_bal(a, tr):
+    return a.get('data_balanco_' + tr.lower()) or ''
+
+
+def dia_br(s):
+    m = re.search(r'(\d\d)/(\d\d)/(\d{4})', s or '')
+    return dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1))) if m else dt.date.max
+
+
 def gap_curto(a):
     g = (a.get('operacao') or {}).get('gaps_historicos')
     if not g:
@@ -1795,7 +1842,7 @@ def gap_curto(a):
     return f'gap médio {num(g.get("media_abs", 0), 1)}% · {g.get("altas", 0)}↑ {g.get("baixas", 0)}↓'
 
 
-def pagina_resultados3(dr):
+def pagina_resultados3(dr, tr='4T26'):
     ats = dr['ativos']
     linhas = ''
     for r in dr['ranking']:
@@ -1804,23 +1851,24 @@ def pagina_resultados3(dr):
         w = min(100, abs(a['nota']) * 20)
         barra = (f'<div class="dbar"><div class="dneg">{f"<i style=width:{w}%></i>" if a["nota"] < 0 else ""}</div>'
                  f'<div class="dpos">{f"<i style=width:{w}%></i>" if a["nota"] > 0 else ""}</div></div>')
-        linhas += (f'<tr><td class="n">{r["pos"]}</td><td><a href="resultados/{a["ticker"]}.html"><b>{a["ticker"]}</b></a>'
+        linhas += (f'<tr><td class="n">{r["pos"]}</td><td><a href="{tri_acao(tr, a["ticker"])}"><b>{a["ticker"]}</b></a>'
                    f'<br><span class="small">{esc(a["empresa"])}</span></td><td class="{cl}"><b>{a["direcao"].capitalize()}</b>'
                    + (f'<br><span class="small">convicção {esc(a["conviccao"])}</span>' if a["conviccao"] != "—" else "") + '</td>'
                    f'<td>{barra}<span class="small">{num(a["nota"], 1, True)} de 5</span><span class="gapc">{gap_curto(a)}</span></td>'
-                   f'<td class="small">{esc(a["data_balanco_4t26"])}</td></tr>'
+                   f'<td class="small">{esc(data_bal(a, tr))}</td></tr>'
                    f'<tr class="motivo"><td></td><td colspan="4"><b>Por quê:</b> {esc(a.get("motivo") or a["resumo"])}</td></tr>')
     tab = (f'<div class="scroll"><table class="tbl rank"><tr><th class="n">#</th><th>Ação</th><th>Direção</th><th>Nota · gaps</th>'
            f'<th>Balanço</th></tr>{linhas}</table></div>')
-    conf = [a for a in ats if 'CONFIRMADA' in a['data_balanco_4t26']]
-    cal = ''.join(f'<li><b>{esc(a["data_balanco_4t26"].split(" (")[0])}</b> · <a href="resultados/{a["ticker"]}.html">'
+    conf = sorted([a for a in ats if 'CONFIRMADA' in data_bal(a, tr)], key=lambda a: dia_br(data_bal(a, tr)))
+    cal = ''.join(f'<li><b>{esc(data_bal(a, tr).split(" (")[0])}</b> · <a href="{tri_acao(tr, a["ticker"])}">'
                   f'{a["ticker"]} · {esc(a["empresa"])}</a></li>' for a in conf)
     m = dr['metodo']
-    return (f'<section class="section first"><div class="sec-head"><h2>Resultados do 4T26</h2><span class="sub">Para que '
-            f'lado a ação tende a abrir no pregão seguinte ao balanço · conferido em {esc(dr["conferido_em"])}</span></div>'
+    return (f'<section class="section first"><div class="sec-head"><h2>Resultados do {tr}</h2><span class="sub">Para que '
+            f'lado a ação tende a abrir no pregão seguinte ao balanço · conferido em {esc(dr["conferido_em"])}</span></div>{abas_tri(tr)}'
+            + (f'<p>{esc(TRI_INFO[tr])}</p>' if tr in TRI_INFO else '') +
             f'<div class="box opv"><h3>Para que serve</h3><p>{esc(m.get("operacao", ""))} A conferência compara a abertura do dia '
             f'seguinte com o fechamento da véspera.</p></div>'
-            f'<h3 class="art">Datas confirmadas pelas empresas</h3><ul>{cal or "<li>Nenhuma ainda.</li>"}</ul>'
+            f'<h3 class="art">Radar dos balanços: datas confirmadas pelas empresas</h3><ul>{cal or "<li>Nenhuma ainda.</li>"}</ul>'
             f'{tab}<p class="small">Nota de −5 a +5 montada com seis blocos de fatos: {esc(", ".join(m["blocos"].values()))}. '
             f'{esc(m["cortes"])} O ranking muda pouco: só quando os fatos mudam. Perto de cada balanço entra a revisão de véspera, com '
             f'consenso, horário da divulgação, ADR e o movimento que as opções já embutem. É opinião dos editores, não recomendação. '
@@ -1857,7 +1905,8 @@ def operacao_box(a):
               'Se o balanço sair durante o pregão, a janela da operação muda.</p></div>')
 
 
-def pagina_resultado3(a, dr):
+def pagina_resultado3(a, dr, tr='4T26', fatos=''):
+    up = '../' if tr == '4T26' else '../../'
     cl = 'up' if a['direcao'] == 'alta' else ('dn' if a['direcao'] == 'baixa' else 'fl')
     blocos = ''
     for k, b in a['blocos'].items():
@@ -1865,14 +1914,88 @@ def pagina_resultado3(a, dr):
                       f'<span class="small">({esc(i["fonte"])})</span></li>' for i in b['itens'])
         blocos += (f'<section class="section"><div class="sec-head"><h2>{k}. {esc(b["nome"])}</h2><span class="sub">média '
                    f'{num(b["media"], 2, True)} · peso {int(b["peso"] * 100)}%</span></div><ul class="crit">{its}</ul></section>')
-    return (f'<article class="artpage"><p class="kicker">Resultados · 4T26</p><h1 class="arth1">{a["ticker"]} · {esc(a["empresa"])}</h1>'
+    return (f'<article class="artpage"><p class="kicker">Resultados · {tr}</p><h1 class="arth1">{a["ticker"]} · {esc(a["empresa"])}</h1>{abas_tri(tr, up, a["ticker"])}'
             f'<div class="box visao"><h3>Direção esperada para o pregão seguinte ao balanço <span class="tag">opinião</span></h3>'
             f'<p class="{cl} vbig">{a["direcao"]} <span class="small">nota {num(a["nota"], 1, True)} de 5'
             + (f' · convicção {esc(a["conviccao"])}' if a["conviccao"] != "—" else '') + '</span></p>'
             f'<p>{esc(a["resumo"])}</p><p class="small">Conferido em {esc(a["conferido_em"])}. '
-            f'Balanço: {esc(a["data_balanco_4t26"])}.</p></div>{operacao_box(a)}{blocos}'
-            f'<p class="leiamais"><a href="../acoes/{a["ticker"]}.html">Página da ação →</a> · '
-            f'<a href="../resultados.html">← Ranking completo</a></p></article>')
+            f'Balanço: {esc(data_bal(a, tr))}.</p></div>{operacao_box(a)}{blocos}{fatos}'
+            f'<p class="leiamais"><a href="{up}acoes/{a["ticker"]}.html">Página da ação →</a> · '
+            f'<a href="{up}{tri_pag(tr)}">← Ranking completo</a></p></article>')
+
+
+# ---------------------------------------------------------------- Trimestre em coleta (1T27: fatos, sem direção)
+def val_media(v):
+    return '—' if v is None else (num(v) if isinstance(v, (int, float)) else esc(v))
+
+
+def pagina_coleta(c):
+    tr, ats = c['trimestre'], c['ativos']
+    conf = sorted([a for a in ats if a.get('data_confirmada')], key=lambda a: dia_br(a['data_confirmada']))
+    cal = ''.join(f'<li><b>{esc(a["data_confirmada"])}</b> · <a href="{tri_acao(tr, a["t"])}">{a["t"]} · {esc(a["n"])}</a>'
+                  f'{(" · " + esc(a["horario"])) if a.get("horario") else ""}</li>' for a in conf)
+    med = ''
+    if c.get('medias'):
+        cols = [k for k in ('1T26', '4T26', '1T27')]
+        med = ('<h3 class="art">O que pesa no trimestre</h3><div class="scroll"><table class="tbl"><tr><th>Média</th>'
+               + ''.join(f'<th class="n">{k}{" até agora" if k == tr else ""}</th>' for k in cols) + '</tr>'
+               + ''.join(f'<tr><td>{esc(m["k"])}<br><span class="small">{esc(m.get("un", ""))}</span></td>'
+                         + ''.join(f'<td class="n">{val_media(m.get(k))}</td>' for k in cols) + '</tr>' for m in c['medias'])
+               + '</table></div>')
+    linhas = ''
+    for a in sorted(ats, key=lambda a: (-(len(a['pos']) + len(a['neg'])), a['t'])):
+        q = (f'<span class="up">{len(a["pos"])} a favor</span> · <span class="dn">{len(a["neg"])} contra</span>'
+             if a['pos'] or a['neg'] else '<span class="fl">sem fato ainda</span>')
+        bal = f'<b>{esc(a["data_confirmada"])}</b>' if a.get('data_confirmada') else 'a empresa ainda não informou'
+        tri = f'<td class="n {cls_var(a["tri"])}">{num(a["tri"], 1, True)}%</td>' if a.get('tri') is not None else '<td class="n">—</td>'
+        linhas += (f'<tr><td><a href="{tri_acao(tr, a["t"])}"><b>{a["t"]}</b></a><br><span class="small">{esc(a["n"])}</span></td>'
+                   f'<td>{q}</td>{tri}<td class="small">{bal}</td></tr>')
+    return (f'<section class="section first"><div class="sec-head"><h2>Resultados do {tr}</h2><span class="sub">Trimestre em coleta: '
+            f'{esc(c["periodo"])} · atualizado em {esc(c["atualizado"])}</span></div>{abas_tri(tr)}'
+            f'<div class="box opv"><h3>Em coleta, ainda sem direção</h3><p>De janeiro a março o Araque junta os fatos que vão mexer com '
+            f'os balanços do {tr}, que saem de abril a maio. A nota e a direção de cada ação entram em março, depois dos primeiros '
+            f'balanços do 4T26. Dar palpite antes disso seria chute.</p></div>'
+            f'<h3 class="art">Radar dos balanços: datas confirmadas pelas empresas</h3><ul>{cal or "<li>Nenhuma ainda.</li>"}</ul>{med}'
+            f'<h3 class="art">As 30 ações no trimestre</h3><table class="tbl"><tr><th>Ação</th><th>Fatos do {tr}</th>'
+            f'<th class="n">No trimestre</th><th>Balanço</th></tr>{linhas}</table>'
+            f'<p class="small">Variação no trimestre: preço da última atualização contra o fechamento de 30/12/2026, sem ajuste de '
+            f'proventos. É informação, não recomendação.</p></section>')
+
+
+def fatos_coleta(a, c):
+    lis = lambda L: '<ul>' + ''.join(f'<li>{esc(x)}</li>' for x in L) + '</ul>'
+    h = ''
+    if a.get('vem'):
+        h += f'<section class="section"><div class="sec-head"><h2>Vem do 4T26</h2></div>{lis(a["vem"])}</section>'
+    if a.get('r4t26'):
+        h += f'<section class="section"><div class="sec-head"><h2>Resultado do 4T26</h2></div>{lis(a["r4t26"])}</section>'
+    if a.get('pos') or a.get('neg'):
+        h += (f'<div class="pn"><div class="box pos"><h3>A favor</h3>{lis(a["pos"]) if a["pos"] else "<p>Nada ainda.</p>"}</div>'
+              f'<div class="box neg"><h3>Contra</h3>{lis(a["neg"]) if a["neg"] else "<p>Nada ainda.</p>"}</div></div>')
+    if a.get('ev'):
+        h += (f'<section class="section"><div class="sec-head"><h2>Fatos do {c["trimestre"]}</h2></div><ul class="mencoes">'
+              + ''.join(f'<li><span class="dateline">{esc(d_)}</span><br>{esc(x)}</li>' for d_, x in a['ev'][::-1]) + '</ul></section>')
+    if a.get('olhar'):
+        h += f'<section class="section"><div class="sec-head"><h2>O que olhar no balanço</h2></div>{lis(a["olhar"])}</section>'
+    return h
+
+
+def pagina_coleta_acao(a, c):
+    tr = c['trimestre']
+    b = a.get('base') or {}
+    if a.get('data_confirmada'):
+        bal = f'{esc(a["data_confirmada"])}, confirmada pela empresa' + (f' ({esc(a["horario"])})' if a.get('horario') else '')
+    else:
+        ref = a.get('ref') or ''
+        bal = 'a empresa ainda não informou a data' + (f'; no ano passado, o 1T26 saiu em {esc(ref)}' if ref[:1].isdigit() else '')
+    fatos = fatos_coleta(a, c) or (f'<p class="lead2">A coleta do {tr} começa em 01/01/2027. Os fatos desta ação entram aqui, com data e '
+                                   'fonte, a cada atualização.</p>')
+    base = (f'<p class="small">Base do trimestre: R$ {num(b["p"])} ({esc(b.get("dt", ""))})'
+            + (f' · no trimestre: {num(a["tri"], 1, True)}%' if a.get('tri') is not None else '') + '.</p>') if b.get('p') else ''
+    return (f'<article class="artpage"><p class="kicker">Resultados · {tr}</p><h1 class="arth1">{a["t"]} · {esc(a["n"])}</h1>'
+            f'{abas_tri(tr, "../../", a["t"])}<div class="box visao"><h3>Em coleta, ainda sem direção</h3><p><b>Balanço do {tr}:</b> {bal}.</p>'
+            f'{base}</div>{fatos}<p class="leiamais"><a href="../../acoes/{a["t"]}.html">Página da ação →</a> · '
+            f'<a href="../../{tri_pag(tr)}">← Todas as ações no {tr}</a></p></article>')
 
 
 # ---------------------------------------------------------------- Como o Araque confere
@@ -1884,8 +2007,9 @@ def pagina_como():
 <li><b>Gatilhos:</b> cada viés de alta ou de baixa traz ativo, data e preço de referência.</li>
 <li><b>Bitcoin:</b> preço de referência e horário da leitura (cripto negocia 24 horas).</li>
 <li><b>Neutro não pontua.</b> O placar do mês zera no primeiro pregão; o histórico fica guardado.</li></ul>
-<h3 class="art" id="resultados">Resultados do 4T26</h3>
+<h3 class="art" id="resultados">Resultados trimestrais</h3>
 <p>Esta aba é feita para a operação de véspera: entrar no fechamento do pregão anterior ao balanço e sair na abertura do pregão seguinte. Para cada uma das 30 ações, o Araque junta fatos em seis blocos: resultado esperado contra o trimestre anterior e o mesmo trimestre do ano passado; preços, câmbio e custos; saúde financeira e juros; valuation; expectativa e sentimento; e eventos. Cada fato vale ✔ (+1), ✘ (−1) ou • (0), sempre com a fonte. A média de cada bloco recebe um peso que depende do setor, e o total vira uma nota de −5 a +5. Nota de +2 para cima: alta; de −2 para baixo: baixa; no meio: neutro. Nenhum número do trimestre é inventado: enquanto não sai o consenso, a convicção fica no máximo média. Na véspera de cada balanço entram o consenso publicado, o horário da divulgação, a alta ou queda dos 5 pregões anteriores, a reação do ADR em Nova York (quando houver) e o movimento que o preço das opções já embute. Depois do balanço, o Araque confere pelo <b>gap</b>: a abertura do pregão seguinte contra o fechamento da véspera. Acerta se abrir para o lado indicado.</p>
+<p>A página Resultados tem uma aba por trimestre. Enquanto o trimestre está em coleta, ela mostra só os fatos, as médias e as datas confirmadas; a nota e a direção entram quando há fatos suficientes.</p>
 <p>Atenção para quem opera com opções: na véspera o prêmio costuma estar caro, porque o mercado já espera um movimento grande, e depois do balanço ele murcha. Acertar o lado não basta: o gap precisa ser maior do que o movimento que o prêmio já embute.</p>
 <h3 class="art">Números e datas</h3>
 <ul><li>Cada cotação mostra a data ou a hora em que foi lida. Se uma fonte falhar, fica o último número conferido, com a data dele: melhor velho e certo do que novo e errado.</li>
@@ -2021,6 +2145,13 @@ SITE_CSS3 = r"""
 .tbl.rank tr.motivo td{border-top:0;padding-top:0;font-size:14.5px;line-height:1.4;color:var(--ink)}
 .tbl.rank tr:not(.motivo) td{border-bottom:0}
 .box.opv{margin:8px 0 12px}
+.abas{display:flex;gap:0;margin:10px 0 14px;border-bottom:3px solid var(--ink)}
+.abas a{display:flex;flex-direction:column;padding:8px 18px 7px;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-bottom:0;background:var(--paper2);margin-right:6px;min-height:44px;justify-content:center}
+.abas a b{font-family:var(--display);font-weight:400;font-size:19px;letter-spacing:.06em;line-height:1.1}
+.abas a span{font-size:12.5px;color:var(--muted)}
+.abas a:hover{background:var(--card)}
+.abas a[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
+.abas a[aria-current] span{color:#d9cfb8}
 .gapc{display:block;font-size:12.5px;color:var(--muted);margin-top:2px;white-space:nowrap}
 .opgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 18px;margin:6px 0}
 .opgrid div{border-top:1px solid var(--line);padding-top:5px}.opgrid b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
@@ -2077,7 +2208,7 @@ def gerar(edicoes_dir, out, dados_dir=None, ranking_info=None):
         faces + '\n' + jornal_css + '\n' + SITE_CSS + '\n' + SITE_CSS2 + '\n' + SITE_CSS3)
 
     dados, placar = carrega_dados(dados_dir)
-    for nome in ('precos', 'cripto', 'direcao'):
+    for nome in ('precos', 'cripto', 'direcao', 'direcao_1t27', 'coleta_1t27'):
         f = os.path.join(dados_dir or '', nome + '.json')
         EXTRA[nome] = json.load(open(f, encoding='utf-8')) if dados_dir and os.path.exists(f) else None
     direcao = EXTRA.get('direcao')
@@ -2119,13 +2250,29 @@ def gerar(edicoes_dir, out, dados_dir=None, ranking_info=None):
             a = dict(a, p=p, d=d_, dt='fech. ' + dt_)
         w(f'acoes/{t}.html', P(ed, '../', 'acoes.html', f'{t} · Trader de Araque',
                                pagina_acao2(t, a, ed, nomes, mencoes, gats, dados)))
+    listas = {}
     if direcao:
-        w('resultados.html', P(ed, '', 'resultados.html', 'Resultados · Trader de Araque', pagina_resultados3(direcao)))
+        listas['4T26'] = pagina_resultados3(direcao)
         for a in direcao['ativos']:
-            w(f'resultados/{a["ticker"]}.html', P(ed, '../', 'resultados.html', f'Resultado 4T26 de {a["ticker"]} · Trader de Araque',
-                                                 pagina_resultado3(a, direcao)))
-    else:
-        w('resultados.html', P(ed, '', 'resultados.html', 'Resultados · Trader de Araque', pagina_resultados(ed)))
+            w(tri_acao('4T26', a['ticker']), P(ed, '../', 'resultados.html', f'Resultado 4T26 de {a["ticker"]} · Trader de Araque',
+                                               pagina_resultado3(a, direcao)))
+    col, d1 = EXTRA.get('coleta_1t27'), EXTRA.get('direcao_1t27')
+    if col or d1:
+        os.makedirs(os.path.join(out, 'resultados', '1t27'))
+        porcol = {a['t']: a for a in (col or {}).get('ativos', [])}
+        listas['1T27'] = pagina_resultados3(d1, '1T27') if d1 else pagina_coleta(col)
+        if d1:
+            pag = {a['ticker']: pagina_resultado3(a, d1, '1T27', fatos_coleta(porcol[a['ticker']], col) if a['ticker'] in porcol else '')
+                   for a in d1['ativos']}
+        else:
+            pag = {t_: pagina_coleta_acao(a, col) for t_, a in porcol.items()}
+        for t_, corpo in pag.items():
+            w(tri_acao('1T27', t_), P(ed, '../../', 'resultados.html', f'Resultado 1T27 de {t_} · Trader de Araque', corpo))
+    for tr, corpo in listas.items():
+        w(tri_pag(tr), P(ed, '', 'resultados.html', f'Resultados do {tr} · Trader de Araque', corpo))
+    atual = tri_atual(ed.date)
+    w('resultados.html', P(ed, '', 'resultados.html', 'Resultados · Trader de Araque',
+                           listas.get(atual) or listas.get('4T26') or pagina_resultados(ed)))
     w('gatilhos.html', P(ed, '', 'gatilhos.html', 'Gatilhos da semana · Trader de Araque', pagina_gatilhos2(eds)))
     w('placar.html', P(ed, '', 'placar.html', 'Placar do Araque · Trader de Araque', pagina_placar2(ed, placar)))
     w('quem-somos.html', P(ed, '', 'quem-somos.html', 'Quem somos · Trader de Araque', pagina_quem()))
@@ -2139,7 +2286,8 @@ def gerar(edicoes_dir, out, dados_dir=None, ranking_info=None):
     print(f'Site gerado a partir de {ed.code}: {len(mats)} matérias, {len(cobertos)} ações acompanhadas, '
           f'{len(mencoes)} citadas, {len(eds)} edições, placar {"ok" if placar else "ausente"}, '
           f'preços {"do dia" if EXTRA.get("precos") else "do Banco"}, cripto {"ok" if EXTRA.get("cripto") else "sem dados"}, '
-          f'resultados {"da Análise" if direcao else "ausentes"}.')
+          f'resultados {"da Análise" if direcao else "ausentes"}, '
+          f'1T27 {"com direção" if d1 else ("em coleta" if col else "ausente")}.')
     return {'edicao': ed.code}
 
 

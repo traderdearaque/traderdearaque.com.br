@@ -1,0 +1,578 @@
+{
+ "trimestre": "1T27",
+ "periodo": "01/01/2027 a 31/03/2027",
+ "atualizado": "30/12/2026",
+ "medias": [],
+ "ativos": [
+  {
+   "t": "ITSA4",
+   "n": "Itaúsa",
+   "setor": "Holding (Itaú)",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "11/05/2026",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "ITUB4",
+   "n": "Itaú Unibanco",
+   "setor": "Banco",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "05/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "BBDC4",
+   "n": "Bradesco",
+   "setor": "Banco",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "06/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "BBAS3",
+   "n": "Banco do Brasil",
+   "setor": "Banco (estatal)",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "13/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "BBSE3",
+   "n": "BB Seguridade",
+   "setor": "Seguros",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "04/05/2026, após o fechamento",
+   "data_confirmada": "10/05/2027",
+   "horario": "depois do fechamento"
+  },
+  {
+   "t": "B3SA3",
+   "n": "B3",
+   "setor": "Bolsa",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "07/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "CURY3",
+   "n": "Cury",
+   "setor": "Construção (econômico)",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "12/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "MDNE3",
+   "n": "Moura Dubeux",
+   "setor": "Construção (Nordeste)",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "06/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "JHSF3",
+   "n": "JHSF",
+   "setor": "Imobiliário de alta renda",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "07/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "VBBR3",
+   "n": "Vibra",
+   "setor": "Distribuição de combustíveis",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "06/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "UGPA3",
+   "n": "Ultrapar",
+   "setor": "Combustíveis, gás e logística",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "06/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "VALE3",
+   "n": "Vale",
+   "setor": "Mineração",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "28/04/2026, após o fechamento",
+   "data_confirmada": "28/04/2027",
+   "horario": null
+  },
+  {
+   "t": "ABEV3",
+   "n": "Ambev",
+   "setor": "Bebidas",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "05/05/2026, antes da abertura",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "MDIA3",
+   "n": "M. Dias Branco",
+   "setor": "Alimentos",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "07/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "RAPT4",
+   "n": "Randoncorp",
+   "setor": "Implementos e autopeças",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "a confirmar",
+   "data_confirmada": "06/05/2027",
+   "horario": null
+  },
+  {
+   "t": "CEAB3",
+   "n": "C&A",
+   "setor": "Varejo de moda",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "05/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "PRIO3",
+   "n": "PRIO",
+   "setor": "Petróleo",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "05/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "PETR4",
+   "n": "Petrobras",
+   "setor": "Petróleo (estatal)",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "11/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "SUZB3",
+   "n": "Suzano",
+   "setor": "Celulose (exportadora)",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "29/04/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "EMBJ3",
+   "n": "Embraer",
+   "setor": "Aeronaves (exportadora)",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "08/05/2026, antes da abertura",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "CSNA3",
+   "n": "CSN",
+   "setor": "Siderurgia e mineração",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "06/05/2026 ou 13/05/2026 (fontes divergem)",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "CMIN3",
+   "n": "CSN Mineração",
+   "setor": "Minério de ferro",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "06/05/2026 ou 13/05/2026 (fontes divergem)",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "MBRF3",
+   "n": "MBRF (Marfrig + BRF)",
+   "setor": "Proteínas",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "14/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "TAEE11",
+   "n": "Taesa",
+   "setor": "Transmissão de energia",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "06/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "GGBR4",
+   "n": "Gerdau",
+   "setor": "Siderurgia (Brasil e EUA)",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "27/04/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "WEGE3",
+   "n": "WEG",
+   "setor": "Bens de capital (exportadora)",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "29/04/2026, antes da abertura",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "RENT3",
+   "n": "Localiza",
+   "setor": "Locação de veículos",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "07/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "SBSP3",
+   "n": "Sabesp",
+   "setor": "Saneamento",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "07/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "LREN3",
+   "n": "Lojas Renner",
+   "setor": "Varejo de moda",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "07/05/2026, após o fechamento",
+   "data_confirmada": null,
+   "horario": null
+  },
+  {
+   "t": "USIM5",
+   "n": "Usiminas",
+   "setor": "Siderurgia e mineração",
+   "base": {
+    "p": null,
+    "dt": "30/12/2026"
+   },
+   "tri": null,
+   "vem": [],
+   "pos": [],
+   "neg": [],
+   "ev": [],
+   "olhar": [],
+   "r4t26": [],
+   "ref": "24/04/2026, antes da abertura",
+   "data_confirmada": null,
+   "horario": null
+  }
+ ]
+}
