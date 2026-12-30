@@ -1012,7 +1012,9 @@ def cat_de(item):
     return TIPO.get(c, (c.capitalize() or 'Outro', c))
 
 
-TIPOS_PLACAR = ['Direção do Ibovespa', 'Faixa do Ibovespa', 'Gatilhos do dia', 'Gatilhos da semana', 'Bitcoin', 'Resultados']
+TIPOS_PLACAR = ['Direção do Ibovespa', 'Faixa do Ibovespa', 'Gatilhos do dia', 'Gatilhos da semana', 'Direção do Bitcoin',
+                'Faixa do Bitcoin', 'Resultados']
+SEM_ATIVO = ('Direção do Ibovespa', 'Faixa do Ibovespa', 'Direção do Bitcoin', 'Faixa do Bitcoin')
 MESES_CURTO = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
 
 
@@ -1027,8 +1029,10 @@ def tipo_placar(x):
         return 'Gatilhos do dia'
     if t in ('gatilho_semana', 'gatilho') or c == 'gatilho':
         return 'Gatilhos da semana'
+    if t == 'cripto_faixa':
+        return 'Faixa do Bitcoin'
     if t == 'cripto' or c == 'cripto':
-        return 'Bitcoin'
+        return 'Direção do Bitcoin'
     if t == 'resultado' or c == 'resultado':
         return 'Resultados'
     return 'Direção do Ibovespa' if 'vi' in t else 'Faixa do Ibovespa'
@@ -1073,7 +1077,8 @@ def pagina_placar2(ed, placar):
               '<li><b>Direção e faixa do Ibovespa:</b> pelo fechamento do dia da edição.</li>'
               '<li><b>Gatilhos do dia:</b> pelo fechamento do mesmo dia, contra o fechamento anterior. O alerta "dia de volatilidade" não pontua.</li>'
               '<li><b>Gatilhos da semana:</b> pelo fechamento do último pregão da semana, contra o preço do dia em que o gatilho saiu pela primeira vez. Conta uma vez só; se o viés virar no meio da semana, o antigo é fechado naquele dia.</li>'
-              '<li><b>Bitcoin:</b> pela leitura de preço no dia e hora escritos na régua.</li>'
+              '<li><b>Faixa do Bitcoin:</b> pela leitura das 5h do dia seguinte. A largura sai da oscilação dos últimos 20 dias, calibrada para acertar perto de 3 em cada 4; faixa é mais fácil de acertar do que direção, por isso conta separado.</li>'
+              '<li><b>Direção do Bitcoin:</b> só quando há sinal forte, um palpite aberto por vez, conferido 3 dias depois, às 5h. Sem sinal, o viés é neutro e não pontua. Até 30/12/2026 o jornal dava direção todo dia.</li>'
               '<li><b>Resultados:</b> pela abertura do pregão seguinte à divulgação do balanço, contra o fechamento da véspera.</li>'
               '<li>Neutro não pontua. O placar do mês zera no primeiro pregão de cada mês; o histórico fica na tabela abaixo.</li>'
               '</ul></div>')
@@ -1092,7 +1097,7 @@ def pagina_placar2(ed, placar):
         piada = (PIADA_ACERTO if okk else PIADA_ERRO)[i % 5]
         org = x.get('origem', '')
         pg = f', página {x["pagina"]}' if x.get('pagina') else ''
-        atv = f' · {x["ativo"]}' if x.get('ativo') and tipo_placar(x) not in ('Direção do Ibovespa', 'Faixa do Ibovespa') else ''
+        atv = f' · {x["ativo"]}' if x.get('ativo') and tipo_placar(x) not in SEM_ATIVO else ''
         cards += (f'<div class="pcard {"ok" if okk else "nok"}"><div class="pc-h"><span class="res">{"✔ Acertou" if okk else "✘ Errou"}</span>'
                   f'<span class="cat">{esc(tipo_placar(x))}{esc(atv)}</span><span class="small">conferido em {esc(br_data(x.get("conferido_em", "")))}</span></div>'
                   f'<p><b>O que o jornal disse:</b> {esc(traduz_texto(x.get("regra", "")))}'
@@ -1100,7 +1105,7 @@ def pagina_placar2(ed, placar):
                   f'<p><b>O que aconteceu:</b> {esc(x.get("numero_real", ""))}</p>'
                   f'<p class="pc-j">{esc(piada)}</p></div>')
     pend = ''.join(f'<div class="pcard open"><div class="pc-h"><span class="res">⏳ Em aberto</span>'
-                   f'<span class="cat">{esc(tipo_placar(x))}{(" · " + esc(x["ativo"])) if x.get("ativo") and tipo_placar(x) not in ("Direção do Ibovespa", "Faixa do Ibovespa") else ""}</span>'
+                   f'<span class="cat">{esc(tipo_placar(x))}{(" · " + esc(x["ativo"])) if x.get("ativo") and tipo_placar(x) not in SEM_ATIVO else ""}</span>'
                    f'<span class="small">confere em {esc(br_data(x.get("conferir_em", "")))}</span></div>'
                    f'<p>{esc(traduz_texto(x.get("regra", "")))} <span class="small">(<a href="edicoes/{esc(x.get("origem", ""))}.html">'
                    f'{esc(x.get("origem", ""))}</a>)</span></p></div>'
@@ -1112,7 +1117,7 @@ def pagina_placar2(ed, placar):
             if h.get('conferidos'):
                 c = _conta(h['conferidos'])
             else:
-                c = {k: list(h.get('por_tipo', {}).get(k, [0, 0])) for k in TIPOS_PLACAR}
+                c = {k: list(h.get('por_tipo', {}).get(k) or (h.get('por_tipo', {}).get('Bitcoin') if k == 'Direção do Bitcoin' else None) or [0, 0]) for k in TIPOS_PLACAR}
             meses.append((h['mes'], c))
     meses.append((mes, cnt))
     meses.sort(key=lambda m: m[0], reverse=True)
@@ -2005,7 +2010,7 @@ def pagina_como():
 <h3 class="art" id="placar">Placar</h3>
 <ul><li><b>Palpite do dia:</b> faixa e viés do Ibovespa, conferidos com o fechamento oficial da B3.</li>
 <li><b>Gatilhos:</b> cada viés de alta ou de baixa traz ativo, data e preço de referência.</li>
-<li><b>Bitcoin:</b> preço de referência e horário da leitura (cripto negocia 24 horas).</li>
+<li><b>Bitcoin:</b> todo dia, uma faixa de preço para as 5h do dia seguinte, com a largura calculada pela oscilação dos últimos 20 dias. Direção de alta ou de baixa só com sinal forte: o movimento de 5 dias e a média de 20 dias apontando para o mesmo lado, com movimento acima do normal. Um palpite de direção aberto por vez, conferido 3 dias depois. Régua em vigor desde 31/12/2026.</li>
 <li><b>Neutro não pontua.</b> O placar do mês zera no primeiro pregão; o histórico fica guardado.</li></ul>
 <h3 class="art" id="resultados">Resultados trimestrais</h3>
 <p>Esta aba é feita para a operação de véspera: entrar no fechamento do pregão anterior ao balanço e sair na abertura do pregão seguinte. Para cada uma das 30 ações, o Araque junta fatos em seis blocos: resultado esperado contra o trimestre anterior e o mesmo trimestre do ano passado; preços, câmbio e custos; saúde financeira e juros; valuation; expectativa e sentimento; e eventos. Cada fato vale ✔ (+1), ✘ (−1) ou • (0), sempre com a fonte. A média de cada bloco recebe um peso que depende do setor, e o total vira uma nota de −5 a +5. Nota de +2 para cima: alta; de −2 para baixo: baixa; no meio: neutro. Nenhum número do trimestre é inventado: enquanto não sai o consenso, a convicção fica no máximo média. Na véspera de cada balanço entram o consenso publicado, o horário da divulgação, a alta ou queda dos 5 pregões anteriores, a reação do ADR em Nova York (quando houver) e o movimento que o preço das opções já embute. Depois do balanço, o Araque confere pelo <b>gap</b>: a abertura do pregão seguinte contra o fechamento da véspera. Acerta se abrir para o lado indicado.</p>

@@ -109,6 +109,8 @@ def confere(d):
     for k in ('quadro', 'leitura', 'vies'):
         if not c.get(k):
             falta.append('cripto.' + k)
+    if c.get('vies') and not re.search(r'(?i)faixa.{0,80}US\$ [\d.]+ (?:a|e) US\$ [\d.]+', c['vies']):
+        falta.append('cripto.vies sem a faixa do Bitcoin ("Faixa para amanhã, às 5h: de US$ X a US$ Y")')
     proib = re.compile(r'(?i)a confirmar|não localiz|\bn/d\b|sem dado')
     tudo = json.dumps(d, ensure_ascii=False)
     if proib.search(tudo):
