@@ -265,7 +265,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:14.5px;margin:6px 0 10px
 .mico.placar .mc{flex:1 1 100%;font-size:13px}
 .mico.placar .me{border:0;padding:0;font-size:11px}.mico.placar .me br{display:none}.mico.placar .me b{display:inline;margin-left:6px}
 }
-@media print{#pg1>.in{--z:0.857}#pg2>.in{--z:0.79}#pg3>.in{--z:0.964}#pg4>.in{--z:0.913}#pg5>.in{--z:0.844}#pg6>.in{--z:0.82}#pg7>.in{--z:0.867}#pg8>.in{--z:0.81}}
+@media print{#pg1>.in{--z:0.82}#pg2>.in{--z:0.78}#pg3>.in{--z:1.0}#pg4>.in{--z:0.92}#pg5>.in{--z:0.86}#pg6>.in{--z:0.82}#pg7>.in{--z:0.75}#pg8>.in{--z:0.84}}
 
 /* ---- site: o que o jornal não tinha ---- */
 :root{color-scheme:light}

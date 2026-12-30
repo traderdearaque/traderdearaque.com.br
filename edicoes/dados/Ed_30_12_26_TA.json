@@ -1,0 +1,169 @@
+{
+ "versao": 1,
+ "codigo": "Ed_30_12_26_TA",
+ "manchete": "Ibovespa sobe 0,74% com BB e Petrobras, Magalu desaba 19,76% ao negar a JD, e o último pregão de 2026 tem ata do Fed às 16h",
+ "linha_fina": "O Ibovespa fechou o penúltimo pregão do ano a 168.224,93 pontos (+0,74%), puxado pelo Banco do Brasil (+2,54%) depois da confirmação do novo presidente, e por Petrobras (+1,15%) e Hapvida (+6,71%).",
+ "bom_dia": "Último pregão do ano: o jornal saiu às 6h, e quem não resolver 2026 até as 17h55 só resolve em 2027.",
+ "nota_editor": "B3, Nova York, Europa e petróleo com o fechamento de terça (29/12); Ásia com o fechamento de hoje; Brent de março, ouro e T-Note lidos às 3h21, futuros de Nova York às 5h20 e Europa às 5h15 de hoje; Bitcoin às 5h (horário de Brasília). O pregão de hoje ainda não começou.",
+ "ligado": [
+  "<b>BB troca de comando:</b> fato relevante de terça confirma Rossano Maranhão na presidência, no lugar de Tarciana Medeiros, no novo mandato de Lula; BBAS3 subiu 2,54%, a R$ 14,92. O que observar: se a ação devolve a alta agora que o boato virou fato, e a formalização no conselho, ainda sem data.",
+  "<b>Magalu desaba:</b> a empresa negou acordo vinculante e tratativas com a JD.com, e MGLU3 caiu 19,76%, a R$ 8,08, devolvendo toda a alta de segunda. O que observar: a mínima de terça, R$ 8,02."
+ ],
+ "ligado_curto": [
+  "BB troca de comando",
+  "Magalu desaba"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "168.225",
+   "var": "▲ 0,74% (fech. 29/12)",
+   "cls": "up",
+   "obs": "Dezembro: −5,68%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,678",
+   "var": "▼ 0,03% (fech. 29/12)",
+   "cls": "up",
+   "obs": "mín. 5,668 · máx. 5,693"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,44%",
+   "var": "▼ 0,027 p.p. (29/12)",
+   "cls": "up",
+   "obs": "ajuste anterior: 13,467%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "IPCA-15 de dez.: 5,08%"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "▲ +0,25 p.p. em 9/12",
+   "cls": "dn",
+   "obs": "Ata do Fed: hoje, 16h"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.393",
+   "var": "▼ 0,34% (fech. 29/12)",
+   "cls": "dn",
+   "obs": "futuro às 5h20: estável"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "24.936",
+   "var": "▼ 0,61% (fech. 29/12)",
+   "cls": "dn",
+   "obs": "Nasdaq 100 futuro: +0,2%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "50.456",
+   "var": "▼ 0,05% (fech. 29/12)",
+   "cls": "dn",
+   "obs": "futuro às 5h20: estável"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "5,07%",
+   "var": "▲ 0,03 p.p. (29/12)",
+   "cls": "dn",
+   "obs": "às 3h21: 5,072%"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 89,37",
+   "var": "▼ 0,87% (fech. 29/12)",
+   "cls": "dn",
+   "obs": "março às 3h21: US$ 86,47"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 48.557",
+   "var": "▲ 0,20% (24h)",
+   "cls": "up",
+   "obs": "leitura 5h de hoje"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Petrobras e o Brent",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "Vencimento do Brent de fevereiro e estoques da EIA, quarta 30/12 (EIA às 12h30, com a B3 aberta)",
+   "texto": "Petrobras e o Brent Viés: baixa leve Vencimento do Brent de fevereiro e estoques da EIA, quarta 30/12 (EIA às 12h30, com a B3 aberta) Gatilho: o Brent de fevereiro vence hoje, e a EIA divulga os estoques americanos às 12h30, depois de o API mostrar alta forte. Brent: fevereiro fechou 29/12 a US$ 89,37 (−0,87%); março a US$ 86,47 (−0,79%) às 3h21 (Reuters, IC Markets). Estoques: API com alta de 8,5 milhões de barris, contra queda esperada de 525 mil (Nation Thailand). A ação: PETR4 subiu 1,15%, a R$ 42,11, em 29/12, contra o petróleo (Suno). Viés do Araque (opinião): baixa leve para PETR4 hoje, convicção baixa: a ação subiu descolada do Brent, que abre em queda. Risco do contrário: ataque com dano real em Ormuz ou EIA com queda de estoques. Muda de ideia se: o Brent de março passar de US$ 88 antes da abertura. Posição: fora. Conferência: acerta se PETR4 fechar 30/12 abaixo de R$ 42,11 (fechamento de 29/12). Tirada do Araque A Petrobras subiu 1,15% com o Brent caindo 0,87%. Toma lê put se o petróleo seguir escorregando: petroleira que ignora o petróleo é motorista que ignora a placa.",
+   "data_evento": "2026-12-30"
+  },
+  {
+   "tema": "Ata do Fed",
+   "vies": [
+    "Atenção: dia de volatilidade"
+   ],
+   "titulo": "Ata da reunião de 8 e 9/12, quarta 30/12, às 16h (B3 aberta até 17h55)",
+   "texto": "Ata do Fed Atenção: dia de volatilidade Ata da reunião de 8 e 9/12, quarta 30/12, às 16h (B3 aberta até 17h55) Gatilho: a ata da reunião em que o Fed subiu os juros para 4,00% a 4,25%, por 12 a 0, sai com quase duas horas de pregão pela frente. O mercado vê 85% de chance de alta em janeiro (Kalkine), e o T-Note fechou 29/12 a 5,07%, com máxima de 5,105% (Narrowit). O que pode mexer: quantos dirigentes pedem mais altas. Níveis: Ibovespa 166.998 e 168.840; dólar R$ 5,72. Viés do Araque (opinião): sem direção; alerta de volatilidade no fim do pregão. Conferência: não pontua (alerta de volatilidade). Tirada do Araque A ata sai às 16h, com a B3 aberta no último dia do ano. É o boletim entregue na ceia: ninguém quer ler na frente da família, mas todo mundo vai querer saber a nota do primo.",
+   "data_evento": "2026-12-30"
+  },
+  {
+   "tema": "Vale e minério",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "Minério na mínima desde 2022 e PMI chinês, até quarta 30/12 (PMI às 22h30)",
+   "texto": "Vale e minério Viés: baixa leve Minério na mínima desde 2022 e PMI chinês, até quarta 30/12 (PMI às 22h30) Gatilho: último pregão do ano para a Vale; o PMI da China sai às 22h30, depois do fechamento. Como ficou: na terça, VALE3 caiu 0,69% e ficou abaixo da régua. Dalian: maio fechou 29/12 a 611 iuanes (−2,32%), abaixo dos 612 de 24/12, a menor marca desde 2022 (SMM, Reuters). PMI: mediana de 49,3, contra 49,4, em contração (InfoMoney). A ação: R$ 54,84 em 29/12, 26 centavos abaixo da régua de R$ 55,10 (Suno). Viés do Araque (opinião): baixa leve para VALE3 até o último pregão do ano, convicção baixa: o minério renovou a mínima de quatro anos. Risco do contrário: Hong Kong (+1,01%) e Xangai (+0,59%) em alta hoje e a reposição antes do Ano-Novo Lunar. Muda de ideia se: Dalian voltar acima de 630 iuanes. Posição: fora. Conferência: acerta se VALE3 fechar 30/12, o último pregão da semana, abaixo de R$ 55,10 (fechamento de 23/12). Tirada do Araque O minério caiu a 611 iuanes, e a Vale ficou 26 centavos abaixo da régua. Se segurar até as 17h55, o editor vai comemorar como quem acertou o placar de um jogo que só ele assistiu.",
+   "data_evento": "2026-12-30"
+  },
+  {
+   "tema": "Gasolina e juros",
+   "vies": [
+    "Viés: alta leve"
+   ],
+   "titulo": "Isenção da gasolina vence quinta 31/12; conferência no último pregão, quarta 30/12",
+   "texto": "Gasolina e juros Viés: alta leve Isenção da gasolina vence quinta 31/12; conferência no último pregão, quarta 30/12 Gatilho: a isenção de R$ 0,89 por litro vence quinta (31/12); segundo o UOL, com base em fontes, o desconto cai para R$ 0,79 em janeiro, e o decreto não saiu. Como ficou: na terça, os DIs caíram com o desemprego na mínima. DI: jan/28 a 13,44% em 29/12, contra 13,467% no ajuste anterior e abaixo da régua (Suno). Inflação: IPCA-15 em 5,08% em 12 meses (IBGE); IGP-M de dezembro em 0,43%, acima dos 0,38% esperados (FGV). Exterior: T-Note a 5,07% em 29/12 (The Company Chronicle). Viés do Araque (opinião): alta leve para a taxa do DI jan/28 até o último pregão do ano, convicção baixa: o desconto menor encarece a gasolina com a inflação acima do teto. Risco do contrário: o corte de R$ 0,10 é pequeno, e a liquidez de fim de ano segura as taxas. Muda de ideia se: sair decreto mantendo os R$ 0,89 em 2027. Posição: fora. Conferência: acerta se o DI jan/28 fechar 30/12, o último pregão da semana, acima de 13,515% (fechamento de 28/12). Tirada do Araque O DI subiu na segunda com o vazamento da gasolina e devolveu tudo na terça. No juro futuro, o boato sobe a taxa num dia e o Treasury manda devolver no outro; o decreto, quando chegar, vai encontrar a bolsa fechada.",
+   "data_evento": "2026-12-31"
+  }
+ ],
+ "palpite": "Palpite do dia opinião Baixa leve, convicção baixa. Ibovespa faixa provável de 166.700 a 169.200 pontos Dólar R$ 5,64 a R$ 5,72 Gatilho de alta passar 168.840 (máxima de 29/12) Gatilho de queda perder 166.998 (mínima de 29/12) põe 165.166 na mira Régua de conferência: a faixa acerta se o Ibovespa fechar 30/12 entre 166.700 e 169.200 pontos; o viés de baixa acerta se fechar abaixo de 168.224,93 (fechamento de 29/12). Resultado no Placar de amanhã. Conferência do Araque (30/12): Direção do Ibovespa (alta leve, acima de 166.996,88): fechou 29/12 a 168.224,93, 1.228 pontos acima, acertou . Faixa d",
+ "cripto": {
+  "titulo": "Bitcoin: ETFs voltam a vender, o Treasury segura e o preço espera a ata",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (5h de hoje)",
+    "US$ 48.557 · R$ 275.695"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "+0,20% · +2,84% · −18,47%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.173 · −61,52%"
+   ],
+   [
+    "ETFs à vista nos EUA (29/12)",
+    "saída de US$ 12,62 mi"
+   ]
+  ],
+  "texto": "A terça foi de cansaço, não de pânico. O BTC caiu até US$ 47.709 junto com as ações de tecnologia e voltou a US$ 48.557 às 5h de hoje. Os ETFs americanos tiveram saída de US$ 12,62 milhões (IBIT −14,09 milhões, TBIT −12,06 milhões e FBTC +13,53 milhões), encerrando três dias de entradas que somaram US$ 449,4 milhões; em dezembro, até dia 29, as saídas chegam a US$ 1,56 bilhão. Yahoo Finance, Tokenpost (SoSoValue)",
+  "leitura": "Leitura gráfica: suportes em US$ 47.709 (mínima de 29/12), 47.000 (dor máxima do vencimento de 1º/01 na Deribit) e 46.104 (mínima de 24/12); resistências em 49.237 (máxima de 28/12), 50.285 (máxima de 27/12) e 50.681 (máxima do Natal). Tendência de curto prazo: lateral, entre US$ 47,7 mil e US$ 50,7 mil.",
+  "vies": "Viés do Araque (opinião): baixa leve, convicção baixa. Os ETFs voltaram a vender, o T-Note está acima de 5% e a ata do Fed sai hoje com o mercado vendo 85% de chance de alta em janeiro. Risco do contrário: com os contratos em aberto perto da máxima em 14 meses e o sentimento em medo extremo, uma ata menos dura pode forçar vendidos a recomprar acima de US$ 49.237. Conferência: acerta se o BTC estiver abaixo de US$ 48.557 na leitura de sábado, 02/01/2027, às 5h (horário de Brasília)."
+ }
+}
