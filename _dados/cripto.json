@@ -1,93 +1,93 @@
 {
- "gerado": "2026-12-29T06:40-03:00",
- "fonte_precos": "Coinpaprika, 29/12 às 6h30 (Brasília)",
+ "gerado": "2026-12-30T06:50-03:00",
+ "fonte_precos": "Coinpaprika, 30/12 às 6h33 (Brasília)",
  "fonte_medo": "alternative.me",
  "medo_ganancia": {
-  "valor": 12,
+  "valor": 10,
   "rotulo": "Medo extremo",
-  "data": "29/12/2026",
+  "data": "30/12/2026",
   "serie": [
-   12,
    10,
    13,
    15,
    15,
    16,
    13,
-   12
+   12,
+   10
   ]
  },
  "top10": [
   {
    "s": "BTC",
    "n": "Bitcoin",
-   "p": 48753.37,
-   "mc": 981130000000,
-   "d24": 1.06,
-   "d7": 7.36,
+   "p": 48706.54,
+   "mc": 980130000000,
+   "d24": 0.4,
+   "d7": 3.1,
    "stable": false
   },
   {
    "s": "ETH",
    "n": "Ethereum",
-   "p": 1561.29,
-   "mc": 191000000000,
-   "d24": 1.73,
-   "d7": 6.14,
+   "p": 1574.32,
+   "mc": 192470000000,
+   "d24": 1.19,
+   "d7": 3.7,
    "stable": false
   },
   {
    "s": "BNB",
    "n": "BNB",
-   "p": 463.07,
-   "mc": 60900000000,
-   "d24": 1.7,
-   "d7": 4.34,
+   "p": 459.9,
+   "mc": 60480000000,
+   "d24": -0.41,
+   "d7": 2.1,
    "stable": false
   },
   {
    "s": "XRP",
    "n": "XRP",
-   "p": 0.7617,
-   "mc": 48560000000,
-   "d24": -0.95,
-   "d7": 1.87,
+   "p": 0.7561,
+   "mc": 48200000000,
+   "d24": -0.34,
+   "d7": null,
    "stable": false
   },
   {
    "s": "SOL",
    "n": "Solana",
-   "p": 59.95,
-   "mc": 35770000000,
-   "d24": 2.24,
-   "d7": 4.35,
+   "p": 60.54,
+   "mc": 36120000000,
+   "d24": 1.42,
+   "d7": null,
    "stable": false
   },
   {
    "s": "TRX",
    "n": "TRON",
-   "p": 0.2864,
-   "mc": 27230000000,
-   "d24": 0.68,
-   "d7": 2.9,
-   "stable": false
-  },
-  {
-   "s": "HYPE",
-   "n": "Hyperliquid",
-   "p": 68.3,
-   "mc": 16050000000,
-   "d24": 0.78,
-   "d7": 3.49,
+   "p": 0.2857,
+   "mc": 27180000000,
+   "d24": -0.12,
+   "d7": 0.8,
    "stable": false
   },
   {
    "s": "ZEC",
    "n": "Zcash",
-   "p": 817.93,
-   "mc": 14000000000,
-   "d24": 4.91,
-   "d7": 32.91,
+   "p": 944.19,
+   "mc": 16160000000,
+   "d24": 15.78,
+   "d7": 32.0,
+   "stable": false
+  },
+  {
+   "s": "HYPE",
+   "n": "Hyperliquid",
+   "p": 64.62,
+   "mc": 15180000000,
+   "d24": -5.23,
+   "d7": null,
    "stable": false
   },
   {
@@ -95,17 +95,17 @@
    "n": "LEO Token",
    "p": 9.0,
    "mc": 8280000000,
-   "d24": 0.01,
-   "d7": -1.79,
+   "d24": 0.0,
+   "d7": 1.2,
    "stable": false
   },
   {
    "s": "XMR",
    "n": "Monero",
-   "p": 393.72,
-   "mc": 7420000000,
-   "d24": 3.57,
-   "d7": 7.5,
+   "p": 397.1,
+   "mc": 7480000000,
+   "d24": 1.54,
+   "d7": 11.7,
    "stable": false
   }
  ],
@@ -116,29 +116,29 @@
  },
  "analise": [
   {
-   "titulo": "ETFs compram de novo e o bitcoin volta aos US$ 48 mil depois do susto de Cuba",
+   "titulo": "ETFs voltam a vender e o bitcoin fica nos US$ 48 mil à espera da ata do Fed",
    "texto": [
-    "Às 6h30 de Brasília desta terça (29), o bitcoin valia US$ 48.753, alta de 1,06% em 24 horas e de 7,36% em sete dias (Coinpaprika). Na segunda, o ataque americano a Cuba e a lei que aperta a venda de chips para a China levaram o preço à mínima de US$ 47.719. No mesmo dia, carteiras da antiga corretora Mt. Gox moveram 34.358 BTC, cerca de US$ 1,66 bilhão.",
-    "A leitura do Araque: o susto não virou fuga porque o dinheiro à vista apareceu. Os ETFs de bitcoin à vista nos EUA receberam US$ 147,8 milhões na segunda (28), com US$ 78,1 milhões no IBIT e US$ 67,6 milhões no FBTC. Foi a terceira entrada seguida, somando US$ 449,3 milhões em três pregões (Farside, via Crypto.news). A Glassnode mostra os compradores do mercado à vista puxando a alta, o que dá mais base ao movimento do que um simples repique."
+    "Às 6h33 de Brasília desta quarta (30), o bitcoin valia US$ 48.707, alta de 0,40% em 24 horas e de 3,1% em sete dias (Coinpaprika). Na terça, o preço desceu até perto de US$ 47,7 mil junto com as ações de tecnologia, num dia em que o Nasdaq caiu 0,61%, e voltou de madrugada.",
+    "A leitura do Araque: o dinheiro à vista deu uma pausa. Os ETFs de bitcoin à vista nos EUA tiveram saída de US$ 12,62 milhões na terça (29), com o IBIT perdendo US$ 14,09 milhões e o FBTC recebendo US$ 13,53 milhões (SoSoValue, via Tokenpost). Foi o fim de três dias de entradas, que somaram US$ 449 milhões. Os ETFs de ether perderam mais US$ 20 milhões, segundo dia seguido de saída (Farside, via The Crypto Basic). E o prêmio da Coinbase está negativo há 98 dias seguidos: o comprador americano segue tímido."
    ]
   },
   {
-   "titulo": "Alavancagem no maior nível em 14 meses e o Fed na quarta",
+   "titulo": "Juro de 5% é o freio, e a ata sai às 16h",
    "texto": [
-    "O outro lado da moeda: os contratos futuros em aberto chegaram a 539 mil BTC, o maior nível desde outubro de 2025 (Glassnode). Em 24 horas, US$ 285,98 milhões em posições foram liquidadas, 53,8% delas de quem apostava na alta (CoinGlass). E a rede segue fria: os endereços ativos estão no menor nível da série iniciada em 2020. Alta com muita alavancagem e pouco uso da rede costuma ser frágil.",
-    "O teste vem na quarta (30), às 16h de Brasília, com a ata do Fed, que subiu os juros para 4,00% a 4,25% em 9/12. Com o T-Note de 10 anos a 5,04%, dinheiro parado em título americano rende bem, e isso pesa contra ativos de risco. O medo e ganância está em 12, medo extremo há 45 dias (alternative.me). Viés do Araque (opinião): alta leve, convicção baixa, o mesmo do jornal de hoje."
+    "O T-Note de 10 anos chegou a 5,105% na terça, o maior desde 04/12, e fechou a 5,07%, depois do leilão de 7 anos com a menor procura desde 2021. Juro alto tira a graça de um ativo que não paga renda e encarece quem opera alavancado. O mercado vê 85% de chance de nova alta do Fed em janeiro (CME FedWatch), e a ata da reunião de 8 e 9/12 sai hoje, às 16h de Brasília.",
+    "Em 24 horas, foram liquidados US$ 53,95 milhões em apostas na alta e US$ 29 milhões na baixa (CoinGlass, via CoinGabbar): a queda limpou comprados, mas não apareceu vendedor forte. O medo e ganância caiu de 12 para 10, medo extremo (alternative.me). Viés do Araque (opinião): baixa leve, convicção baixa, o mesmo do jornal de hoje."
    ]
   }
  ],
  "observar": [
-  "Resistências: US$ 49.237 (máxima de 24 horas), US$ 50.285 (máxima de 27/12) e US$ 50.681 (máxima do Natal); às 6h30 de 29/12, o preço estava em US$ 48.753.",
-  "Suportes: US$ 47.719 (mínima de 28/12) e US$ 47.000 (dor máxima do vencimento de 1º/01, Deribit).",
-  "ETFs à vista: três entradas seguidas, US$ 449,3 milhões entre 23 e 28/12 (Farside); a leitura de hoje sai à noite.",
-  "Juros: ata do Fed na quarta (30), às 16h de Brasília; T-Note de 10 anos a 5,04% no fechamento de 28/12."
+  "Resistências: US$ 49.237 (máxima de 28/12), US$ 50.285 (máxima de 27/12) e US$ 50.681 (máxima do Natal); às 6h33 de 30/12, o preço estava em US$ 48.707.",
+  "Suportes: US$ 47.709 (mínima de 29/12) e US$ 47.000 (dor máxima do vencimento de 1º/01, Deribit).",
+  "ETFs à vista: saída de US$ 12,62 milhões em 29/12, depois de três entradas seguidas (SoSoValue); a leitura de hoje sai à noite.",
+  "Juros: ata do Fed hoje (30), às 16h de Brasília; T-Note de 10 anos a 5,07% no fechamento de 29/12."
  ],
- "fontes": "Coinpaprika (29/12, 6h30); alternative.me via CryptoTimes e KuCoin (29/12); Crypto.news (29/12: ETFs pela Farside, Glassnode, faixa de 24 horas); CryptoTimes (29/12: CoinGlass, Glassnode, contratos em aberto, Mt. Gox); Farside Investors (28/12); The Boston Report (28/12: T-Note); jornal Trader de Araque de 29/12 (mínima de 24 horas, máximas de 27/12 e do Natal, vencimento da Deribit e viés). Texto do Araque.",
+ "fontes": "Coinpaprika (30/12, 6h33); alternative.me via KuCoin (30/12); Tokenpost (30/12: ETFs pela SoSoValue); The Crypto Basic (30/12: ETFs de ether pela Farside); KuCoin (30/12: prêmio da Coinbase, ETFs de Zcash, T-Note); CoinGabbar (30/12: CoinGlass e CME FedWatch); jornal Trader de Araque de 30/12 (mínima de 29/12, máximas de 27/12, 28/12 e do Natal, vencimento da Deribit, leilão de 7 anos e viés). Texto do Araque.",
  "fora_btc": {
-  "titulo": "Fora do bitcoin: Zcash sobe 33% na semana e Monero entra no top 10",
-  "texto": "O Zcash segue como o destaque entre as dez maiores: às 6h30, valia US$ 818, alta de 4,91% em 24 horas e de 32,91% em sete dias (Coinpaprika), mais de quatro vezes a do bitcoin. Outra moeda de privacidade, o Monero, subiu 3,57% e passou o Dogecoin em valor de mercado (US$ 7,42 bilhões contra US$ 7,39 bilhões), entrando na lista. Subida desse tamanho em pouco tempo costuma vir com volatilidade forte para os dois lados."
+  "titulo": "Fora do bitcoin: Zcash sobe 16% em 24 horas e passa a Hyperliquid",
+  "texto": "Às 6h33, o Zcash valia US$ 944, alta de 15,78% em 24 horas e de 32% em sete dias (Coinpaprika), e passou a Hyperliquid (−5,23%) em valor de mercado: US$ 16,16 bilhões contra US$ 15,18 bilhões, o 7º lugar na lista sem stablecoins. Os ETFs de Zcash à vista nos EUA receberam US$ 17,93 milhões no último pregão (KuCoin). Subida desse tamanho em pouco tempo costuma vir com volatilidade forte para os dois lados."
  }
 }
