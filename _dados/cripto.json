@@ -1,111 +1,111 @@
 {
- "gerado": "2026-12-30T06:50-03:00",
- "fonte_precos": "Coinpaprika, 30/12 às 6h33 (Brasília)",
- "fonte_medo": "alternative.me, via KuCoin",
+ "gerado": "2026-12-31T06:35-03:00",
+ "fonte_precos": "Coinpaprika, 31/12 às 6h19 (Brasília)",
+ "fonte_medo": "alternative.me (29 e 30/12 na página do índice); 31/12 via TokenPost e EconoTimes; série via cryptopricedashboard",
  "medo_ganancia": {
-  "valor": 10,
+  "valor": 19,
   "rotulo": "Medo extremo",
-  "data": "30/12/2026",
+  "data": "31/12/2026",
   "serie": [
-   10,
    13,
    15,
    15,
    16,
    13,
    12,
-   10
+   10,
+   19
   ]
  },
  "top10": [
   {
    "s": "BTC",
    "n": "Bitcoin",
-   "p": 48706.54,
-   "mc": 980130000000,
-   "d24": 0.4,
-   "d7": 3.1,
+   "p": 50782.4,
+   "mc": 1020000000000,
+   "d24": 4.44,
+   "d7": 5.38,
    "stable": false
   },
   {
    "s": "ETH",
    "n": "Ethereum",
-   "p": 1574.32,
-   "mc": 192470000000,
-   "d24": 1.19,
-   "d7": 3.7,
+   "p": 1630.86,
+   "mc": 199510000000,
+   "d24": 3.61,
+   "d7": 4.1,
    "stable": false
   },
   {
    "s": "BNB",
    "n": "BNB",
-   "p": 459.9,
-   "mc": 60480000000,
-   "d24": -0.41,
-   "d7": 2.1,
+   "p": 473.26,
+   "mc": 62240000000,
+   "d24": 2.86,
+   "d7": 2.58,
    "stable": false
   },
   {
    "s": "XRP",
    "n": "XRP",
-   "p": 0.7561,
-   "mc": 48200000000,
-   "d24": -0.34,
-   "d7": null,
+   "p": 0.759,
+   "mc": 48380000000,
+   "d24": 0.45,
+   "d7": -3.63,
    "stable": false
   },
   {
    "s": "SOL",
    "n": "Solana",
-   "p": 60.54,
-   "mc": 36120000000,
-   "d24": 1.42,
-   "d7": null,
+   "p": 60.51,
+   "mc": 36100000000,
+   "d24": 0.4,
+   "d7": 0.21,
    "stable": false
   },
   {
    "s": "TRX",
    "n": "TRON",
-   "p": 0.2857,
-   "mc": 27180000000,
-   "d24": -0.12,
-   "d7": 0.8,
+   "p": 0.2859,
+   "mc": 27190000000,
+   "d24": 0.04,
+   "d7": 0.04,
    "stable": false
   },
   {
    "s": "ZEC",
    "n": "Zcash",
-   "p": 944.19,
-   "mc": 16160000000,
-   "d24": 15.78,
-   "d7": 32.0,
+   "p": 1040.45,
+   "mc": 17810000000,
+   "d24": 10.85,
+   "d7": 38.99,
    "stable": false
   },
   {
    "s": "HYPE",
    "n": "Hyperliquid",
-   "p": 64.62,
-   "mc": 15180000000,
-   "d24": -5.23,
-   "d7": null,
+   "p": 69.41,
+   "mc": 16300000000,
+   "d24": 7.34,
+   "d7": -0.2,
    "stable": false
   },
   {
    "s": "LEO",
    "n": "LEO Token",
-   "p": 9.0,
-   "mc": 8280000000,
-   "d24": 0.0,
-   "d7": 1.2,
+   "p": 9.09,
+   "mc": 8360000000,
+   "d24": 1.03,
+   "d7": 2.2,
    "stable": false
   },
   {
    "s": "XMR",
    "n": "Monero",
-   "p": 397.1,
-   "mc": 7480000000,
-   "d24": 1.54,
-   "d7": 11.7,
+   "p": 400.61,
+   "mc": 7550000000,
+   "d24": 0.36,
+   "d7": 7.33,
    "stable": false
   }
  ],
@@ -116,29 +116,29 @@
  },
  "analise": [
   {
-   "titulo": "ETFs voltam a vender e o bitcoin fica nos US$ 48 mil à espera da ata do Fed",
+   "titulo": "Vendidos correm para recomprar, e o bitcoin volta aos US$ 50 mil no último dia do ano",
    "texto": [
-    "Às 6h33 de Brasília desta quarta (30), o bitcoin valia US$ 48.707, alta de 0,40% em 24 horas e de 3,1% em sete dias (Coinpaprika). Na terça, o preço desceu até perto de US$ 47,7 mil junto com as ações de tecnologia, num dia em que o Nasdaq caiu 0,61%, e voltou de madrugada.",
-    "A leitura do Araque: o dinheiro à vista deu uma pausa. Os ETFs de bitcoin à vista nos EUA tiveram saída de US$ 12,62 milhões na terça (29), com o IBIT perdendo US$ 14,09 milhões e o FBTC recebendo US$ 13,53 milhões (SoSoValue, via Tokenpost). Foi o fim de três dias de entradas, que somaram US$ 449 milhões. Os ETFs de ether perderam mais US$ 20 milhões, segundo dia seguido de saída (Farside, via The Crypto Basic). E o prêmio da Coinbase está negativo há 98 dias seguidos: o comprador americano segue tímido."
+    "Às 6h19 de Brasília desta quinta (31), o bitcoin valia US$ 50.782, alta de 4,44% em 24 horas e de 5,38% em sete dias (Coinpaprika). Na madrugada, chegou a US$ 51.740 e passou da máxima do Natal, de US$ 50.651.",
+    "A leitura do Araque: foi mais recompra forçada do que dinheiro novo. Em 24 horas, US$ 340,6 milhões em apostas na baixa foram liquidados (CoinGlass). Quem estava vendido teve de recomprar, e cada recompra empurrou o preço mais um degrau. Os ETFs de bitcoin à vista nos EUA receberam só US$ 53,15 milhões na quarta (30): o FBTC entrou com US$ 56,69 milhões e o IBIT perdeu US$ 8,75 milhões (SoSoValue)."
    ]
   },
   {
-   "titulo": "Juro de 5% é o freio, e a ata sai às 16h",
+   "titulo": "Quântico deu o empurrão; juro e dólar seguram o freio",
    "texto": [
-    "O T-Note de 10 anos chegou a 5,105% na terça, o maior desde 04/12, e fechou a 5,07%, depois do leilão de 7 anos com a menor procura desde 2021. Juro alto tira a graça de um ativo que não paga renda e encarece quem opera alavancado. O mercado vê 85% de chance de nova alta do Fed em janeiro (CME FedWatch), e a ata da reunião de 8 e 9/12 sai hoje, às 16h de Brasília.",
-    "Em 24 horas, foram liquidados US$ 53,95 milhões em apostas na alta e US$ 29 milhões na baixa (CoinGlass, via CoinGabbar): a queda limpou comprados, mas não apareceu vendedor forte. O medo e ganância caiu de 12 para 10, medo extremo (alternative.me). Viés do Araque (opinião): baixa leve, convicção baixa, o mesmo do jornal de hoje."
+    "O empurrão veio do código, não do Fed. Na tarde de quarta, o programador Matt Corallo publicou uma revisão da Waystone, proposta de proteção do Bitcoin contra computadores quânticos, que ficou mais perto da rival Hashstone. Não há data de ativação (crypto.news e CryptoTimes, 31/12). A ata do Fed, com “quase todos” os dirigentes vendo novas altas de juros, saiu antes e não derrubou o preço.",
+    "O que segura: o juro do Tesouro americano de 10 anos acima de 5% (5,06% no fechamento de 30/12), o dólar forte (índice DXY perto de 107) e o Nasdaq em queda de 0,83% na quarta. No ano, o bitcoin cai 41,5%, e o medo e ganância só subiu de 10 para 19, ainda em medo extremo. Amanhã (1º/01), às 5h de Brasília, vencem opções na Deribit com dor máxima em US$ 47 mil. Viés do Araque (opinião): neutro."
    ]
   }
  ],
  "observar": [
-  "Resistências: US$ 49.237 (máxima de 28/12), US$ 50.285 (máxima de 27/12) e US$ 50.681 (máxima do Natal); às 6h33 de 30/12, o preço estava em US$ 48.707.",
-  "Suportes: US$ 47.709 (mínima de 29/12) e US$ 47.000 (dor máxima do vencimento de 1º/01, Deribit).",
-  "ETFs à vista: saída de US$ 12,62 milhões em 29/12, depois de três entradas seguidas (SoSoValue); a leitura de hoje sai à noite.",
-  "Juros: ata do Fed hoje (30), às 16h de Brasília; T-Note de 10 anos a 5,07% no fechamento de 29/12."
+  "Resistências: US$ 51.740 (máxima da madrugada de 31/12), US$ 52.761 (fechamento de 03/12) e US$ 55.000; às 6h19 de 31/12, o preço estava em US$ 50.782.",
+  "Suportes: US$ 50.651 (máxima do Natal), US$ 49.938 (fechamento de 30/12) e US$ 47.000 (dor máxima do vencimento de 1º/01, Deribit).",
+  "ETFs à vista: entrada de US$ 53,15 milhões em 30/12, depois de saída de US$ 12,6 milhões em 29/12 (SoSoValue); Nova York opera hoje e fecha amanhã.",
+  "Juros: T-Note de 10 anos a 5,06% em 30/12; CME FedWatch com 85% de chance de alta em janeiro."
  ],
- "fontes": "Coinpaprika (30/12, 6h33); alternative.me via KuCoin (30/12); Tokenpost (30/12: ETFs pela SoSoValue); The Crypto Basic (30/12: ETFs de ether pela Farside); KuCoin (30/12: prêmio da Coinbase, ETFs de Zcash, T-Note); CoinGabbar (30/12: CoinGlass e CME FedWatch); jornal Trader de Araque de 30/12 (mínima de 29/12, máximas de 27/12, 28/12 e do Natal, vencimento da Deribit, leilão de 7 anos e viés). Texto do Araque.",
+ "fontes": "Coinpaprika (31/12, 6h19); alternative.me, TokenPost e EconoTimes (medo e ganância, 31/12); SoSoValue via TokenPost (ETFs de 29 e 30/12); CoinGlass via Cointelegraph (liquidações, 31/12); crypto.news e CryptoTimes (Waystone e Zcash, 31/12); The Company Chronicle e Babypips (Fed, T-Note, DXY e Nasdaq, 30/12); CryptoTicker (Deribit); jornal Trader de Araque de 31/12 (máximas, suportes, queda no ano, FedWatch e viés). Texto do Araque.",
  "fora_btc": {
-  "titulo": "Fora do bitcoin: Zcash sobe 16% em 24 horas e passa a Hyperliquid",
-  "texto": "Às 6h33, o Zcash valia US$ 944, alta de 15,78% em 24 horas e de 32% em sete dias (Coinpaprika), e passou a Hyperliquid (−5,23%) em valor de mercado: US$ 16,16 bilhões contra US$ 15,18 bilhões, o 7º lugar na lista sem stablecoins. Os ETFs de Zcash à vista nos EUA receberam US$ 17,93 milhões no último pregão (KuCoin). Subida desse tamanho em pouco tempo costuma vir com volatilidade forte para os dois lados."
+  "titulo": "Fora do bitcoin: Zcash passa de US$ 1.000 e sobe 39% na semana",
+  "texto": "Às 6h19, o Zcash valia US$ 1.040, alta de 10,85% em 24 horas e de 38,99% em sete dias (Coinpaprika), e segue em 7º lugar na lista sem stablecoins, com US$ 17,8 bilhões de valor de mercado. É a primeira vez neste ciclo acima de US$ 1.000; o ETF de Zcash da Grayscale acumula entrada de US$ 108,6 milhões em dezembro (CryptoTimes, 31/12). Subida desse tamanho em pouco tempo costuma vir com volatilidade forte para os dois lados."
  }
 }
