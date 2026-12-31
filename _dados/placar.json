@@ -1,43 +1,10 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "mes": "2026-12",
- "acertos": 16,
- "erros": 16,
+ "acertos": 20,
+ "erros": 18,
  "regras": "Palpite: a faixa e o viés são conferidos pelo fechamento do Ibovespa no dia da edição. Gatilho e cripto: viés de alta acerta se o ativo subir na janela definida; viés de baixa acerta se cair; neutro/fora não pontua. Placar zera no 1º dia útil de cada mês e guarda o histórico em 'historico'.",
  "pendentes": [
-  {
-   "origem": "Ed_24_12_26_TA",
-   "tipo": "gatilho_semana",
-   "categoria": "gatilho",
-   "pagina": 7,
-   "ativo": "VALE3",
-   "vies": "baixa leve",
-   "regra": "VALE3 fecha 30/12/2026 abaixo de R$ 55,10 (fechamento de 23/12/2026)",
-   "conferir_em": "2026-12-30",
-   "observacao": "Tema 'Vale e minério'. Minério em Dalian tocou 612 iuanes em 24/12, mínima desde 01/11/2022, e fechou a 619 (−0,56%). Referência: último fechamento antes da edição (23/12). Viés de baixa leve mantido na Ed_25_12_26_TA, sem novo pendente. Mantido na Ed_26_12_26_TA, sem novo pendente; Dalian mai/27 fechou 25/12 a 625,5 iuanes (+0,17%), primeira alta semanal em três. Mantido na Ed_27_12_26_TA, sem novo pendente; Dalian sem negociação no fim de semana (último: 625,5 iuanes em 25/12). Mantido na Ed_28_12_26_TA, sem novo pendente; Dalian mai/27 começou 28/12 em alta de 0,48%, a 628,5 iuanes (Trading Economics); 'muda de ideia' passou a Dalian acima de 630. Mantido na Ed_29_12_26_TA, sem novo pendente; VALE3 fechou 28/12 a R$ 55,22 (+0,22%), acima da régua; Dalian I2705 fechou 28/12 a 622 iuanes (+0,08%, SMM). Mantido na Ed_30_12_26_TA, sem novo pendente; VALE3 fechou 29/12 a R$ 54,84 (−0,69%, Suno), abaixo da régua; Dalian I2705 fechou 29/12 a 611 iuanes (−2,32%, SMM)."
-  },
-  {
-   "origem": "Ed_28_12_26_TA",
-   "tipo": "cripto",
-   "categoria": "cripto",
-   "pagina": 6,
-   "ativo": "BTC",
-   "vies": "baixa leve",
-   "regra": "BTC abaixo de US$ 47.970 na leitura de quinta-feira, 31/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
-   "conferir_em": "2026-12-31",
-   "observacao": "BTC a US$ 47.969,63 às 5h de 28/12 (Chainlink BTC/USD via Limitless)."
-  },
-  {
-   "origem": "Ed_29_12_26_TA",
-   "tipo": "gatilho_semana",
-   "categoria": "gatilho",
-   "pagina": 7,
-   "ativo": "DI jan/28",
-   "vies": "alta leve",
-   "regra": "DI jan/28 fecha 30/12/2026 acima de 13,515% (fechamento de 28/12/2026)",
-   "conferir_em": "2026-12-30",
-   "observacao": "Tema 'Gasolina e juros'. Isenção de PIS/Cofins e Cide sobre a gasolina (R$ 0,89/l, Decreto 13.200) vence em 31/12/2026; UOL (fontes) diz que o governo pretende retirá-la gradualmente. Referência: último fechamento antes da edição (28/12; Estadão via Vitória News e Floresta Notícias). Mantido na Ed_30_12_26_TA, sem novo pendente; DI jan/28 fechou 29/12 a 13,44% (ajuste anterior 13,467%; Suno); UOL (via Tribuna Online) diz que o desconto cai para R$ 0,79/l em janeiro, decreto ainda não publicado."
-  },
   {
    "origem": "Ed_29_12_26_TA",
    "tipo": "cripto",
@@ -51,37 +18,6 @@
   },
   {
    "origem": "Ed_30_12_26_TA",
-   "tipo": "palpite_vies",
-   "categoria": "palpite",
-   "pagina": 2,
-   "ativo": "Ibovespa",
-   "vies": "baixa leve",
-   "regra": "Viés de baixa: Ibovespa fecha 30/12/2026 abaixo de 168.224,93 (fechamento de 29/12)",
-   "conferir_em": "2026-12-30"
-  },
-  {
-   "origem": "Ed_30_12_26_TA",
-   "tipo": "palpite_faixa",
-   "categoria": "palpite",
-   "pagina": 2,
-   "ativo": "Ibovespa",
-   "vies": "baixa leve",
-   "regra": "Ibovespa fecha 30/12/2026 entre 166.700 e 169.200 pontos",
-   "conferir_em": "2026-12-30"
-  },
-  {
-   "origem": "Ed_30_12_26_TA",
-   "tipo": "gatilho_dia",
-   "categoria": "gatilho",
-   "pagina": 7,
-   "ativo": "PETR4",
-   "vies": "baixa leve",
-   "regra": "PETR4 fecha 30/12/2026 abaixo de R$ 42,11 (fechamento de 29/12/2026)",
-   "conferir_em": "2026-12-30",
-   "observacao": "Tema 'Petrobras e o Brent'. Brent fev. vence 30/12; Brent mar. a US$ 86,47 (−0,79%) às 3h21; API +8,5 milhões de barris; EIA às 12h30. PETR4 fechou 29/12 a R$ 42,11 (+1,15%, Suno)."
-  },
-  {
-   "origem": "Ed_30_12_26_TA",
    "tipo": "cripto",
    "categoria": "cripto",
    "pagina": 6,
@@ -90,6 +26,50 @@
    "regra": "BTC abaixo de US$ 48.557 na leitura de sábado, 02/01/2027, às 5h (horário de Brasília); fonte e horário citados na edição",
    "conferir_em": "2027-01-02",
    "observacao": "BTC a US$ 48.556,60 às 5h de 30/12 (Chainlink BTC/USD via Limitless)."
+  },
+  {
+   "origem": "Ed_31_12_26_TA",
+   "tipo": "cripto_faixa",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "neutro",
+   "regra": "BTC entre US$ 49.380 e US$ 53.020 na leitura de 01/01/2027, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2027-01-01",
+   "observacao": "Régua do Bitcoin (btc_regra.py): leitura de US$ 51.203,46 às 5h de 31/12 (Chainlink BTC/USD via Limitless), faixa de ±3,6%. Sinal de direção neutro (5 dias +3,9%, corte 6,2%; média de 20 dias US$ 47.436); dois palpites de direção seguem abertos."
+  },
+  {
+   "origem": "Ed_31_12_26_TA",
+   "tipo": "gatilho_semana",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "VALE3",
+   "vies": "baixa leve",
+   "regra": "VALE3 fecha 08/01/2027 abaixo de R$ 54,06 (fechamento de 30/12/2026)",
+   "conferir_em": "2027-01-08",
+   "observacao": "Tema 'Vale e minério', semana de 04 a 08/01/2027. Dalian I2705 fechou 31/12 a 606,5 iuanes (−0,08%, JRJ), mínima desde nov/2022; PMI oficial da indústria 49,5. Referência: último fechamento antes da edição (30/12; Suno)."
+  },
+  {
+   "origem": "Ed_31_12_26_TA",
+   "tipo": "gatilho_semana",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "PETR4",
+   "vies": "alta leve",
+   "regra": "PETR4 fecha 08/01/2027 acima de R$ 41,80 (fechamento de 30/12/2026)",
+   "conferir_em": "2027-01-08",
+   "observacao": "Tema 'Petrobras e o Brent', semana de 04 a 08/01/2027. Trump avalia novos ataques ao Irã (Axios, NYT, 30/12); Brent mar. US$ 87,96 (+4,3%) às 5h41 de 31/12 (Euronews), depois de fechar 30/12 a US$ 84,32 (−3,28%). Referência: fechamento de 30/12 (Suno, Exame)."
+  },
+  {
+   "origem": "Ed_31_12_26_TA",
+   "tipo": "gatilho_semana",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "BBAS3",
+   "vies": "baixa leve",
+   "regra": "BBAS3 fecha 08/01/2027 abaixo de R$ 14,82 (fechamento de 30/12/2026)",
+   "conferir_em": "2027-01-08",
+   "observacao": "Tema 'Banco do Brasil', semana de 04 a 08/01/2027. Hipótese: estatal com troca de comando sobe no boato e realiza no fato; fato relevante de 29/12 (Rossano Maranhão); posse do governo em 05/01. Referência: fechamento de 30/12 (Exame, Rio Times)."
   }
  ],
  "nao_pontuam": [
@@ -524,12 +504,94 @@
    "numero_real": "Ibovespa fechou 29/12/2026 a 168.224,93 pontos, dentro da faixa de 165.500 a 168.500 (Suno, Trademap, GPS Brasília)",
    "resultado": "acerto",
    "conferido_em": "2026-12-30"
+  },
+  {
+   "origem": "Ed_24_12_26_TA",
+   "tipo": "gatilho_semana",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "VALE3",
+   "vies": "baixa leve",
+   "regra": "VALE3 fecha 30/12/2026 abaixo de R$ 55,10 (fechamento de 23/12/2026)",
+   "conferir_em": "2026-12-30",
+   "observacao": "Tema 'Vale e minério'. Minério em Dalian tocou 612 iuanes em 24/12, mínima desde 01/11/2022, e fechou a 619 (−0,56%). Referência: último fechamento antes da edição (23/12). Viés de baixa leve mantido na Ed_25_12_26_TA, sem novo pendente. Mantido na Ed_26_12_26_TA, sem novo pendente; Dalian mai/27 fechou 25/12 a 625,5 iuanes (+0,17%), primeira alta semanal em três. Mantido na Ed_27_12_26_TA, sem novo pendente; Dalian sem negociação no fim de semana (último: 625,5 iuanes em 25/12). Mantido na Ed_28_12_26_TA, sem novo pendente; Dalian mai/27 começou 28/12 em alta de 0,48%, a 628,5 iuanes (Trading Economics); 'muda de ideia' passou a Dalian acima de 630. Mantido na Ed_29_12_26_TA, sem novo pendente; VALE3 fechou 28/12 a R$ 55,22 (+0,22%), acima da régua; Dalian I2705 fechou 28/12 a 622 iuanes (+0,08%, SMM). Mantido na Ed_30_12_26_TA, sem novo pendente; VALE3 fechou 29/12 a R$ 54,84 (−0,69%, Suno), abaixo da régua; Dalian I2705 fechou 29/12 a 611 iuanes (−2,32%, SMM).",
+   "numero_real": "VALE3 fechou 30/12/2026, último pregão da semana, a R$ 54,06 (−1,42%), R$ 1,04 abaixo de R$ 55,10 (Suno, DGABC, Exame)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-31"
+  },
+  {
+   "origem": "Ed_28_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 47.970 na leitura de quinta-feira, 31/12/2026, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2026-12-31",
+   "observacao": "BTC a US$ 47.969,63 às 5h de 28/12 (Chainlink BTC/USD via Limitless).",
+   "numero_real": "BTC a US$ 51.203,46 às 5h00 de 31/12 (horário de Brasília; 08h00 UTC), Chainlink BTC/USD via Limitless; US$ 3.233 acima da régua de US$ 47.970 (CoinGlass: US$ 51.121 às 5h30)",
+   "resultado": "erro",
+   "conferido_em": "2026-12-31"
+  },
+  {
+   "origem": "Ed_29_12_26_TA",
+   "tipo": "gatilho_semana",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "DI jan/28",
+   "vies": "alta leve",
+   "regra": "DI jan/28 fecha 30/12/2026 acima de 13,515% (fechamento de 28/12/2026)",
+   "conferir_em": "2026-12-30",
+   "observacao": "Tema 'Gasolina e juros'. Isenção de PIS/Cofins e Cide sobre a gasolina (R$ 0,89/l, Decreto 13.200) vence em 31/12/2026; UOL (fontes) diz que o governo pretende retirá-la gradualmente. Referência: último fechamento antes da edição (28/12; Estadão via Vitória News e Floresta Notícias). Mantido na Ed_30_12_26_TA, sem novo pendente; DI jan/28 fechou 29/12 a 13,44% (ajuste anterior 13,467%; Suno); UOL (via Tribuna Online) diz que o desconto cai para R$ 0,79/l em janeiro, decreto ainda não publicado.",
+   "numero_real": "DI jan/28 fechou 30/12/2026 a 13,36% (ajuste anterior 13,418%), abaixo de 13,515% (Estadão via Portal do Holanda; SpaceMoney: 13,365%)",
+   "resultado": "erro",
+   "conferido_em": "2026-12-31"
+  },
+  {
+   "origem": "Ed_30_12_26_TA",
+   "tipo": "palpite_vies",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Viés de baixa: Ibovespa fecha 30/12/2026 abaixo de 168.224,93 (fechamento de 29/12)",
+   "conferir_em": "2026-12-30",
+   "numero_real": "Ibovespa fechou 30/12/2026 a 168.104,04 pontos (−0,07%), 120,89 pontos abaixo de 168.224,93 (Suno, DGABC/Estadão, Exame)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-31"
+  },
+  {
+   "origem": "Ed_30_12_26_TA",
+   "tipo": "palpite_faixa",
+   "categoria": "palpite",
+   "pagina": 2,
+   "ativo": "Ibovespa",
+   "vies": "baixa leve",
+   "regra": "Ibovespa fecha 30/12/2026 entre 166.700 e 169.200 pontos",
+   "conferir_em": "2026-12-30",
+   "numero_real": "Ibovespa fechou 30/12/2026 a 168.104,04 pontos, dentro da faixa de 166.700 a 169.200 (Suno, DGABC/Estadão, Exame)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-31"
+  },
+  {
+   "origem": "Ed_30_12_26_TA",
+   "tipo": "gatilho_dia",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "PETR4",
+   "vies": "baixa leve",
+   "regra": "PETR4 fecha 30/12/2026 abaixo de R$ 42,11 (fechamento de 29/12/2026)",
+   "conferir_em": "2026-12-30",
+   "observacao": "Tema 'Petrobras e o Brent'. Brent fev. vence 30/12; Brent mar. a US$ 86,47 (−0,79%) às 3h21; API +8,5 milhões de barris; EIA às 12h30. PETR4 fechou 29/12 a R$ 42,11 (+1,15%, Suno).",
+   "numero_real": "PETR4 fechou 30/12/2026 a R$ 41,80 (−0,74%), abaixo de R$ 42,11 (Suno, DGABC, Exame)",
+   "resultado": "acerto",
+   "conferido_em": "2026-12-31"
   }
  ],
  "historico": [],
- "aproveitamento_mes": "50%",
- "ultimo_resultado": "Bitcoin de 30/12: errou",
- "comentario": "Dezesseis acertos e dezesseis erros: o placar do jornal virou pelada de fim de ano, ninguém lembra do gol, só da discussão.",
+ "aproveitamento_mes": "53%",
+ "ultimo_resultado": "Direção do Bitcoin de 28/12: errou",
+ "comentario": "Quatro acertos no último pregão e um tombo no bitcoin: fechei 2026 como cantor de churrascaria, bom no repertório e desafinado no bis.",
  "erratas": [
   "Ed_19_12_26_TA: dólar de 18/12 fechou a R$ 5,659 (−0,32%), não R$ 5,660 (−0,31%); máxima do Ibovespa em 18/12 foi 165.225, não 165.255 (InfoMoney e B3). Publicada na Ed_20_12_26_TA.",
   "Ed_21_12_26_TA: o Nikkei de 21/12 fechou em 61.438,76 (+1,58%), não em 60.993 (+0,84%), leitura anterior ao fechamento (Ad-hoc News, HK MoneyClub). Publicada na Ed_22_12_26_TA.",
@@ -560,19 +622,27 @@
   }
  },
  "semana_2026-12-28": {
-  "acertos": 4,
-  "erros": 3,
+  "acertos": 8,
+  "erros": 5,
   "por_tipo": {
    "cripto": [
     1,
-    2
+    3
    ],
    "palpite_vies": [
-    1,
+    2,
     1
    ],
    "palpite_faixa": [
-    2,
+    3,
+    0
+   ],
+   "gatilho_semana": [
+    1,
+    1
+   ],
+   "gatilho_dia": [
+    1,
     0
    ]
   }
