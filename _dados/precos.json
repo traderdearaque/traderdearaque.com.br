@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-31T06:35-03:00",
- "referencia": "fechamento de 30/12/2026 (B3, Nova York e Brent; último pregão do ano na B3) e de 31/12/2026 (Dalian)",
+ "gerado": "2027-01-01T06:40-03:00",
+ "referencia": "fechamento de 30/12/2026 (B3: último pregão de 2026; a B3 volta em 04/01) e de 31/12/2026 (Nova York, Brent e Dalian; todas as bolsas fechadas hoje, 1º/01)",
  "cotacoes": [
   {
    "k": "Ibovespa",
@@ -18,31 +18,31 @@
   },
   {
    "k": "S&P 500",
-   "v": "7.331",
-   "var": -0.84,
-   "dt": "fech. 30/12",
-   "fonte": "The Company Chronicle e Babypips (7.331,44, −0,84%); AP no jornal Trader de Araque de 31/12"
+   "v": "7.266",
+   "var": -0.9,
+   "dt": "fech. 31/12",
+   "fonte": "News Daily About eQuities (7.265,61), CEO Economy e Swingfolio (−0,90%); jornal Trader de Araque de 01/01"
   },
   {
    "k": "Brent",
-   "v": "US$ 84,32",
-   "var": -3.28,
-   "dt": "fech. 30/12",
-   "fonte": "Edge Consultancy (contrato mar/27, −3,28%), Suno e DGABC no jornal Trader de Araque de 31/12. O contrato de fev/27 venceu em 30/12 a US$ 87,03 (−2,62%; SquawkNews e CEOWORLD)"
+   "v": "US$ 90,33",
+   "var": 7.13,
+   "dt": "fech. 31/12",
+   "fonte": "Edge Consultancy (contrato de março, +7,1%), Global Oil Shock e Tilt (US$ 90,33); jornal Trader de Araque de 01/01"
   },
   {
    "k": "Bitcoin",
-   "v": "US$ 50.782",
-   "var": 4.44,
-   "dt": "31/12 6h19",
-   "fonte": "Coinpaprika (6h19 de Brasília)"
+   "v": "US$ 49.430",
+   "var": -2.73,
+   "dt": "01/01 6h24",
+   "fonte": "Coinpaprika (6h24 de Brasília)"
   },
   {
    "k": "Minério",
    "v": "606,5 iuanes",
    "var": -0.08,
    "dt": "Dalian 31/12",
-   "fonte": "Jinrongjie/JRJ (contrato mais negociado, maio/27, I2705: 606,5 iuanes, −0,08% sobre o ajuste anterior; ajuste de 607); SMM (31/12); jornal Trader de Araque de 31/12. Mínima desde novembro de 2022"
+   "fonte": "Jinrongjie/JRJ (contrato mais negociado, maio/27, I2705: 606,5 iuanes, −0,08%) e SMM (31/12); jornal Trader de Araque de 01/01. Dalian fechada em 1º/01 (Ano-Novo); mínima desde novembro de 2022"
   }
  ],
  "acoes": {
