@@ -1,23 +1,97 @@
 {
  "trimestre": "1T27",
  "periodo": "01/01/2027 a 31/03/2027",
- "atualizado": "30/12/2026",
- "medias": [],
+ "atualizado": "01/01/2027",
+ "medias": [
+  {
+   "k": "Dólar médio (Ptax)",
+   "un": "R$",
+   "1T26": 5.2591,
+   "4T26": 5.4922,
+   "1T27": null,
+   "fonte": "Banco Central, via cotacaododia.com",
+   "obs": "Média diária da Ptax de venda: médias mensais ponderadas pelos dias de cotação (1T26: jan 5,3380, fev 5,2006, mar 5,2316; 4T26: out 5,1294, nov 5,6645, dez 5,6896). 1T27 começa em 04/01."
+  },
+  {
+   "k": "Dólar no fim do trimestre (Ptax)",
+   "un": "R$",
+   "1T26": 5.2194,
+   "4T26": 5.6768,
+   "1T27": null,
+   "fonte": "Banco Central, via cotacaododia.com e Estadão",
+   "obs": "Ptax de venda do último dia útil do trimestre."
+  },
+  {
+   "k": "Brent médio",
+   "un": "US$/barril",
+   "1T26": 80.21,
+   "4T26": null,
+   "1T27": null,
+   "fonte": "EIA (preço à vista), via crudeoilprice.org",
+   "obs": "Média simples das médias mensais (jan 66,60; fev 70,89; mar 103,13). 4T26 ainda incompleto: out 123,93, nov 95,66 e dez 92,81 só até 22/12. Preço à vista, não o do contrato futuro."
+  },
+  {
+   "k": "Minério 62% Fe médio",
+   "un": "US$/t",
+   "1T26": 102.93,
+   "4T26": null,
+   "1T27": null,
+   "fonte": "Banco Mundial (Pink Sheet), via metalapi.com",
+   "obs": "Média simples das médias mensais (jan 105,5; fev 98,8; mar 104,5). 4T26 ainda incompleto: out 90,8 e nov 90,6; falta dezembro."
+  },
+  {
+   "k": "Selic média",
+   "un": "% ao ano",
+   "1T26": 14.96,
+   "4T26": 13.75,
+   "1T27": 13.75,
+   "fonte": "Copom/Banco Central, via meusdividendos.com",
+   "obs": "Meta Selic média por dias corridos. 1T26: 15,00% até 18/03 e 14,75% depois. 4T26: 13,75% o trimestre todo. 1T27: até 01/01/2027; próxima decisão em 27/01."
+  },
+  {
+   "k": "IPCA acumulado no trimestre",
+   "un": "%",
+   "1T26": 1.92,
+   "4T26": null,
+   "1T27": null,
+   "fonte": "IBGE, via cotacaododia.com",
+   "obs": "1T26: jan 0,33%, fev 0,70%, mar 0,88%. 4T26 ainda incompleto: out 0,14% e nov 0,36%; dezembro sai em 12/01/2027."
+  },
+  {
+   "k": "Volume médio diário da B3 (ações)",
+   "un": "R$ bi",
+   "1T26": 34.8,
+   "4T26": null,
+   "1T27": null,
+   "fonte": "B3 (resultado do 1T26), via InfoMoney",
+   "obs": "Volume financeiro médio diário do mercado à vista de renda variável (+46,0% sobre o 1T25). 4T26 ainda incompleto: outubro teve R$ 61,1 bi por dia (B3, via Visno Invest); falta dezembro."
+  }
+ ],
  "ativos": [
   {
    "t": "ITSA4",
    "n": "Itaúsa",
    "setor": "Holding (Itaú)",
    "base": {
-    "p": null,
+    "p": 12.94,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "16/12/2026: lei elevou a CSLL dos bancos de 20% para 25% a partir de abril/2027; o 1T27 é o último trimestre com a alíquota antiga (InfoMoney). Pesa sobre o Itaú, principal ativo da holding",
+    "28/12/2026: inadimplência total recorde de 5,2% em novembro (pessoa física 6,3%) e spread do crédito livre de 36,4 p.p., maior desde 2017 (Banco Central, via Times Brasil)",
+    "27/11/2026: JCP trimestral de R$ 0,024242 por ação, com pagamento em 04/01/2027 (Dados de Mercado)",
+    "13/11/2026: programa de recompra segue aberto até 13/11/2027"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Lucro do Itaú no 1T27, que sai antes e responde pela maior parte do resultado",
+    "Efeito da CSLL de 25% (abril/2027) nos créditos tributários do Itaú",
+    "Desconto da holding: 17,9% no 3T26",
+    "Dívida líquida da holding e proventos"
+   ],
    "r4t26": [],
    "ref": "11/05/2026",
    "data_confirmada": null,
@@ -28,15 +102,25 @@
    "n": "Itaú Unibanco",
    "setor": "Banco",
    "base": {
-    "p": null,
+    "p": 39.47,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "16/12/2026: lei elevou a CSLL dos bancos de 20% para 25% a partir de abril/2027; o 1T27 é o último trimestre com a alíquota antiga (InfoMoney)",
+    "16/12/2026: a mesma lei permite converter perdas com crédito inadimplido em crédito compensável; regra de cálculo a confirmar (PL 6.155/2026)",
+    "28/12/2026: inadimplência total recorde de 5,2% em novembro (pessoa física 6,3%) e spread do crédito livre de 36,4 p.p., maior desde 2017 (Banco Central, via Times Brasil)",
+    "30/11/2026: JCP mensal de R$ 0,015 líquido por ação mantido em 2027 (aviso aos acionistas)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Inadimplência da pessoa física e custo do crédito",
+    "Crescimento da carteira e margem com clientes contra o guidance de 2027",
+    "Efeito da CSLL de 25% nos créditos tributários",
+    "Alíquota efetiva de imposto (28% a 29% no guidance de 2026)"
+   ],
    "r4t26": [],
    "ref": "05/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -47,15 +131,26 @@
    "n": "Bradesco",
    "setor": "Banco",
    "base": {
-    "p": null,
+    "p": 14.01,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "16/12/2026: lei elevou a CSLL dos bancos de 20% para 25% a partir de abril/2027; o 1T27 é o último trimestre com a alíquota antiga (InfoMoney)",
+    "16/12/2026: a mesma lei permite converter perdas com crédito inadimplido em crédito compensável; regra de cálculo a confirmar (PL 6.155/2026)",
+    "28/12/2026: inadimplência total recorde de 5,2% em novembro (pessoa física 6,3%) e spread do crédito livre de 36,4 p.p., maior desde 2017 (Banco Central, via Times Brasil)",
+    "18/12/2026: Alexandre Glüher assumiu a presidência do conselho no lugar de Luiz Carlos Trabuco, que vai para a Fazenda (InfoMoney)",
+    "16/12/2026: JCP complementar de R$ 3,9 bi (R$ 0,366 por PN), com pagamento até 30/07/2027 (InfoMoney)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Custo do crédito e inadimplência acima de 90 dias (4,6% no 3T26)",
+    "Reavaliação dos créditos tributários com a CSLL de 25%",
+    "Guidance de 2027: o banco avisou que o ano será mais difícil",
+    "Rentabilidade (ROAE de 16,1% no 3T26)"
+   ],
    "r4t26": [],
    "ref": "06/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -66,15 +161,26 @@
    "n": "Banco do Brasil",
    "setor": "Banco (estatal)",
    "base": {
-    "p": null,
+    "p": 14.82,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "29/12/2026: Fazenda indicou Rossano Maranhão para a presidência no lugar de Tarciana Medeiros; falta passar pela governança, sem data de posse (CNN Brasil)",
+    "09/12/2026: a direção vê lucro de R$ 9 bi a R$ 11 bi em 2026, despesas administrativas sem crescimento em 2027 e estabilização dos resultados em 2027",
+    "10/11/2026: payout de 25% fixado para 2027 (30% antes)",
+    "16/12/2026: lei elevou a CSLL dos bancos de 20% para 25% a partir de abril/2027; o 1T27 é o último trimestre com a alíquota antiga (InfoMoney)",
+    "11/12/2026: benefício tributário sobre provisões limitado a perdas do agro; o banco projetava cerca de R$ 14 bi em créditos para 2027 (Legisweb, SBT News)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Provisões e inadimplência do agro",
+    "Posse e primeiras decisões de Rossano Maranhão",
+    "Regra final dos créditos tributários do agro",
+    "Lucro contra a meta de 2027"
+   ],
    "r4t26": [],
    "ref": "13/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -85,15 +191,24 @@
    "n": "BB Seguridade",
    "setor": "Seguros",
    "base": {
-    "p": null,
+    "p": 37.52,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "18/12/2026: 100% do lucro de 2026 vira dividendo, com pagamento em até 60 dias depois do balanço de 15/02/2027 (fato relevante)",
+    "03/11/2026: guidance de prêmios da Brasilseg cortado para queda de 11% a 15% em 2026",
+    "24/11/2026: Banco do Brasil informou que não discute a venda de fatia na empresa (BP Money)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Prêmios do seguro rural e do prestamista",
+    "Resultado financeiro com a Selic em 13,75% (14,96% em média no 1T26)",
+    "Sinistralidade do seguro rural",
+    "Guidance de 2027"
+   ],
    "r4t26": [],
    "ref": "04/05/2026, após o fechamento",
    "data_confirmada": "10/05/2027",
@@ -104,15 +219,26 @@
    "n": "B3",
    "setor": "Bolsa",
    "base": {
-    "p": null,
+    "p": 15.45,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "11/12/2026: projeções de 2027 com despesas ajustadas de R$ 2,55 bi a R$ 2,76 bi, capex de R$ 340 mi a R$ 460 mi e retorno de 90% a 110% do lucro (fato relevante)",
+    "11/12/2026: recompra de até 195 mi de ações, de 01/03/2027 a 29/02/2028 (fato relevante)",
+    "18/12/2026: JCP de R$ 925 mi (R$ 0,1864 por ação), ex em 04/01/2027 e pagamento em 13/01/2027",
+    "16/12/2026: Senado aprovou o PL 2.926/2023, das infraestruturas do mercado financeiro; falta a sanção (InfoMoney)",
+    "28/12/2026: estrangeiros tiraram R$ 18,59 bi da bolsa em dezembro, até essa data (Dados de Mercado)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Volume médio diário de ações contra os R$ 34,8 bi do 1T26, base alta",
+    "Volume e receita de derivativos",
+    "Despesas ajustadas contra a faixa de 2027",
+    "Ritmo da recompra a partir de março"
+   ],
    "r4t26": [],
    "ref": "07/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -123,15 +249,24 @@
    "n": "Cury",
    "setor": "Construção (econômico)",
    "base": {
-    "p": null,
+    "p": 26.76,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "17/12/2026: FGTS subiu em média 7% os tetos das Faixas 1 e 2 do Minha Casa, Minha Vida e cortou os juros da Faixa 3 de 8,16% para 7,5% ao ano (InfoMoney); a Cury foi citada entre as beneficiadas",
+    "30/12/2026: DI jan/31 a 13,355%, depois de passar de 15% em novembro (Estadão/Jornal de Brasília)",
+    "23/12/2026: dividendos de R$ 120 mi (R$ 0,3922 por ação), ex em 04/01/2027 e pagamento em 14/01/2027 (Visno Invest)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Vendas líquidas e velocidade de vendas do 1T27 (prévia em abril)",
+    "Repasses e geração de caixa",
+    "Margem bruta (39,6% em 12 meses) contra o custo da construção",
+    "Efeito das novas faixas do Minha Casa, Minha Vida"
+   ],
    "r4t26": [],
    "ref": "12/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -142,15 +277,24 @@
    "n": "Moura Dubeux",
    "setor": "Construção (Nordeste)",
    "base": {
-    "p": null,
+    "p": 16.04,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "3T26: velocidade de vendas em 12 meses de 44,7%, contra 53,2% um ano antes",
+    "30/12/2026: DI jan/31 a 13,355%, depois de passar de 15% em novembro (Estadão/Jornal de Brasília)",
+    "17/12/2026: FGTS cortou os juros da Classe Média de 10% para 9% ao ano em parte da faixa (InfoMoney)",
+    "29/12/2026: fecha 2026 com mais de R$ 200 mi de VGV lançado em Natal e sete obras em andamento (JOL RN)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Velocidade de vendas e lançamentos",
+    "Dívida líquida e consumo de caixa",
+    "Margem bruta (36,7% em 12 meses)"
+   ],
    "r4t26": [],
    "ref": "06/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -161,15 +305,23 @@
    "n": "JHSF",
    "setor": "Imobiliário de alta renda",
    "base": {
-    "p": null,
+    "p": 9.74,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "16/12/2026: concluiu a venda de R$ 5,235 bi em estoques e lotes ao fundo próprio e recebeu a última parcela, de R$ 1,744 bi; fica com cerca de 24,9% das cotas (fato relevante)",
+    "30/12/2026: DI jan/31 a 13,355%, depois de passar de 15% em novembro (Estadão/Jornal de Brasília)",
+    "O lucro de 12 meses inclui a venda ao fundo, que não se repete (3T26)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Lucro recorrente, sem o efeito da venda ao fundo",
+    "Uso do caixa de R$ 1,744 bi e dívida líquida",
+    "Resultado de shoppings, hotéis e aeroporto"
+   ],
    "r4t26": [],
    "ref": "07/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -180,15 +332,35 @@
    "n": "Vibra",
    "setor": "Distribuição de combustíveis",
    "base": {
-    "p": null,
+    "p": 33.55,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "24/12/2026: subvenção de R$ 2,12 por litro ao diesel renovada por 30 dias, de 27/12/2026 a 25/01/2027 (Portaria 3.832 da Fazenda, via Agora RN)",
+    "01/11/2026: Confaz aprovou ICMS maior a partir de 01/02/2027: gasolina de R$ 1,57 para R$ 1,64 e diesel de R$ 1,17 para R$ 1,30 por litro (Diário do Grande ABC)",
+    "08/12/2026: prevê R$ 1 bi a menos em despesas financeiras em 2027 e R$ 3,1 bi em remuneração já anunciada (Investor Day)",
+    "23/12/2026: JCP de R$ 0,4655 por ação, ex em 04/01/2027 e pagamento em 15/12/2027 (Visno Invest)",
+    "04/11/2026: o 3T26 teve R$ 379 mi de recuperação tributária, que não se repete todo trimestre"
+   ],
    "pos": [],
    "neg": [],
-   "ev": [],
-   "olhar": [],
+   "ev": [
+    [
+     "01/01/2027",
+     "Desconto federal na gasolina cai de R$ 0,89 para R$ 0,79 por litro nas refinarias, até 31/01/2027 (Decreto 13.226, via Correio Braziliense)."
+    ],
+    [
+     "01/01/2027",
+     "Petrobras reduziu em 20,9% o preço médio do querosene de aviação vendido às distribuidoras (Brasil 247)."
+    ]
+   ],
+   "olhar": [
+    "Margem por metro cúbico de diesel e gasolina",
+    "Ganho ou perda de estoque com a mudança de preços e de impostos",
+    "Despesa financeira contra a meta de queda de R$ 1 bi no ano",
+    "Capital de giro com o petróleo mais caro"
+   ],
    "r4t26": [],
    "ref": "06/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -199,15 +371,29 @@
    "n": "Ultrapar",
    "setor": "Combustíveis, gás e logística",
    "base": {
-    "p": null,
+    "p": 33.1,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "24/12/2026: subvenção de R$ 2,12 por litro ao diesel renovada por 30 dias, de 27/12/2026 a 25/01/2027 (Portaria 3.832 da Fazenda, via Agora RN)",
+    "01/11/2026: Confaz aprovou ICMS maior a partir de 01/02/2027: gasolina de R$ 1,57 para R$ 1,64 e diesel de R$ 1,17 para R$ 1,30 por litro (Diário do Grande ABC)",
+    "Dezembro/2026: conversas para vender fatia da Ipiranga à Couche-Tard esfriaram, sem oferta firme (Estadão)"
+   ],
    "pos": [],
    "neg": [],
-   "ev": [],
-   "olhar": [],
+   "ev": [
+    [
+     "01/01/2027",
+     "Desconto federal na gasolina cai de R$ 0,89 para R$ 0,79 por litro nas refinarias, até 31/01/2027 (Decreto 13.226, via Correio Braziliense)."
+    ]
+   ],
+   "olhar": [
+    "Margem da Ipiranga por metro cúbico",
+    "Volume de diesel e importação",
+    "Ganho ou perda de estoque",
+    "Dívida líquida e capex de 2027"
+   ],
    "r4t26": [],
    "ref": "06/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -218,15 +404,32 @@
    "n": "Vale",
    "setor": "Mineração",
    "base": {
-    "p": null,
+    "p": 54.06,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "31/12/2026: minério em Dalian a 606,5 iuanes, menor fechamento desde novembro/2022 (JRJ, SMM); em novembro, a média foi de US$ 90,6 por tonelada, contra US$ 102,9 no 1T26 (Banco Mundial)",
+    "01/12/2026: guidance de 325 a 340 Mt de minério em 2027, depois de cerca de 335 Mt em 2026 (Vale Day, InfoMoney)",
+    "01/12/2026: problemas em três minas tiraram cerca de 7 Mt da produção de 2026 (Valor)",
+    "19/12/2026: STF marcou para 25/01/2027 audiência sobre a reparação de Brumadinho (ADPF 1.314, via brapi)",
+    "Ptax média de R$ 5,49 no 4T26 e de R$ 5,26 no 1T26; fechou 2026 em R$ 5,6768 (Banco Central)"
+   ],
    "pos": [],
    "neg": [],
-   "ev": [],
-   "olhar": [],
+   "ev": [
+    [
+     "01/01/2027",
+     "EUA passam a cobrar tarifa de 15% sobre o cobre importado; o cobre subiu 10,14% em Nova York em 31/12/2026 (Strategitz). Efeito na Vale a confirmar."
+    ]
+   ],
+   "olhar": [
+    "Preço realizado do minério contra os US$ 102,9 por tonelada de média do 1T26",
+    "Produção e vendas do 1T27 (relatório de abril)",
+    "Custo C1, frete e dólar",
+    "Cobre e níquel: preço e volume",
+    "Dívida líquida expandida (US$ 16,4 bi no 3T26) e recompra"
+   ],
    "r4t26": [],
    "ref": "28/04/2026, após o fechamento",
    "data_confirmada": "28/04/2027",
@@ -237,15 +440,25 @@
    "n": "Ambev",
    "setor": "Bebidas",
    "base": {
-    "p": null,
+    "p": 15.03,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "30/12/2026: pagou cerca de R$ 8,2 bi em proventos, o que reduz o caixa no começo do trimestre (Ativo Virtual)",
+    "29/10/2026: volume de cerveja no Brasil cresceu só 0,5% no 3T26",
+    "3T26: recompra de até 190 mi de ações aprovada, cerca de R$ 2,9 bi",
+    "Ptax média de R$ 5,49 no 4T26 e de R$ 5,26 no 1T26; fechou 2026 em R$ 5,6768 (Banco Central); pesa no custo de alumínio e cevada"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Volume de cerveja no Brasil no verão e no Carnaval (09/02/2027)",
+    "Custo por hectolitro com o dólar mais alto",
+    "Receita por hectolitro",
+    "Resultado financeiro depois do pagamento de proventos"
+   ],
    "r4t26": [],
    "ref": "05/05/2026, antes da abertura",
    "data_confirmada": null,
@@ -256,15 +469,24 @@
    "n": "M. Dias Branco",
    "setor": "Alimentos",
    "base": {
-    "p": null,
+    "p": 15.38,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "18/12/2026: dividendo mensal de R$ 0,03 por ação em 2027; a primeira parcela tem data-com em 21/01 e pagamento em 29/01 (Visno Invest)",
+    "13/11/2026: no 3T26 o volume subiu 2,1%, mas o preço médio caiu 3,6% e a margem EBITDA foi de 9,3%",
+    "Ptax média de R$ 5,49 no 4T26 e de R$ 5,26 no 1T26; fechou 2026 em R$ 5,6768 (Banco Central); pesa no trigo importado"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Preço médio e mix contra o volume",
+    "Custo do trigo em reais",
+    "Margem bruta (32,9% no 3T26)",
+    "Geração de caixa e capex"
+   ],
    "r4t26": [],
    "ref": "07/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -275,15 +497,25 @@
    "n": "Randoncorp",
    "setor": "Implementos e autopeças",
    "base": {
-    "p": null,
+    "p": 3.81,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "21/12/2026: receita de novembro de R$ 1.118,2 mi (+4,1%); foi o último informe mensal, a empresa deixa de divulgar a receita mensal em 2027 (Visno Invest)",
+    "4T26: fim do programa Move Brasil, que puxou as vendas de caminhões e implementos",
+    "12/11/2026: perdas de R$ 32 mi na Addiante e alavancagem de 2,54x no 3T26 (limite de 3,5x)",
+    "30/12/2026: DI jan/31 a 13,355%, depois de passar de 15% em novembro (Estadão/Jornal de Brasília)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Pedidos de implementos e caminhões depois do fim do Move Brasil",
+    "Margem EBITDA (12,7% no 3T26)",
+    "Alavancagem e despesa financeira",
+    "Resultado da Addiante"
+   ],
    "r4t26": [],
    "ref": "a confirmar",
    "data_confirmada": "06/05/2027",
@@ -294,15 +526,24 @@
    "n": "C&A",
    "setor": "Varejo de moda",
    "base": {
-    "p": null,
+    "p": 6.89,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "17/12/2026: JCP de R$ 252 mi (R$ 0,8512 por ação), com pagamento em 2027, sem data definida (aviso na CVM)",
+    "04/11/2026: vendas em mesmas lojas subiram só 1% no 3T26, e o lucro ajustado caiu 23,3%",
+    "28/12/2026: inadimplência total recorde de 5,2% em novembro (pessoa física 6,3%) e spread do crédito livre de 36,4 p.p., maior desde 2017 (Banco Central, via Times Brasil)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Vendas em mesmas lojas",
+    "Margem bruta de vestuário",
+    "Inadimplência do C&A Pay",
+    "Capital de giro e caixa depois do JCP"
+   ],
    "r4t26": [],
    "ref": "05/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -313,15 +554,33 @@
    "n": "PRIO",
    "setor": "Petróleo",
    "base": {
-    "p": null,
+    "p": 59.91,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "23/12/2026: ANP aprovou a compra dos 20% finais de Peregrino e Pitangola, da Equinor; falta a garantia de descomissionamento, e a conclusão é esperada até o 1T27 (Portal Viu)",
+    "24/12/2026: imposto de exportação de 12% renovado por 60 dias, de 01/01/2027 até o fim de fevereiro (Resolução Gecex 1.012, via Melhor Investimento)",
+    "23/12/2026: dividendos de R$ 1,15 bi (cerca de R$ 1,46 por ação), ex em 04/01/2027 e pagamento em 21/01/2027, e recompra de até 74,3 mi de ações (InfoMoney)",
+    "08/12/2026: plano de 2027 com 9 poços, cinco deles em Peregrino (PRIO Day)",
+    "03/12/2026: produção de novembro de 192.991 barris de óleo equivalente por dia (outubro: 196.375)"
+   ],
    "pos": [],
-   "neg": [],
-   "ev": [],
-   "olhar": [],
+   "neg": [
+    "01/01/2027: imposto de 12% sobre a exportação de petróleo segue até o fim de fevereiro; em 2026 a cobrança só começou em março (Resolução Gecex 1.012, via Melhor Investimento)"
+   ],
+   "ev": [
+    [
+     "01/01/2027",
+     "Começa novo período de 60 dias do imposto de 12% sobre a exportação de petróleo (Resolução Gecex 1.012, via Melhor Investimento)."
+    ]
+   ],
+   "olhar": [
+    "Produção e vendas mensais, com Peregrino a 100%",
+    "Brent médio contra os US$ 80,2 do 1T26 (EIA, à vista)",
+    "Imposto de exportação de 12%: renovação depois de fevereiro",
+    "Custo de extração e dívida líquida depois da compra e dos dividendos"
+   ],
    "r4t26": [],
    "ref": "05/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -332,15 +591,43 @@
    "n": "Petrobras",
    "setor": "Petróleo (estatal)",
    "base": {
-    "p": null,
+    "p": 41.8,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "24/12/2026: subvenção de R$ 2,12 por litro ao diesel renovada por 30 dias, de 27/12/2026 a 25/01/2027 (Portaria 3.832 da Fazenda, via Agora RN)",
+    "22/12/2026: apuração da estratégia comercial de gasolina e diesel estendida até 30/06/2027, sem reajuste anunciado (fato relevante)",
+    "24/12/2026: imposto de exportação de 12% renovado por 60 dias, a partir de 01/01/2027 (Resolução Gecex 1.012, via Melhor Investimento)",
+    "23/12/2026: voltou a ter 100% de Tartaruga Verde e do Módulo III de Espadarte (comunicado na CVM)",
+    "22/12/2026: proventos do 3T26 de R$ 1,1873 por ação, pagos em 22/02 e 22/03/2027 (Visno Invest)"
+   ],
    "pos": [],
-   "neg": [],
-   "ev": [],
-   "olhar": [],
+   "neg": [
+    "01/01/2027: imposto de 12% sobre a exportação de petróleo segue até o fim de fevereiro; em 2026 a cobrança só começou em março (Resolução Gecex 1.012, via Melhor Investimento)",
+    "01/01/2027: preço médio do querosene de aviação às distribuidoras cai 20,9%, R$ 1,41 por litro (Brasil 247)"
+   ],
+   "ev": [
+    [
+     "01/01/2027",
+     "Reduziu em 20,9% o preço médio do querosene de aviação às distribuidoras, R$ 1,41 por litro a menos que em dezembro (Brasil 247)."
+    ],
+    [
+     "01/01/2027",
+     "Começa novo período de 60 dias do imposto de 12% sobre a exportação de petróleo (Resolução Gecex 1.012, via Melhor Investimento)."
+    ],
+    [
+     "01/01/2027",
+     "Desconto federal na gasolina cai de R$ 0,89 para R$ 0,79 por litro nas refinarias, até 31/01/2027 (Decreto 13.226, via Correio Braziliense)."
+    ]
+   ],
+   "olhar": [
+    "Brent médio contra os US$ 80,2 do 1T26 (EIA, à vista)",
+    "Preço do diesel e da gasolina contra o mercado externo; em 18/12/2026 o diesel estava cerca de R$ 2,13 por litro abaixo (Abicom)",
+    "Recebimento das subvenções (cerca de R$ 28 bi acumulados em 2026)",
+    "Produção do pré-sal: Búzios, com a P-82, e Mero",
+    "Imposto de exportação de 12% e dividendos"
+   ],
    "r4t26": [],
    "ref": "11/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -351,15 +638,25 @@
    "n": "Suzano",
    "setor": "Celulose (exportadora)",
    "base": {
-    "p": null,
+    "p": 48.69,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "01/12/2026: reajuste da celulose para dezembro de US$ 20 por tonelada na China, US$ 30 no resto da Ásia e US$ 50 nas Américas e na Europa",
+    "17/12/2026: capex de 2027 de R$ 10 bi, 11,5% abaixo do de 2026, com dólar de R$ 5,45 na conta (fato relevante)",
+    "26/11/2026: tarifa de importação do papel cutsize subiu de 14,4% para 25% por 12 meses (Gecex, via Reuters)",
+    "Ptax média de R$ 5,49 no 4T26 e de R$ 5,26 no 1T26; fechou 2026 em R$ 5,6768 (Banco Central)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Preço da celulose de fibra curta na China e na Europa",
+    "Dólar médio contra os R$ 5,26 do 1T26",
+    "Volume vendido e custo caixa de produção",
+    "Dívida líquida em dólar (3,7x o EBITDA no 3T26)"
+   ],
    "r4t26": [],
    "ref": "29/04/2026, após o fechamento",
    "data_confirmada": null,
@@ -370,15 +667,25 @@
    "n": "Embraer",
    "setor": "Aeronaves (exportadora)",
    "base": {
-    "p": null,
+    "p": 114.98,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "30/12/2026: terminou a consulta dos EUA sobre a tarifa adicional de 10% em aviões do Brasil; audiência em 14/01/2027 e decisão depois (TV Sim Brasil)",
+    "23/10/2026: carteira de pedidos recorde de US$ 35,7 bi no 3T26",
+    "10/12/2026: JCP de R$ 0,1489 por ação, com pagamento em 24/05/2027 (Visno Invest)",
+    "Ptax média de R$ 5,49 no 4T26 e de R$ 5,26 no 1T26; fechou 2026 em R$ 5,6768 (Banco Central)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Entregas do 1T27 contra as do 1T26",
+    "Decisão dos EUA sobre a tarifa de 10%; a América do Norte gerou 58,6% da receita de janeiro a setembro de 2026",
+    "Guidance de 2027",
+    "Margem operacional e consumo de caixa"
+   ],
    "r4t26": [],
    "ref": "08/05/2026, antes da abertura",
    "data_confirmada": null,
@@ -389,15 +696,27 @@
    "n": "CSN",
    "setor": "Siderurgia e mineração",
    "base": {
-    "p": null,
+    "p": 3.19,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "30/12/2026: contrato de venda de ações da CSN Cimentos a um fundo, com R$ 5,53 bi à vista e até R$ 200 mi em janeiro/2027, para quitar 80% do empréstimo-ponte de US$ 960 mi (fato relevante, via Suno)",
+    "23/12/2026: venda da SWT, na Alemanha, à Megasa por valor da firma de € 550 mi; depende de aprovação regulatória (fato relevante)",
+    "23/12/2026: S&P rebaixou a CSN para CCC+ e a Fitch para CCC (InfoMoney/Reuters)",
+    "3T26: dívida líquida de R$ 44,9 bi e alavancagem de 4,23x",
+    "02/12/2026: antidumping de até US$ 530 por tonelada, por 5 anos, no laminado a quente da China (Resolução Gecex 988)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Dívida líquida e alavancagem depois do dinheiro da CSN Cimentos",
+    "Fechamento das vendas da CSN Cimentos à Huaxin e da SWT",
+    "Despesa financeira e dólar sobre a dívida",
+    "Preço do aço com o antidumping",
+    "Resultado da mineração com o minério em queda"
+   ],
    "r4t26": [],
    "ref": "06/05/2026 ou 13/05/2026 (fontes divergem)",
    "data_confirmada": null,
@@ -408,15 +727,25 @@
    "n": "CSN Mineração",
    "setor": "Minério de ferro",
    "base": {
-    "p": null,
+    "p": 4.91,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "31/12/2026: minério em Dalian a 606,5 iuanes, menor fechamento desde novembro/2022 (JRJ, SMM); em novembro, a média foi de US$ 90,6 por tonelada, contra US$ 102,9 no 1T26 (Banco Mundial)",
+    "29/09/2026: meta de produção de 2026 cortada para 39 a 41 Mt",
+    "3T26: prejuízo de R$ 356 mi",
+    "01/12/2026: Otto Levy Reis, diretor de Investimentos, sai para presidir a Cemig a partir de 06/01/2027 (TradeMap)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Preço realizado do minério contra os US$ 102,9 por tonelada de média do 1T26",
+    "Volume vendido e meta de produção de 2027",
+    "Ajuste de preços provisórios e hedge",
+    "Notícias da controladora CSN"
+   ],
    "r4t26": [],
    "ref": "06/05/2026 ou 13/05/2026 (fontes divergem)",
    "data_confirmada": null,
@@ -427,15 +756,26 @@
    "n": "MBRF (Marfrig + BRF)",
    "setor": "Proteínas",
    "base": {
-    "p": null,
+    "p": 20.01,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "30/12/2026: subiu 7,93% no último pregão do ano, depois de relatório do JPMorgan sobre o setor (notícia de fluxo; InfoMoney)",
+    "09/12/2026: USDA e DOJ abriram revisão da National Beef pela lei de 1921; sem conclusão (a empresa diz cumprir as leis)",
+    "22/10/2026: China suspendeu a compra de carne da planta de Promissão (SP)",
+    "18/11/2026: financiamento de até US$ 535 mi renegociado, com adesão até 31/12/2026; resultado final a confirmar",
+    "Ptax média de R$ 5,49 no 4T26 e de R$ 5,26 no 1T26; fechou 2026 em R$ 5,6768 (Banco Central)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Margem da National Beef, nos EUA",
+    "Exportação de frango e de carne bovina, e a cota da China",
+    "Dívida líquida (R$ 51,4 bi no Fundamentus) e despesa financeira",
+    "Sinergias da fusão"
+   ],
    "r4t26": [],
    "ref": "14/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -446,15 +786,24 @@
    "n": "Taesa",
    "setor": "Transmissão de energia",
    "base": {
-    "p": null,
+    "p": 39.11,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "18/12/2026: incorporação da subsidiária Ananaí Transmissora, com efeito a partir de 30/12/2026 e sem emissão de ações (Visno Invest)",
+    "26/11/2026: próximo provento, de R$ 1,0561 por unit, será pago em 27/01/2027",
+    "11/11/2026: alavancagem subiu de 4,2x para 4,7x no 3T26, com EBITDA regulatório de R$ 687,2 mi"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Receita regulatória e novos projetos em operação",
+    "Alavancagem e custo da dívida (CDI e IPCA)",
+    "IPCA e IGP-M: o IGP-M fechou 2026 em 6,73%",
+    "Proventos"
+   ],
    "r4t26": [],
    "ref": "06/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -465,15 +814,25 @@
    "n": "Gerdau",
    "setor": "Siderurgia (Brasil e EUA)",
    "base": {
-    "p": null,
+    "p": 25.41,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "02/12/2026: antidumping de até US$ 530 por tonelada, por 5 anos, no laminado a quente da China (Resolução Gecex 988)",
+    "16/12/2026: antidumping de até 5 anos no fio-máquina da China e da Rússia favorece os aços longos (Gecex)",
+    "01/12/2026: capex de 2027 aprovado em R$ 4,2 bi, contra R$ 4,4 bi em 2026 (TradeMap)",
+    "Ptax média de R$ 5,49 no 4T26 e de R$ 5,26 no 1T26; fechou 2026 em R$ 5,6768 (Banco Central)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Resultado da América do Norte em reais",
+    "Preço e volume de aços longos no Brasil",
+    "Importação de aço depois do antidumping",
+    "Capex contra os R$ 4,2 bi aprovados para 2027"
+   ],
    "r4t26": [],
    "ref": "27/04/2026, após o fechamento",
    "data_confirmada": null,
@@ -484,15 +843,29 @@
    "n": "WEG",
    "setor": "Bens de capital (exportadora)",
    "base": {
-    "p": null,
+    "p": 47.27,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "16/12/2026: JCP de R$ 367,5 mi (R$ 0,0876 por ação), com pagamento em 10/03/2027 (Visno Invest)",
+    "22/10/2026: troca no comando da área de Energia marcada para 01/01/2027 (InfoMoney)",
+    "Ptax média de R$ 5,49 no 4T26 e de R$ 5,26 no 1T26; fechou 2026 em R$ 5,6768 (Banco Central); pesa na receita externa em reais"
+   ],
    "pos": [],
    "neg": [],
-   "ev": [],
-   "olhar": [],
+   "ev": [
+    [
+     "01/01/2027",
+     "Paulo Leonardo da Silva Sinoti assume a vice-presidência de Energia no lugar de João Paulo Gualberto da Silva, que saiu em 31/12/2026 depois de 37 anos na empresa (anunciado em 22/10/2026, InfoMoney)."
+    ]
+   ],
+   "olhar": [
+    "Receita externa em reais",
+    "Margem EBITDA e custo do cobre, com a tarifa de 15% dos EUA",
+    "Transformadores e energia: carteira de pedidos",
+    "Demanda industrial no Brasil"
+   ],
    "r4t26": [],
    "ref": "29/04/2026, antes da abertura",
    "data_confirmada": null,
@@ -503,15 +876,25 @@
    "n": "Localiza",
    "setor": "Locação de veículos",
    "base": {
-    "p": null,
+    "p": 28.11,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "21/12/2026: preços anunciados de seminovos caíram 1,4% em dezembro e 0,9% em novembro (levantamento do Bradesco BBI, via brapi)",
+    "01/12/2026: tabela Fipe mostrou depreciação de 20,4% no primeiro ano do carro novo (InfoMoney)",
+    "21/12/2026: JCP de R$ 632,7 mi (R$ 0,581 por ação), com pagamento em 17/02/2027 (Visno Invest)",
+    "30/12/2026: DI jan/31 a 13,355%, depois de passar de 15% em novembro (Estadão/Jornal de Brasília)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Depreciação por carro e preço de seminovos",
+    "Diária média e ocupação na alta temporada de verão",
+    "Volume de venda de seminovos",
+    "Despesa financeira com a Selic em 13,75%"
+   ],
    "r4t26": [],
    "ref": "07/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -522,15 +905,33 @@
    "n": "Sabesp",
    "setor": "Saneamento",
    "base": {
-    "p": null,
+    "p": 27.67,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
-   "pos": [],
+   "tri": 0.0,
+   "vem": [
+    "01/12/2026: Arsesp autorizou reajuste médio de 6,2% a partir de 01/01/2027; a empresa calcula alta de 21,6% na tarifa de equilíbrio, com a diferença coberta pelo fundo estadual Fausp (TradeMap)",
+    "23/12/2026: cumpriu as metas de 2024 a 2026 do Fator-U do contrato da URAE-1 (IstoÉ Dinheiro)",
+    "14/12/2026: recompra de até 17,8 mi de ações em 18 meses",
+    "21/12/2026: EMAE, controlada da Sabesp, fechou o capital e foi incorporada com troca por ações SBSP3 (brapi)",
+    "29/12/2026: liminares sobre falta de água em Taubaté, Santos, Itapeva e São José dos Campos (Agência Brasil)"
+   ],
+   "pos": [
+    "01/01/2027: tarifa média sobe 6,2%, equivalente a alta de 21,6% na tarifa de equilíbrio pela conta da empresa, com a diferença coberta pelo Fausp (Arsesp, via TradeMap)"
+   ],
    "neg": [],
-   "ev": [],
-   "olhar": [],
+   "ev": [
+    [
+     "01/01/2027",
+     "Entra em vigor o reajuste médio de 6,2% nas tarifas, autorizado pela Arsesp em 01/12/2026 (TradeMap)."
+    ]
+   ],
+   "olhar": [
+    "Receita com a tarifa nova desde 01/01/2027",
+    "Como a cobertura do Fausp aparece no balanço",
+    "Custos de pessoal, energia e inadimplência",
+    "Capex da universalização e dívida líquida"
+   ],
    "r4t26": [],
    "ref": "07/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -541,15 +942,24 @@
    "n": "Lojas Renner",
    "setor": "Varejo de moda",
    "base": {
-    "p": null,
+    "p": 8.58,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "17/12/2026: JCP de R$ 233,95 mi (R$ 0,2485 por ação), pago a partir de 12/01/2027 (aviso na CVM)",
+    "05/11/2026: retirou as projeções de 2026 e de 2027 a 2030; vendas em mesmas lojas caíram 2,5% no 3T26",
+    "28/12/2026: inadimplência total recorde de 5,2% em novembro (pessoa física 6,3%) e spread do crédito livre de 36,4 p.p., maior desde 2017 (Banco Central, via Times Brasil)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Vendas em mesmas lojas",
+    "Margem bruta do varejo e remarcações depois do Natal",
+    "Perdas de crédito da financeira",
+    "Se a empresa volta a dar projeções"
+   ],
    "r4t26": [],
    "ref": "07/05/2026, após o fechamento",
    "data_confirmada": null,
@@ -560,15 +970,26 @@
    "n": "Usiminas",
    "setor": "Siderurgia e mineração",
    "base": {
-    "p": null,
+    "p": 4.63,
     "dt": "30/12/2026"
    },
-   "tri": null,
-   "vem": [],
+   "tri": 0.0,
+   "vem": [
+    "02/12/2026: antidumping de até US$ 530 por tonelada, por 5 anos, no laminado a quente da China (Resolução Gecex 988)",
+    "31/12/2026: minério em Dalian a 606,5 iuanes, menor fechamento desde novembro/2022 (JRJ, SMM); em novembro, a média foi de US$ 90,6 por tonelada, contra US$ 102,9 no 1T26 (Banco Mundial)",
+    "30/10/2026: margem EBITDA da siderurgia de 9,6% no 3T26",
+    "25/11/2026: resgate antecipado de R$ 400 mi em debêntures, que reduz a dívida bruta",
+    "15/12/2026: Kopernik chegou a 5,12% das ações preferenciais (comunicado)"
+   ],
    "pos": [],
    "neg": [],
    "ev": [],
-   "olhar": [],
+   "olhar": [
+    "Preço do aço plano depois do antidumping",
+    "Volume e preço da mineração",
+    "Custo de placa, carvão e dólar",
+    "Importação de aço e volume no mercado interno"
+   ],
    "r4t26": [],
    "ref": "24/04/2026, antes da abertura",
    "data_confirmada": null,
