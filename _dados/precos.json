@@ -1,48 +1,48 @@
 {
- "gerado": "2027-01-01T06:40-03:00",
- "referencia": "fechamento de 30/12/2026 (B3: último pregão de 2026; a B3 volta em 04/01) e de 31/12/2026 (Nova York, Brent e Dalian; todas as bolsas fechadas hoje, 1º/01)",
+ "gerado": "2027-01-02T06:50-03:00",
+ "referencia": "fechamento de 30/12/2026 (B3: último pregão de 2026; a B3 volta em 04/01) e de 31/12/2026 (Nova York, Brent e Dalian; bolsas fechadas em 1º/01 e no fim de semana)",
  "cotacoes": [
   {
    "k": "Ibovespa",
    "v": "168.104",
    "var": -0.07,
    "dt": "fech. 30/12",
-   "fonte": "B3 via Suno e GPS Brasília (168.104,04 pontos, −0,07%); jornal Trader de Araque de 31/12"
+   "fonte": "B3 via Suno e GPS Brasília (168.104,04 pontos, −0,07%); jornal Trader de Araque de 02/01"
   },
   {
    "k": "Dólar",
    "v": "R$ 5,730",
    "var": 0.92,
    "dt": "fech. 30/12",
-   "fonte": "GPS Brasília, O Povo/Estadão e Campo Grande News (R$ 5,7300, +0,92%); jornal Trader de Araque de 31/12"
+   "fonte": "GPS Brasília, O Povo/Estadão e Gazeta Mercantil (R$ 5,7300, +0,92%); jornal Trader de Araque de 02/01"
   },
   {
    "k": "S&P 500",
    "v": "7.266",
    "var": -0.9,
    "dt": "fech. 31/12",
-   "fonte": "News Daily About eQuities (7.265,61), CEO Economy e Swingfolio (−0,90%); jornal Trader de Araque de 01/01"
+   "fonte": "Reuters via MarketScreener (7.265,61), CEO Economy e Cryptoticker (7.266, −0,9%); jornal Trader de Araque de 02/01"
   },
   {
    "k": "Brent",
    "v": "US$ 90,33",
    "var": 7.13,
    "dt": "fech. 31/12",
-   "fonte": "Edge Consultancy (contrato de março, +7,1%), Global Oil Shock e Tilt (US$ 90,33); jornal Trader de Araque de 01/01"
+   "fonte": "Edge Consultancy (contrato de março, +7,13%) e Vietnam.vn via Time News (US$ 90,33, +7,1%); jornal Trader de Araque de 02/01. A ICE reabre domingo (03/01), por volta das 20h"
   },
   {
    "k": "Bitcoin",
-   "v": "US$ 49.430",
-   "var": -2.73,
-   "dt": "01/01 6h24",
-   "fonte": "Coinpaprika (6h24 de Brasília)"
+   "v": "US$ 46.988",
+   "var": -5.09,
+   "dt": "02/01 6h24",
+   "fonte": "Coinpaprika (6h24 de Brasília); CoinGecko no mesmo horário: US$ 46.984"
   },
   {
    "k": "Minério",
    "v": "606,5 iuanes",
    "var": -0.08,
    "dt": "Dalian 31/12",
-   "fonte": "Jinrongjie/JRJ (contrato mais negociado, maio/27, I2705: 606,5 iuanes, −0,08%) e SMM (31/12); jornal Trader de Araque de 01/01. Dalian fechada em 1º/01 (Ano-Novo); mínima desde novembro de 2022"
+   "fonte": "Jinrongjie/JRJ (contrato mais negociado, maio/27, I2705: 606,5 iuanes, −0,08%) e SMM (31/12); jornal Trader de Araque de 02/01. Dalian fechada no feriado de Ano-Novo e no fim de semana; mínima desde novembro de 2022"
   }
  ],
  "acoes": {
