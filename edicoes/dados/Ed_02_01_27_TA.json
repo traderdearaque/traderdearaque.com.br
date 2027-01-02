@@ -1,0 +1,169 @@
+{
+ "versao": 1,
+ "codigo": "Ed_02_01_27_TA",
+ "manchete": "EUA e Israel voltam a bombardear o Irã no feriado, e o petróleo reabre domingo sob ameaça aos terminais do Golfo; na semana curta, Ibovespa sobe 0,67%, Wall Street cai 2,22% e o bitcoin perde os US$ 47 mil",
+ "linha_fina": "Em três pregões, o Ibovespa subiu 0,67%, a 168.104 pontos, e fechou 2026 com alta de 4,33%, enquanto o dólar ganhou 1,46% na semana, a R$ 5,73.",
+ "bom_dia": "Três pregões, um Réveillon e uma guerra recomeçando no feriado: a semana coube em oito páginas, mas foi por pouco.",
+ "nota_editor": "edição de sábado, “A semana que passou”. B3 com o fechamento de quarta (30/12); Nova York, Europa e petróleo com o de quinta (31/12); semana contra o último fechamento da anterior; Bitcoin lido às 5h de hoje (Brasília).",
+ "ligado": [
+  "<b>Guerra volta ao Irã e ameaça o petróleo do Golfo:</b> na sexta (01/01), EUA e Israel atacaram alvos militares e nucleares no Irã, e a Guarda Revolucionária proibiu petroleiros nos terminais do Golfo a partir das 10h30 de hoje (Reuters, IRIB). O que observar: o Brent na reabertura, domingo às 20h, e Petrobras e PRIO na segunda.",
+  "<b>Bitcoin cai 5,32% em 24 horas:</b> US$ 46.730,97 às 5h, com US$ 465 milhões em posições alavancadas liquidadas em 24 horas (CoinGlass). O que observar: o suporte de US$ 45.697 (fechamento de 14/12); perdendo, o próximo é US$ 44.234."
+ ],
+ "ligado_curto": [
+  "Guerra volta ao Irã e ameaça o petróleo do Golfo",
+  "Bitcoin cai 5,32% em 24 horas"
+ ],
+ "cotacoes": [
+  {
+   "k": "Ibovespa",
+   "v": "168.104",
+   "var": "▲ 0,67% na semana",
+   "cls": "up",
+   "obs": "fech. 30/12 · 2026: +4,33%"
+  },
+  {
+   "k": "Dólar",
+   "v": "R$ 5,730",
+   "var": "▲ 1,46% na semana",
+   "cls": "dn",
+   "obs": "fech. 30/12 · 2026: +4,39%"
+  },
+  {
+   "k": "Selic",
+   "v": "13,75%",
+   "var": "mantida em 9/12",
+   "cls": "fl",
+   "obs": "Próx. Copom: 26–27/01"
+  },
+  {
+   "k": "DI jan/28",
+   "v": "13,36%",
+   "var": "▼ 0,18 p.p. na semana",
+   "cls": "up",
+   "obs": "fech. 30/12; 23/12: 13,540%"
+  },
+  {
+   "k": "IPCA 12 meses",
+   "v": "4,82%",
+   "var": "acima do teto de 4,5%",
+   "cls": "dn",
+   "obs": "IPCA de dez.: 12/01"
+  },
+  {
+   "k": "Fed funds",
+   "v": "4,00–4,25%",
+   "var": "ata: “quase todos” veem alta",
+   "cls": "dn",
+   "obs": "Próx. Fed: 27/01"
+  },
+  {
+   "k": "S&P 500",
+   "v": "7.266",
+   "var": "▼ 2,22% na semana",
+   "cls": "dn",
+   "obs": "fech. 31/12 · 2026: +6,14%"
+  },
+  {
+   "k": "Nasdaq",
+   "v": "24.493",
+   "var": "▼ 2,76% na semana",
+   "cls": "dn",
+   "obs": "fech. 31/12 · 2026: +5,38%"
+  },
+  {
+   "k": "Dow Jones",
+   "v": "49.521",
+   "var": "▼ 2,02% na semana",
+   "cls": "dn",
+   "obs": "fech. 31/12 · 2026: +3,03%"
+  },
+  {
+   "k": "T-Note 10 anos",
+   "v": "5,21%",
+   "var": "▲ 0,18 p.p. na semana",
+   "cls": "dn",
+   "obs": "fech. 31/12; 24/12: 5,03%"
+  },
+  {
+   "k": "Petróleo Brent",
+   "v": "US$ 90,33",
+   "var": "▲ 7,13% em 31/12 (mar.)",
+   "cls": "up",
+   "obs": "reabre domingo, 20h"
+  },
+  {
+   "k": "Bitcoin",
+   "v": "US$ 46.731",
+   "var": "▼ 5,32% (24h)",
+   "cls": "dn",
+   "obs": "5h de hoje · 7 dias: −5,02%"
+  }
+ ],
+ "gatilhos": [
+  {
+   "tema": "Vale e minério",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "PMI RatingDog da China, domingo 03/01 às 22h45, e reabertura da B3, segunda 04/01 (antes da abertura das 10h)",
+   "texto": "Vale e minério Viés: baixa leve PMI RatingDog da China, domingo 03/01 às 22h45, e reabertura da B3, segunda 04/01 (antes da abertura das 10h) Gatilho: o PMI privado da China sai antes da reabertura da B3, com o minério na menor marca em mais de quatro anos. Dalian: maio fechou 31/12 a 606,5 iuanes, mínima desde novembro de 2022, e caiu 3,04% na semana (JRJ, SMM). China: PMI oficial da indústria em 49,5 em dezembro (Xinhua). A ação: R$ 54,06 em 30/12, queda de 1,89% na semana (Suno; cálculo do jornal). Viés do Araque (opinião): baixa leve para VALE3 na primeira semana de 2027, convicção baixa: siderúrgica chinesa produzindo menos e investidor global vendendo risco. Risco do contrário: estímulo chinês no começo do ano ou PMI forte no domingo. Muda de ideia se: Dalian voltar acima de 625 iuanes. Posição: fora. Conferência: acerta se VALE3 fechar sexta, 08/01, último pregão da semana, abaixo de R$ 54,06 (fechamento de 30/12). Tirada do Araque O minério já estava na mínima de quatro anos antes da guerra, e agora ainda divide a manchete com o petróleo. É o filho do meio das commodities: ninguém lembra dele nem quando ele cai da escada.",
+   "data_evento": "2027-01-04"
+  },
+  {
+   "tema": "Petrobras e o Brent",
+   "vies": [
+    "Viés: alta leve"
+   ],
+   "titulo": "Reabertura do Brent, domingo 03/01 às 20h, e da B3, segunda 04/01, às 10h",
+   "texto": "Petrobras e o Brent Viés: alta leve Reabertura do Brent, domingo 03/01 às 20h, e da B3, segunda 04/01, às 10h Gatilho: o petróleo reabre domingo à noite com os ataques ao Irã e a ameaça aos terminais do Golfo; a B3 reabre segunda. Brent: março fechou 31/12 a US$ 90,33 (+7,13%) (Edge Consultancy). A ação: PETR4 fechou 30/12 a R$ 41,80, alta de 1,85% na semana (Suno; cálculo do jornal). Viés do Araque (opinião): alta leve para PETR4 na semana, convicção média: a guerra recomeçou com o petróleo no centro. Risco do contrário: parte da alta já veio na quinta, e uma trégua rápida derrubaria o Brent. Muda de ideia se: o Brent de março voltar abaixo de US$ 84. Posição: fora. Conferência: acerta se PETR4 fechar sexta, 08/01, último pregão da semana, acima de R$ 41,80 (fechamento de 30/12). Tirada do Araque O Brent passou o fim de semana sem pregão e com notícia nova a cada hora. Domingo às 20h ele reabre como a caixa de e-mails na volta das férias: tudo acumulado e nada agradável.",
+   "data_evento": "2027-01-04"
+  },
+  {
+   "tema": "Dólar e a guerra",
+   "vies": [
+    "Viés: alta leve"
+   ],
+   "titulo": "Reabertura com a guerra, segunda 04/01, e payroll, sexta 08/01, às 10h30",
+   "texto": "Dólar e a guerra Viés: alta leve Reabertura com a guerra, segunda 04/01, e payroll, sexta 08/01, às 10h30 Gatilho: o câmbio reabre segunda depois dos ataques ao Irã; na sexta, o payroll testa o Fed que fala em subir juros. Real: dólar a R$ 5,7300 em 30/12, alta de 1,46% na semana e de 4,39% em 2026 (Gazeta Mercantil, Paranashop). Lá fora: índice do dólar a 107,50 em 31/12, máxima de 52 semanas, e T-Note a 5,21% (Closing Look, Advisor Perspectives). Viés do Araque (opinião): alta leve para o dólar na semana, convicção baixa: guerra e juro americano alto costumam tirar dinheiro de emergentes. Risco do contrário: o Brasil exporta petróleo, e a Selic de 13,75% atrai quem busca juro. Muda de ideia se: o dólar voltar abaixo de R$ 5,6476 (fechamento de 23/12). Posição: fora. Conferência: acerta se o dólar fechar sexta, 08/01, último pregão da semana, acima de R$ 5,7300 (fechamento de 30/12). Tirada do Araque O dólar subiu 1,46% numa semana de três pregões e agora encontra uma guerra recomeçada. Em semana de míssil, o real costuma ser o primeiro a pedir para sair da sala.",
+   "data_evento": "2027-01-04"
+  },
+  {
+   "tema": "Banco do Brasil",
+   "vies": [
+    "Viés: baixa leve"
+   ],
+   "titulo": "Posse do novo governo e dos ministros, terça 05/01 (durante o pregão)",
+   "texto": "Banco do Brasil Viés: baixa leve Posse do novo governo e dos ministros, terça 05/01 (durante o pregão) Gatilho: o governo toma posse terça, com Trabuco na Fazenda; a troca no BB é fato desde 29/12. Boato e fato: BBAS3 subiu no boato (08/12) e no fato (+2,54% em 29/12) e devolveu 0,67% em 30/12, a R$ 14,82 (Exame). Análise: o Citi chamou a troca de positiva, mas disse que os desafios do banco seguem os mesmos (Forbes/Reuters). Viés do Araque (opinião): baixa leve para BBAS3 na semana, convicção baixa: estatal com troca de comando costuma subir no boato e realizar no fato. Risco do contrário: discurso pró-mercado de Trabuco na posse. Muda de ideia se: a ação passar de R$ 15,19, a máxima de 30/12. Posição: fora. Conferência: acerta se BBAS3 fechar sexta, 08/01, último pregão da semana, abaixo de R$ 14,82 (fechamento de 30/12). Tirada do Araque Posse na terça, discurso e foto oficial. Em estatal, o mercado compra o boato, vende o fato e fica esperando o plano, que costuma chegar de carona com o governo seguinte.",
+   "data_evento": "2027-01-05"
+  }
+ ],
+ "palpite": "Hoje não tem pregão na B3 sábado Sábado: sem Palpite do dia. Sábado sem pregão é loja de shopping com a porta baixada: dá para olhar a vitrine do bitcoin, mas o caixa da B3 só abre segunda. Próximo pregão segunda-feira, 04/01/2027, abertura às 10h Nova York volta segunda, às 11h30 (Brasília) Petróleo ICE reabre domingo, por volta das 20h Conferência do Araque (02/01): Direção do Bitcoin (régua de 30/12: baixa leve, abaixo de US$ 48.557 na leitura de hoje, às 5h): US$ 46.730,97 às 5h (Chainlink BTC/USD, via Limitless), US$ 1.826 abaixo, acertou . Faixa do Bitcoin (régua de 01/01: de US$ 47.600 ",
+ "cripto": {
+  "titulo": "Bitcoin: a guerra pega o único mercado aberto, e o preço perde os US$ 47 mil",
+  "quadro": [
+   [
+    "Bitcoin (BTC)",
+    "Leitura"
+   ],
+   [
+    "Preço (5h de hoje)",
+    "US$ 46.731 · R$ 267.768"
+   ],
+   [
+    "Variação 24h / 7 dias / 30 dias",
+    "−5,32% · −5,02% · −20,62%"
+   ],
+   [
+    "Máxima histórica (06/10/2025)",
+    "US$ 126.173 · −62,96%"
+   ],
+   [
+    "ETFs à vista nos EUA (31/12)",
+    "saída de US$ 32,4 mi"
+   ]
+  ],
+  "texto": "Até quinta, o BTC subiu de US$ 48 mil para mais de US$ 51 mil com vendidos obrigados a recomprar. Na sexta à tarde, com Wall Street fechada, Trump anunciou o ataque ao Irã, e o bitcoin virou o único ativo de risco negociável do planeta: quem quis reduzir exposição vendeu o que dava para vender. O dia foi de US$ 49.323 na abertura a US$ 47.346 no fechamento (−4,01%), e a madrugada tocou US$ 46.375. CoinGlass, Bitcoin.com News",
+  "leitura": "Leitura gráfica: suportes em US$ 46.375 (mínima de hoje), 45.697 (fechamento de 14/12) e 44.234 (fechamento de 15/12); resistências em 47.346 (fechamento de 01/01), 48.033 (fechamento de 29/12) e 49.323 (fechamento de 2026). Tendência de curto prazo: lateral, dentro da faixa de fechamentos de dezembro (de US$ 43.018 a 50.420), agora abaixo da média de 20 dias (US$ 47.288).",
+  "vies": "Viés do Araque (opinião): neutro: o movimento de 5 dias (−4,6%) não chegou ao corte de 6,6%, embora o preço esteja abaixo da média de 20 dias (US$ 47.288). Faixa para amanhã, às 5h: de US$ 44.940 a US$ 48.520 (±3,8%). Raciocínio: a liquidação dos comprados já aconteceu em boa parte, mas o fim de semana continua com guerra e sem ETFs. Risco do contrário: ataque a terminal de petróleo pode levar o preço abaixo do piso; sinal de trégua na entrevista de Trump pode levá-lo ao teto. Nenhum palpite de direção segue aberto. Conferência: a faixa acerta se o BTC estiver entre US$ 44.940 e US$ 48.520 na leitura de domingo, 03/01/2027, às 5h (horário de Brasília)."
+ }
+}

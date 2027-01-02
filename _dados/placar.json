@@ -1,21 +1,10 @@
 {
- "atualizado": "2027-01-01",
+ "atualizado": "2027-01-02",
  "mes": "2026-12",
- "acertos": 21,
- "erros": 19,
+ "acertos": 22,
+ "erros": 20,
  "regras": "Palpite: a faixa e o viés são conferidos pelo fechamento do Ibovespa no dia da edição. Gatilho e cripto: viés de alta acerta se o ativo subir na janela definida; viés de baixa acerta se cair; neutro/fora não pontua. Placar zera no 1º dia útil de cada mês e guarda o histórico em 'historico'.",
  "pendentes": [
-  {
-   "origem": "Ed_30_12_26_TA",
-   "tipo": "cripto",
-   "categoria": "cripto",
-   "pagina": 6,
-   "ativo": "BTC",
-   "vies": "baixa leve",
-   "regra": "BTC abaixo de US$ 48.557 na leitura de sábado, 02/01/2027, às 5h (horário de Brasília); fonte e horário citados na edição",
-   "conferir_em": "2027-01-02",
-   "observacao": "BTC a US$ 48.556,60 às 5h de 30/12 (Chainlink BTC/USD via Limitless)."
-  },
   {
    "origem": "Ed_31_12_26_TA",
    "tipo": "gatilho_semana",
@@ -25,7 +14,7 @@
    "vies": "baixa leve",
    "regra": "VALE3 fecha 08/01/2027 abaixo de R$ 54,06 (fechamento de 30/12/2026)",
    "conferir_em": "2027-01-08",
-   "observacao": "Tema 'Vale e minério', semana de 04 a 08/01/2027. Dalian I2705 fechou 31/12 a 606,5 iuanes (−0,08%, JRJ), mínima desde nov/2022; PMI oficial da indústria 49,5. Referência: último fechamento antes da edição (30/12; Suno). Mantido na Ed_01_01_27_TA, sem novo pendente; Dalian fechado no feriado (último: 606,5 iuanes em 31/12); tarifa americana de 15% sobre o cobre em vigor em 01/01."
+   "observacao": "Tema 'Vale e minério', semana de 04 a 08/01/2027. Dalian I2705 fechou 31/12 a 606,5 iuanes (−0,08%, JRJ), mínima desde nov/2022; PMI oficial da indústria 49,5. Referência: último fechamento antes da edição (30/12; Suno). Mantido na Ed_01_01_27_TA, sem novo pendente; Dalian fechado no feriado (último: 606,5 iuanes em 31/12); tarifa americana de 15% sobre o cobre em vigor em 01/01. Mantido na Ed_02_01_27_TA, sem novo pendente; Dalian −3,04% na semana (625,5 em 25/12 para 606,5 em 31/12)."
   },
   {
    "origem": "Ed_31_12_26_TA",
@@ -36,7 +25,7 @@
    "vies": "alta leve",
    "regra": "PETR4 fecha 08/01/2027 acima de R$ 41,80 (fechamento de 30/12/2026)",
    "conferir_em": "2027-01-08",
-   "observacao": "Tema 'Petrobras e o Brent', semana de 04 a 08/01/2027. Trump avalia novos ataques ao Irã (Axios, NYT, 30/12); Brent mar. US$ 87,96 (+4,3%) às 5h41 de 31/12 (Euronews), depois de fechar 30/12 a US$ 84,32 (−3,28%). Referência: fechamento de 30/12 (Suno, Exame). Mantido na Ed_01_01_27_TA, sem novo pendente, convicção elevada para média; Brent mar. fechou 31/12 a US$ 90,33 (+7,13%, Edge Consultancy, Closing Look); Trump disse \"nada iminente\" sobre o Irã (The Defense Post)."
+   "observacao": "Tema 'Petrobras e o Brent', semana de 04 a 08/01/2027. Trump avalia novos ataques ao Irã (Axios, NYT, 30/12); Brent mar. US$ 87,96 (+4,3%) às 5h41 de 31/12 (Euronews), depois de fechar 30/12 a US$ 84,32 (−3,28%). Referência: fechamento de 30/12 (Suno, Exame). Mantido na Ed_01_01_27_TA, sem novo pendente, convicção elevada para média; Brent mar. fechou 31/12 a US$ 90,33 (+7,13%, Edge Consultancy, Closing Look); Trump disse \"nada iminente\" sobre o Irã (The Defense Post). Mantido na Ed_02_01_27_TA, sem novo pendente: EUA e Israel atacaram o Irã em 01/01 (Reuters, Bloomberg); a Guarda Revolucionária proibiu petroleiros nos terminais do Golfo a partir de 02/01 (IRIB via SpaceMoney); Brent reabre 03/01 às 20h."
   },
   {
    "origem": "Ed_31_12_26_TA",
@@ -47,18 +36,29 @@
    "vies": "baixa leve",
    "regra": "BBAS3 fecha 08/01/2027 abaixo de R$ 14,82 (fechamento de 30/12/2026)",
    "conferir_em": "2027-01-08",
-   "observacao": "Tema 'Banco do Brasil', semana de 04 a 08/01/2027. Hipótese: estatal com troca de comando sobe no boato e realiza no fato; fato relevante de 29/12 (Rossano Maranhão); posse do governo em 05/01. Referência: fechamento de 30/12 (Exame, Rio Times). Mantido na Ed_01_01_27_TA, sem novo pendente; posse do governo em 05/01, Trabuco assume a Fazenda na mesma semana (Correio Braziliense)."
+   "observacao": "Tema 'Banco do Brasil', semana de 04 a 08/01/2027. Hipótese: estatal com troca de comando sobe no boato e realiza no fato; fato relevante de 29/12 (Rossano Maranhão); posse do governo em 05/01. Referência: fechamento de 30/12 (Exame, Rio Times). Mantido na Ed_01_01_27_TA, sem novo pendente; posse do governo em 05/01, Trabuco assume a Fazenda na mesma semana (Correio Braziliense). Mantido na Ed_02_01_27_TA, sem novo pendente; posse em 05/01 (Rádio Senado)."
   },
   {
-   "origem": "Ed_01_01_27_TA",
+   "origem": "Ed_02_01_27_TA",
+   "tipo": "gatilho_semana",
+   "categoria": "gatilho",
+   "pagina": 7,
+   "ativo": "Dólar",
+   "vies": "alta leve",
+   "regra": "Dólar fecha 08/01/2027 acima de R$ 5,7300 (fechamento de 30/12/2026)",
+   "conferir_em": "2027-01-08",
+   "observacao": "Tema 'Dólar e a guerra', semana de 04 a 08/01/2027. EUA e Israel retomaram os ataques ao Irã em 01/01; DXY a 107,50 em 31/12 (máxima de 52 semanas); T-Note a 5,21%; ata do Fed com 'quase todos' a favor de novas altas. Referência: último fechamento antes da edição (30/12, R$ 5,7300; Gazeta Mercantil, Paranashop)."
+  },
+  {
+   "origem": "Ed_02_01_27_TA",
    "tipo": "cripto_faixa",
    "categoria": "cripto",
    "pagina": 6,
    "ativo": "BTC",
    "vies": "neutro",
-   "regra": "BTC entre US$ 47.600 e US$ 51.110 na leitura de 02/01/2027, às 5h (horário de Brasília); fonte e horário citados na edição",
-   "conferir_em": "2027-01-02",
-   "observacao": "Régua do Bitcoin (btc_regra.py): leitura de US$ 49.355,11 às 5h de 01/01 (Chainlink BTC/USD via Limitless), faixa de ±3,6%. Sinal de direção neutro (5 dias +0,2%, corte 6,2%; média de 20 dias US$ 47.432); palpite de baixa leve de 30/12 segue aberto (confere em 02/01)."
+   "regra": "BTC entre US$ 44.940 e US$ 48.520 na leitura de 03/01/2027, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2027-01-03",
+   "observacao": "Régua do Bitcoin (btc_regra.py): leitura de US$ 46.730,97 às 5h de 02/01 (Chainlink BTC/USD via Limitless), faixa de ±3,8%. Sinal de direção neutro (5 dias −4,6%, corte 6,6%; média de 20 dias US$ 47.288, preço abaixo); nenhum palpite de direção aberto."
   }
  ],
  "nao_pontuam": [
@@ -77,7 +77,8 @@
   "Ataque dos EUA a Cuba (28/12), lei americana dos chips (vira lei sem assinatura), Focus, confiança da indústria, crédito e dívida pública (28/12), petroleiro atingido perto de Khasab e carta de Vance e Bessent ao Irã, ata do Fed (30/12), IGP-M e desemprego (29/12), contas públicas e Caged (30/12) e PMI da China (30/12): sem direção ou sem data, só na agenda e no radar (Ed_28)",
   "IGP-M, desemprego e governo central (29/12), Cuba rompe relações com os EUA (28/12), petroleiros atingidos perto de Omã (28/12), Magalu e JD.com (sem data), ata do Fed (30/12), contas públicas e Caged (30/12) e PMI da China (30/12): sem direção ou sem data, só na agenda e no radar (Ed_29)",
   "Ata do Fed (30/12, 16h): alerta de volatilidade, não pontua. Banco do Brasil (troca de comando), Magalu e JD, Cuba na ONU, contas públicas e Caged (30/12) e PMI da China (30/12, 22h30): sem direção ou sem data, só na agenda e no radar (Ed_30)",
-  "Payroll (08/01), ISM e JOLTS (05/01), subscrição da Portobello (04/01 a 03/02) e desconto menor na gasolina (01/01): sem direção, só na agenda e no radar (Ed_01_01_27_TA)"
+  "Payroll (08/01), ISM e JOLTS (05/01), subscrição da Portobello (04/01 a 03/02) e desconto menor na gasolina (01/01): sem direção, só na agenda e no radar (Ed_01_01_27_TA)",
+  "Payroll (08/01), ISM e JOLTS (05/01), PMI da China (03/01) e do Brasil (04/01), posse do Congresso americano (03/01) e entrevista de Trump (02/01): sem direção, só na agenda e no calendário (Ed_02)"
  ],
  "conferidos": [
   {
@@ -604,12 +605,40 @@
    "numero_real": "BTC a US$ 49.355,11 às 5h00 de 01/01/2027 (horário de Brasília; 08h00 UTC), Chainlink BTC/USD via Limitless; US$ 24,89 abaixo do piso de US$ 49.380",
    "resultado": "erro",
    "conferido_em": "2027-01-01"
+  },
+  {
+   "origem": "Ed_30_12_26_TA",
+   "tipo": "cripto",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "baixa leve",
+   "regra": "BTC abaixo de US$ 48.557 na leitura de sábado, 02/01/2027, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2027-01-02",
+   "observacao": "BTC a US$ 48.556,60 às 5h de 30/12 (Chainlink BTC/USD via Limitless).",
+   "numero_real": "BTC a US$ 46.730,97 às 5h00 de 02/01/2027 (horário de Brasília; 08h00 UTC), Chainlink BTC/USD via Limitless; US$ 1.826 abaixo da régua de US$ 48.557 (CoinGlass: mínima de US$ 46.375,3 no dia até 06h24 UTC)",
+   "resultado": "acerto",
+   "conferido_em": "2027-01-02"
+  },
+  {
+   "origem": "Ed_01_01_27_TA",
+   "tipo": "cripto_faixa",
+   "categoria": "cripto",
+   "pagina": 6,
+   "ativo": "BTC",
+   "vies": "neutro",
+   "regra": "BTC entre US$ 47.600 e US$ 51.110 na leitura de 02/01/2027, às 5h (horário de Brasília); fonte e horário citados na edição",
+   "conferir_em": "2027-01-02",
+   "observacao": "Régua do Bitcoin (btc_regra.py): leitura de US$ 49.355,11 às 5h de 01/01 (Chainlink BTC/USD via Limitless), faixa de ±3,6%. Sinal de direção neutro (5 dias +0,2%, corte 6,2%; média de 20 dias US$ 47.432); palpite de baixa leve de 30/12 segue aberto (confere em 02/01).",
+   "numero_real": "BTC a US$ 46.730,97 às 5h00 de 02/01/2027 (horário de Brasília; 08h00 UTC), Chainlink BTC/USD via Limitless; US$ 869 abaixo do piso de US$ 47.600",
+   "resultado": "erro",
+   "conferido_em": "2027-01-02"
   }
  ],
  "historico": [],
- "aproveitamento_mes": "52,5%",
- "ultimo_resultado": "Direção do Bitcoin de 29/12: acertou · Faixa do Bitcoin de 31/12: errou",
- "comentario": "Acertei a direção do bitcoin e errei a faixa por 25 dólares: é perder o ônibus porque parou para amarrar o cadarço.",
+ "aproveitamento_mes": "52,4%",
+ "ultimo_resultado": "Direção do Bitcoin de 30/12: acertou · Faixa do Bitcoin de 01/01: errou",
+ "comentario": "Dez a sete na semana: cravei a queda do bitcoin e errei o tamanho. Eu avisei, só não avisei tanto.",
  "erratas": [
   "Ed_19_12_26_TA: dólar de 18/12 fechou a R$ 5,659 (−0,32%), não R$ 5,660 (−0,31%); máxima do Ibovespa em 18/12 foi 165.225, não 165.255 (InfoMoney e B3). Publicada na Ed_20_12_26_TA.",
   "Ed_21_12_26_TA: o Nikkei de 21/12 fechou em 61.438,76 (+1,58%), não em 60.993 (+0,84%), leitura anterior ao fechamento (Ad-hoc News, HK MoneyClub). Publicada na Ed_22_12_26_TA.",
@@ -641,11 +670,11 @@
   }
  },
  "semana_2026-12-28": {
-  "acertos": 9,
-  "erros": 6,
+  "acertos": 10,
+  "erros": 7,
   "por_tipo": {
    "cripto": [
-    2,
+    3,
     3
    ],
    "palpite_vies": [
@@ -666,9 +695,9 @@
    ],
    "cripto_faixa": [
     0,
-    1
+    2
    ]
   }
  },
- "nota_virada_mes": "Mês mantido em 2026-12 até o 1º pregão de janeiro (04/01/2027), como manda a regra. Na virada, arquivar em historico {\"mes\":\"2026-12\"} os conferidos com conferido_em em dez/2026 e manter no mês novo os conferidos em 01 a 03/01/2027 (Direção do Bitcoin de 29/12: acerto; Faixa do Bitcoin de 31/12: erro), recontando acertos e erros."
+ "nota_virada_mes": "Mês mantido em 2026-12 até o 1º pregão de janeiro (04/01/2027), como manda a regra. Na virada, arquivar em historico {\"mes\":\"2026-12\"} os conferidos com conferido_em em dez/2026 e manter no mês novo os conferidos em 01 a 03/01/2027 (Direção do Bitcoin de 29/12: acerto e Faixa do Bitcoin de 31/12: erro, conferidos em 01/01; Direção do Bitcoin de 30/12: acerto e Faixa do Bitcoin de 01/01: erro, conferidos em 02/01), recontando acertos e erros."
 }
